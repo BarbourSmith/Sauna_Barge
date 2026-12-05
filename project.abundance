@@ -95469,12 +95469,12 @@
                   "name": "Huum_Chimney",
                   "ioValues": [
                     {
-                      "name": "Height",
-                      "ioValue": 500
-                    },
-                    {
                       "name": "Length",
                       "ioValue": 230
+                    },
+                    {
+                      "name": "Height",
+                      "ioValue": 500
                     }
                   ],
                   "topLevel": false,
@@ -97013,7 +97013,7 @@
                     {
                       "atomType": "Input",
                       "x": 0.0254,
-                      "y": 0.2462,
+                      "y": 0.1538,
                       "uniqueID": "id-1092",
                       "name": "Length",
                       "options": []
@@ -97284,7 +97284,7 @@
                     {
                       "atomType": "Input",
                       "x": 0.0254,
-                      "y": 0.1538,
+                      "y": 0.2462,
                       "uniqueID": "id-982",
                       "name": "Height",
                       "options": []

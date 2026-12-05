@@ -2,3 +2,47 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
+|Harbor Frieght Trailer|1|$0.00||
+|New Item|151|$0.00||
+|Floor Tile|3|$0.00||
+|5x14mm wood screw|10|$0.00||
+|LED Light Strip|2|$0.00||
+|Lath|2|$0.00||
+|36 Inch Aluminum Sheet|2|$112.00||
+|Door Hinge|2|$0.00||
+|End Cap|1|$0.00||
+|8' 2x6 Trex Board|16|$0.00||
+|Home Depot U Bolt|4|$19.96||
+|25mm M3 Bolt|32|$0.00||
+|M2.5x6mm Bolt|34|$0.00||
+|1.25in screw|20|$0.00||
+|M3 nylon-insert locknut, stainless|24|$0.00||
+|40mm M3 Bolt|2|$0.00||
+|96 2x6|3|$0.00||
+|8 AWG copper battery cable lug, 1/4 in hole|12|$0.00||
+|8 AWG copper battery cable lug, 5/16 in hole|10|$0.00||
+|Bus bar, 12 terminals, 1/4 in stud, with cover, red|1|$0.00||
+|Bus bar, 12 terminals, 1/4 in stud, with cover, black|1|$0.00||
+|Ring terminal, #8 screw, 22-16 AWG|2|$0.00||
+|1/4in by 4 in Low Profile Bolt |4|$4.00|https://amzn.to/4fCtj98|
+|35mm Bearing|2|$6.78|https://amzn.to/4n8PNkd|
+|Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|1|$8.32|https://orangealuminum.com/c6305000500063/|
+|Swim Ladder Hinge|1|$100.00|[Amazon](https://www.amazon.com/Laorde-Stainless-Hinges-Casting-Cabinet/dp/B0CG17WC8P?tag=maslowcnc01-20)|
+|Razo White Oak Wood Floor Register, Drop in Vent Cover with Damper|1|$25.50|[Amazon](https://www.amazon.com/Razo-Register-Opening-Thickness-Unfinished/dp/B0BLYWKLPW/ref=sr_1_4_sspa?crid=87PNO3LVJSSZ&dib=eyJ2IjoiMSJ9.98KO7YhoQRsLBqLqLQeeS7Tdf_J5PMeerdK8YISpDAhR_JT_7Sb7fycsvamRaK6V9sQ1zwVXBCI0CDbYWnfx42pNBJckrOaKuf4gsAdT-u6XV-DY4YViQUGmbhtkW1gBtu3TxZUU0wOTnGMGTv8CCWfrRHxrO3bORNp7nhk1fIRGnLZLkfOpEvj_HYwX-sQXDGV1tJVQfAJjoHB0GwwArCU-9Gx0W7TXvUwIDFq1qSpxKzIE1MmtTaa7uJmCzLN6Joxd65D4rhu8l4r1z_Whc2g_2Rg_m14zeoXudag35Pg.sLiT_7Q3PXPzndU4hLyUVunyYRqSzBTxzEHkz8IXu_Y&dib_tag=se&keywords=wood%2Bfloor%2Bregister%2Bdamper&qid=1769193267&sprefix=wood%2Bfloor%2Bregister%2Bdampe%2Caps%2C184&sr=8-4-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&tag=maslowcnc01-20)|
+|Sebnux LED bow navigation lights, red/green 2-pack, white (12V)|1|$12.79|[Amazon](https://www.amazon.com/dp/B087D6PH3N?tag=maslowcnc01-20)|
+|RED WOLF 60A waterproof circuit breaker, surface mount, manual reset|5|$79.95|[Amazon](https://www.amazon.com/dp/B08LYG7ZYF?tag=maslowcnc01-20)|
+|Nilight 30 A RV shore power inlet, 125 V, NEMA L5-30P (50397RV)|1|$19.54|[Amazon](https://www.amazon.com/dp/B0CPSHZDF4?tag=maslowcnc01-20)|
+|YRDZXG 12V 5A 60W 24V to 12V Step-Down Power Adapter|1|$9.99|[Amazon](https://www.amazon.com/dp/B0CSPK54RC?tag=maslowcnc01-20)|
+|24 Volt Servo|2|$89.70|[Amazon](https://www.amazon.com/dp/B0DFWQD5JL?tag=maslowcnc01-20)|
+|Guanlan 29.2V 30A LiFePO4 battery charger, IP67, SB50 plug|1|$119.99|[Amazon](https://www.amazon.com/dp/B0DG819XXL?tag=maslowcnc01-20)|
+|briidea HTRC-02 DC motor speed controller, 12-24 V, 50 A|4|$279.96|[Amazon](https://www.amazon.com/dp/B0DP1XZTR2?tag=maslowcnc01-20)|
+|AMBIPASION 12 in LED anchor/stern light, fold-down, white (12-24V)|1|$12.74|[Amazon](https://www.amazon.com/dp/B0DPHNV4QZ?tag=maslowcnc01-20)|
+|TRUVALUX 12V 100Ah LiFePO4 battery, Group 24, Bluetooth|8|$1519.92|[Amazon](https://www.amazon.com/dp/B0DZXDWJXR?tag=maslowcnc01-20)|
+|Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)|5|$39.99|[Amazon](https://www.amazon.com/dp/B0F9WGB8Y8?tag=maslowcnc01-20)|
+|KeBen heavy duty power strip surge protector, individual switches, 6 ft, 15 A|1|$24.99|[Amazon](https://www.amazon.com/dp/B0G8J8RVSD?tag=maslowcnc01-20)|
+|#8 x 1-1/4 in. exterior star-drive deck screws, 1 lb box (186 pcs)|2|$21.94|https://www.homedepot.com/p/DECKMATE-8-x-1-1-4-in-Tan-Star-Flat-Head-Wood-Deck-Screw-1-lb-186-Piece-115975/306587122|
+|Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
+|Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
+|Total: |428|$2611.54| |
+
+_Amazon links in this list are affiliate links to fund development_
