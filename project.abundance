@@ -49114,252 +49114,6 @@
               ]
             },
             {
-              "atomType": "GitHubMolecule",
-              "x": 0.15,
-              "y": 0.3,
-              "uniqueID": "id-37471",
-              "name": "Rounded_Rectangle",
-              "ioValues": [
-                {
-                  "name": "X_Length",
-                  "ioValue": 2438.4
-                },
-                {
-                  "name": "Y_Length",
-                  "ioValue": 4876.8
-                },
-                {
-                  "name": "Radius",
-                  "ioValue": 600
-                }
-              ],
-              "topLevel": false,
-              "allAtoms": [
-                {
-                  "atomType": "Output",
-                  "x": 0.98,
-                  "y": 0.5,
-                  "uniqueID": "id-37466",
-                  "ioValues": [
-                    {
-                      "name": "number or geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.1538,
-                  "uniqueID": "id-37467",
-                  "name": "X_Length",
-                  "options": []
-                },
-                {
-                  "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.2462,
-                  "uniqueID": "id-37468",
-                  "name": "Y_Length",
-                  "options": []
-                },
-                {
-                  "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.3385,
-                  "uniqueID": "id-37469",
-                  "name": "Radius",
-                  "options": []
-                },
-                {
-                  "atomType": "Code",
-                  "x": 0.4967,
-                  "y": 0.6479,
-                  "uniqueID": "id-37470",
-                  "ioValues": [
-                    {
-                      "name": "width",
-                      "ioValue": 2438.4
-                    },
-                    {
-                      "name": "height",
-                      "ioValue": 4876.8
-                    },
-                    {
-                      "name": "cornerRadius",
-                      "ioValue": 600
-                    }
-                  ],
-                  "interpreterVersion": 1,
-                  "code": "function run(\n  width: number = 40,\n  height: number = 30,\n  cornerRadius: number = 5,\n): Assembly {\n  // Create a 2D rounded rectangle sketch\n  const roundedRect = replicad.drawRoundedRectangle(width, height, cornerRadius);\n\n  return new Assembly({\n    geometry: roundedRect,\n    tags: [],\n    bom: [`Rounded rectangle ${width}×${height} mm, r=${cornerRadius} mm`],\n  });\n}",
-                  "compiledCode": "\"use strict\";\nfunction run(width = 40, height = 30, cornerRadius = 5) {\n    // Create a 2D rounded rectangle sketch\n    const roundedRect = replicad.drawRoundedRectangle(width, height, cornerRadius);\n    return new Assembly({\n        geometry: roundedRect,\n        tags: [],\n        bom: [`Rounded rectangle ${width}×${height} mm, r=${cornerRadius} mm`],\n    });\n}\n"
-                }
-              ],
-              "allConnectors": [
-                {
-                  "ap2Name": "width",
-                  "ap1ID": "id-37467",
-                  "ap2ID": "id-37470"
-                },
-                {
-                  "ap2Name": "height",
-                  "ap1ID": "id-37468",
-                  "ap2ID": "id-37470"
-                },
-                {
-                  "ap2Name": "cornerRadius",
-                  "ap1ID": "id-37469",
-                  "ap2ID": "id-37470"
-                },
-                {
-                  "ap2Name": "number or geometry",
-                  "ap1ID": "id-37470",
-                  "ap2ID": "id-37466"
-                }
-              ],
-              "parentRepo": {
-                "owner": "BarbourSmith",
-                "repoName": "Rounded_Rectangle",
-                "privateRepo": false,
-                "dateModified": "2026-06-24T22:04:58Z"
-              },
-              "unitsKey": "Unitless",
-              "fileTypeVersion": 1,
-              "scaleToProjectUnits": true,
-              "lastReloadedFromGithubAt": 1796580414427
-            },
-            {
-              "atomType": "GitHubMolecule",
-              "x": 0.15,
-              "y": 0.6,
-              "uniqueID": "id-37492",
-              "name": "Rounded_Rectangle",
-              "ioValues": [
-                {
-                  "name": "X_Length",
-                  "ioValue": 2394.4
-                },
-                {
-                  "name": "Y_Length",
-                  "ioValue": 4832.8
-                },
-                {
-                  "name": "Radius",
-                  "ioValue": 578
-                }
-              ],
-              "topLevel": false,
-              "allAtoms": [
-                {
-                  "atomType": "Output",
-                  "x": 0.98,
-                  "y": 0.5,
-                  "uniqueID": "id-37487",
-                  "ioValues": [
-                    {
-                      "name": "number or geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.1538,
-                  "uniqueID": "id-37488",
-                  "name": "X_Length",
-                  "options": []
-                },
-                {
-                  "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.2462,
-                  "uniqueID": "id-37489",
-                  "name": "Y_Length",
-                  "options": []
-                },
-                {
-                  "atomType": "Input",
-                  "x": 0.0254,
-                  "y": 0.3385,
-                  "uniqueID": "id-37490",
-                  "name": "Radius",
-                  "options": []
-                },
-                {
-                  "atomType": "Code",
-                  "x": 0.4967,
-                  "y": 0.6479,
-                  "uniqueID": "id-37491",
-                  "ioValues": [
-                    {
-                      "name": "width",
-                      "ioValue": 2394.4
-                    },
-                    {
-                      "name": "height",
-                      "ioValue": 4832.8
-                    },
-                    {
-                      "name": "cornerRadius",
-                      "ioValue": 578
-                    }
-                  ],
-                  "interpreterVersion": 1,
-                  "code": "function run(\n  width: number = 40,\n  height: number = 30,\n  cornerRadius: number = 5,\n): Assembly {\n  // Create a 2D rounded rectangle sketch\n  const roundedRect = replicad.drawRoundedRectangle(width, height, cornerRadius);\n\n  return new Assembly({\n    geometry: roundedRect,\n    tags: [],\n    bom: [`Rounded rectangle ${width}×${height} mm, r=${cornerRadius} mm`],\n  });\n}",
-                  "compiledCode": "\"use strict\";\nfunction run(width = 40, height = 30, cornerRadius = 5) {\n    // Create a 2D rounded rectangle sketch\n    const roundedRect = replicad.drawRoundedRectangle(width, height, cornerRadius);\n    return new Assembly({\n        geometry: roundedRect,\n        tags: [],\n        bom: [`Rounded rectangle ${width}×${height} mm, r=${cornerRadius} mm`],\n    });\n}\n"
-                }
-              ],
-              "allConnectors": [
-                {
-                  "ap2Name": "width",
-                  "ap1ID": "id-37488",
-                  "ap2ID": "id-37491"
-                },
-                {
-                  "ap2Name": "height",
-                  "ap1ID": "id-37489",
-                  "ap2ID": "id-37491"
-                },
-                {
-                  "ap2Name": "cornerRadius",
-                  "ap1ID": "id-37490",
-                  "ap2ID": "id-37491"
-                },
-                {
-                  "ap2Name": "number or geometry",
-                  "ap1ID": "id-37491",
-                  "ap2ID": "id-37487"
-                }
-              ],
-              "parentRepo": {
-                "owner": "BarbourSmith",
-                "repoName": "Rounded_Rectangle",
-                "privateRepo": false,
-                "dateModified": "2026-06-24T22:04:58Z"
-              },
-              "unitsKey": "Unitless",
-              "fileTypeVersion": 1,
-              "scaleToProjectUnits": true,
-              "lastReloadedFromGithubAt": 1796580414769
-            },
-            {
-              "atomType": "Difference",
-              "x": 0.35,
-              "y": 0.45,
-              "uniqueID": "id-37507",
-              "ioValues": [
-                {
-                  "name": "retain",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "remove",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ]
-            },
-            {
               "atomType": "Rectangle",
               "x": 0.35,
               "y": 0.8,
@@ -49495,24 +49249,57 @@
                   "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
+            },
+            {
+              "atomType": "Code",
+              "x": 0.15,
+              "y": 0.45,
+              "uniqueID": "id-41421",
+              "ioValues": [
+                {
+                  "name": "width",
+                  "ioValue": 2438.4
+                },
+                {
+                  "name": "depth",
+                  "ioValue": 18
+                },
+                {
+                  "name": "thickness",
+                  "ioValue": 1
+                },
+                {
+                  "name": "height",
+                  "ioValue": 2438.4,
+                  "currentEquation": "2438.4"
+                },
+                {
+                  "name": "radius",
+                  "ioValue": 600,
+                  "currentEquation": "600"
+                },
+                {
+                  "name": "wavelength",
+                  "ioValue": 76,
+                  "currentEquation": "76"
+                },
+                {
+                  "name": "inset",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "below",
+                  "ioValue": 100,
+                  "currentEquation": "100"
+                }
+              ],
+              "interpreterVersion": 1,
+              "code": "/**\n * Corrugated profile of the barge sauna: the rounded-top envelope (Maslow_Shed style)\n * with a raised-cosine corrugation following it, the same wave Maslow_Shed's Edge\n * Corrugator cuts into its ribs: d(s) = depth * (1 - cos(2*pi*s / wavelength)) / 2,\n * measured inward from the envelope, with s the distance along the envelope from the\n * top centre (a crest sits on the centre line).\n * thickness > 0: returns the corrugated sheet, a thin band between the wave and the wave\n * moved `thickness` further in. thickness = 0: returns the region inside the wave, used\n * as the notched outer edge of the ribs. `inset` moves the whole wave inward.\n * The legs run down to y = -below so a clip at the floor trims them cleanly.\n */\nfunction run(\n  width: number = 2438.4, // envelope width, crest to crest (mm)\n  height: number = 2438.4, // envelope height above the floor (mm)\n  radius: number = 600, // envelope corner radius (mm)\n  wavelength: number = 76, // corrugation pitch (mm)\n  depth: number = 18, // corrugation depth, crest to valley (mm)\n  inset: number = 0, // extra inward offset of the wave (mm)\n  thickness: number = 1, // sheet thickness; 0 returns the filled region (mm)\n  below: number = 100, // how far the legs run below the floor (mm)\n): Assembly {\n  const hw = width / 2;\n  const cx = hw - radius; // corner centre on the right\n  const cy = height - radius;\n  const topLen = cx; // straight top from the centre line to the corner\n  const arcLen = (Math.PI * radius) / 2;\n  const halfLen = topLen + arcLen + cy + below;\n  const k = (2 * Math.PI) / wavelength;\n\n  // Envelope point, tangent (direction of growing s), inward normal and curvature on the\n  // right half, at distance s from the top centre\n  const frame = (s: number) => {\n    if (s <= topLen) return { p: [s, height], t: [1, 0], n: [0, -1], curv: 0 };\n    if (s <= topLen + arcLen) {\n      const th = Math.PI / 2 - (s - topLen) / radius;\n      const c = Math.cos(th);\n      const sn = Math.sin(th);\n      return { p: [cx + radius * c, cy + radius * sn], t: [sn, -c], n: [-c, -sn], curv: 1 / radius };\n    }\n    return { p: [hw, cy - (s - topLen - arcLen)], t: [0, -1], n: [-1, 0], curv: 0 };\n  };\n  const wave = (s: number) => (depth * (1 - Math.cos(k * s))) / 2;\n  const slope = (s: number) => (depth * k * Math.sin(k * s)) / 2;\n  const point = (s: number, c: number) => {\n    const f = frame(s);\n    const d = wave(s) + c;\n    return [f.p[0] + f.n[0] * d, f.p[1] + f.n[1] * d];\n  };\n  // d/ds of point(): the tangent shrinks by (1 - d/R) on the arc, plus the wave's slope\n  const deriv = (s: number, c: number) => {\n    const f = frame(s);\n    const g = 1 - f.curv * (wave(s) + c);\n    const ds = slope(s);\n    return [f.t[0] * g + f.n[0] * ds, f.t[1] * g + f.n[1] * ds];\n  };\n\n  // Break points: every quarter wave plus where the envelope changes between straight\n  // and arc, dropping quarter breaks that would leave a sliver next to those\n  const fixed = [0, topLen, topLen + arcLen, halfLen];\n  const sList = [...fixed];\n  for (let m = 1; (m * wavelength) / 4 < halfLen; m++) {\n    const s = (m * wavelength) / 4;\n    if (fixed.every((f) => Math.abs(f - s) > wavelength / 16)) sList.push(s);\n  }\n  sList.sort((a, b) => a - b);\n\n  // Hermite cubic pieces along the right half for a given extra offset\n  const pieces = (c: number) => {\n    const out: any[] = [];\n    for (let i = 0; i + 1 < sList.length; i++) {\n      const s0 = sList[i];\n      const s1 = sList[i + 1];\n      const h = (s1 - s0) / 3;\n      const p0 = point(s0, c);\n      const p1 = point(s1, c);\n      const d0 = deriv(s0 + 1e-7, c);\n      const d1 = deriv(s1 - 1e-7, c);\n      out.push({\n        p0,\n        p1,\n        c1: [p0[0] + d0[0] * h, p0[1] + d0[1] * h],\n        c2: [p1[0] - d1[0] * h, p1[1] - d1[1] * h],\n      });\n    }\n    return out;\n  };\n  const mirror = (q: number[]) => [-q[0], q[1]];\n  const flip = (g: any) => ({ p0: g.p1, p1: g.p0, c1: g.c2, c2: g.c1 });\n  // From the bottom of the left leg, over the top, to the bottom of the right leg\n  const fullCurve = (c: number) => {\n    const right = pieces(c);\n    const left = right\n      .slice()\n      .reverse()\n      .map((g) => flip({ p0: mirror(g.p0), p1: mirror(g.p1), c1: mirror(g.c1), c2: mirror(g.c2) }));\n    return [...left, ...right];\n  };\n  const trace = (pen: any, segs: any[]) => {\n    for (const g of segs) pen = pen.cubicBezierCurveTo(g.p1, g.c1, g.c2);\n    return pen;\n  };\n\n  const outer = fullCurve(inset);\n  let pen = trace(replicad.draw(outer[0].p0), outer);\n  if (thickness > 0) {\n    const back = fullCurve(inset + thickness).reverse().map(flip);\n    pen = trace(pen.lineTo(back[0].p0), back);\n  }\n  return new Assembly({ geometry: pen.close(), tags: [\"corrugated profile\"] });\n}\n",
+              "compiledCode": "\"use strict\";\n/**\n * Corrugated profile of the barge sauna: the rounded-top envelope (Maslow_Shed style)\n * with a raised-cosine corrugation following it, the same wave Maslow_Shed's Edge\n * Corrugator cuts into its ribs: d(s) = depth * (1 - cos(2*pi*s / wavelength)) / 2,\n * measured inward from the envelope, with s the distance along the envelope from the\n * top centre (a crest sits on the centre line).\n * thickness > 0: returns the corrugated sheet, a thin band between the wave and the wave\n * moved `thickness` further in. thickness = 0: returns the region inside the wave, used\n * as the notched outer edge of the ribs. `inset` moves the whole wave inward.\n * The legs run down to y = -below so a clip at the floor trims them cleanly.\n */\nfunction run(width = 2438.4, // envelope width, crest to crest (mm)\nheight = 2438.4, // envelope height above the floor (mm)\nradius = 600, // envelope corner radius (mm)\nwavelength = 76, // corrugation pitch (mm)\ndepth = 18, // corrugation depth, crest to valley (mm)\ninset = 0, // extra inward offset of the wave (mm)\nthickness = 1, // sheet thickness; 0 returns the filled region (mm)\nbelow = 100) {\n    const hw = width / 2;\n    const cx = hw - radius; // corner centre on the right\n    const cy = height - radius;\n    const topLen = cx; // straight top from the centre line to the corner\n    const arcLen = (Math.PI * radius) / 2;\n    const halfLen = topLen + arcLen + cy + below;\n    const k = (2 * Math.PI) / wavelength;\n    // Envelope point, tangent (direction of growing s), inward normal and curvature on the\n    // right half, at distance s from the top centre\n    const frame = (s) => {\n        if (s <= topLen)\n            return { p: [s, height], t: [1, 0], n: [0, -1], curv: 0 };\n        if (s <= topLen + arcLen) {\n            const th = Math.PI / 2 - (s - topLen) / radius;\n            const c = Math.cos(th);\n            const sn = Math.sin(th);\n            return { p: [cx + radius * c, cy + radius * sn], t: [sn, -c], n: [-c, -sn], curv: 1 / radius };\n        }\n        return { p: [hw, cy - (s - topLen - arcLen)], t: [0, -1], n: [-1, 0], curv: 0 };\n    };\n    const wave = (s) => (depth * (1 - Math.cos(k * s))) / 2;\n    const slope = (s) => (depth * k * Math.sin(k * s)) / 2;\n    const point = (s, c) => {\n        const f = frame(s);\n        const d = wave(s) + c;\n        return [f.p[0] + f.n[0] * d, f.p[1] + f.n[1] * d];\n    };\n    // d/ds of point(): the tangent shrinks by (1 - d/R) on the arc, plus the wave's slope\n    const deriv = (s, c) => {\n        const f = frame(s);\n        const g = 1 - f.curv * (wave(s) + c);\n        const ds = slope(s);\n        return [f.t[0] * g + f.n[0] * ds, f.t[1] * g + f.n[1] * ds];\n    };\n    // Break points: every quarter wave plus where the envelope changes between straight\n    // and arc, dropping quarter breaks that would leave a sliver next to those\n    const fixed = [0, topLen, topLen + arcLen, halfLen];\n    const sList = [...fixed];\n    for (let m = 1; (m * wavelength) / 4 < halfLen; m++) {\n        const s = (m * wavelength) / 4;\n        if (fixed.every((f) => Math.abs(f - s) > wavelength / 16))\n            sList.push(s);\n    }\n    sList.sort((a, b) => a - b);\n    // Hermite cubic pieces along the right half for a given extra offset\n    const pieces = (c) => {\n        const out = [];\n        for (let i = 0; i + 1 < sList.length; i++) {\n            const s0 = sList[i];\n            const s1 = sList[i + 1];\n            const h = (s1 - s0) / 3;\n            const p0 = point(s0, c);\n            const p1 = point(s1, c);\n            const d0 = deriv(s0 + 1e-7, c);\n            const d1 = deriv(s1 - 1e-7, c);\n            out.push({\n                p0,\n                p1,\n                c1: [p0[0] + d0[0] * h, p0[1] + d0[1] * h],\n                c2: [p1[0] - d1[0] * h, p1[1] - d1[1] * h],\n            });\n        }\n        return out;\n    };\n    const mirror = (q) => [-q[0], q[1]];\n    const flip = (g) => ({ p0: g.p1, p1: g.p0, c1: g.c2, c2: g.c1 });\n    // From the bottom of the left leg, over the top, to the bottom of the right leg\n    const fullCurve = (c) => {\n        const right = pieces(c);\n        const left = right\n            .slice()\n            .reverse()\n            .map((g) => flip({ p0: mirror(g.p0), p1: mirror(g.p1), c1: mirror(g.c1), c2: mirror(g.c2) }));\n        return [...left, ...right];\n    };\n    const trace = (pen, segs) => {\n        for (const g of segs)\n            pen = pen.cubicBezierCurveTo(g.p1, g.c1, g.c2);\n        return pen;\n    };\n    const outer = fullCurve(inset);\n    let pen = trace(replicad.draw(outer[0].p0), outer);\n    if (thickness > 0) {\n        const back = fullCurve(inset + thickness).reverse().map(flip);\n        pen = trace(pen.lineTo(back[0].p0), back);\n    }\n    return new Assembly({ geometry: pen.close(), tags: [\"corrugated profile\"] });\n}\n"
             }
           ],
           "allConnectors": [
-            {
-              "ap2Name": "retain",
-              "ap1ID": "id-37471",
-              "ap2ID": "id-37507"
-            },
-            {
-              "ap2Name": "remove",
-              "ap1ID": "id-37492",
-              "ap2ID": "id-37507"
-            },
-            {
-              "ap2Name": "geometry1",
-              "ap1ID": "id-37507",
-              "ap2ID": "id-37521"
-            },
             {
               "ap2Name": "geometry",
               "ap1ID": "id-37511",
@@ -49552,6 +49339,11 @@
               "ap2Name": "geometry",
               "ap1ID": "id-37931",
               "ap2ID": "id-37535"
+            },
+            {
+              "ap2Name": "geometry1",
+              "ap1ID": "id-41421",
+              "ap2ID": "id-37521"
             }
           ],
           "fileTypeVersion": 1
