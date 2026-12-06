@@ -15,13 +15,14 @@
 |Bus bar, 12 terminals, 1/4 in stud, with cover, red|1|$0.00||
 |Bus bar, 12 terminals, 1/4 in stud, with cover, black|1|$0.00||
 |Ring terminal, #8 screw, 22-16 AWG|2|$0.00||
-|Stainless steel sauna door hinge (pair)|3|$0.00||
+|Sauna glass door: 8 mm bronze-tinted tempered glass, 646 x 1796 mm, with 2 clamp hinges and a wooden handle|1|$0.00||
+|Stainless steel sauna door hinge (pair)|2|$0.00||
 |Insulated stainless chimney through the roof (115 mm flue, 225 mm outer) with ceiling support box and firestop, for HUUM HIVE Wood|1|$0.00||
 |Roof flashing boot (EPDM or silicone) for 225 mm chimney on corrugated roofing|1|$0.00||
 |Double heat shield on the port wall: 2 stainless sheets 570 x 1600 mm on 30 mm ceramic standoffs|1|$0.00||
 |Double heat shield on the partition: 2 stainless sheets 668 x 1600 mm on 30 mm ceramic standoffs|1|$0.00||
-|Double heat shield at the port bench ends: 2 stainless sheets 599 x 1100 mm on 30 mm ceramic standoffs|1|$0.00||
-|Heat shield on the starboard lower bench front, facing the stove door: stainless sheet 688 x 520 mm on 30 mm ceramic standoffs|1|$0.00||
+|Double heat shield at the port bench ends: 2 stainless sheets 619 x 1100 mm on 30 mm ceramic standoffs|1|$0.00||
+|Heat shield on the starboard lower bench front, facing the stove door: stainless sheet 688 x 520 mm in 3 pieces, each on 30 mm ceramic standoffs on its bench front panel|1|$0.00||
 |Plywood, 1/2 in (15/32 in) sanded, 4 x 8 ft sheet|2|$0.00||
 |1-1/4 in closet rod with pair of rod sockets|1|$0.00||
 |Dressing room changing bench, cedar: 4 seat slats 830 x 65 x 25 mm on two 38 mm end panels, seat 450 mm high|1|$0.00||
