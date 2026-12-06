@@ -21,7 +21,7 @@
 |Roof flashing boot (EPDM or silicone) for 225 mm chimney on corrugated roofing|1|$0.00||
 |Double heat shield on the port wall: 2 stainless sheets 570 x 1600 mm on 30 mm ceramic standoffs|1|$0.00||
 |Double heat shield on the partition: 2 stainless sheets 668 x 1600 mm on 30 mm ceramic standoffs|1|$0.00||
-|Double heat shield at the port bench ends: 2 stainless sheets 619 x 1100 mm on 30 mm ceramic standoffs|1|$0.00||
+|Double heat shield at the port bench ends: 2 stepped stainless sheets following the bench profile (978 mm high over the upper bench, 501.5 mm over the lower), on 30 mm ceramic standoffs|1|$0.00||
 |Heat shield on the starboard lower bench front, facing the stove door: stainless sheet 688 x 520 mm in 3 pieces, each on 30 mm ceramic standoffs on its bench front panel|1|$0.00||
 |Plywood, 1/2 in (15/32 in) sanded, 4 x 8 ft sheet|2|$0.00||
 |1-1/4 in closet rod with pair of rod sockets|1|$0.00||
@@ -39,6 +39,7 @@
 |Sauna exhaust vent: 100 mm through the bow wall, cedar cover with sliding damper inside, louvered hood outside|1|$0.00||
 |Wooden sauna bucket (about 4 L) with ladle|1|$0.00||
 |Sauna thermometer and hygrometer, 130 mm dial|1|$0.00||
+|Brass ship passageway light: 90 degree elbow arm, caged glass globe, about 355 mm tall with 245 mm projection, weatherproof, LED bulb|1|$0.00||
 |1/4in by 4 in Low Profile Bolt |4|$4.00|https://amzn.to/4fCtj98|
 |35mm Bearing|2|$6.78|https://amzn.to/4n8PNkd|
 |Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|1|$8.32|https://orangealuminum.com/c6305000500063/|
@@ -58,6 +59,6 @@
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |324|$4770.23| |
+|Total: |325|$4770.23| |
 
 _Amazon links in this list are affiliate links to fund development_
