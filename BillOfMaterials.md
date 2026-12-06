@@ -24,12 +24,13 @@
 |Double heat shield at the port bench ends: 2 stepped stainless sheets following the bench profile (978 mm high over the upper bench, 501.5 mm over the lower), on 30 mm ceramic standoffs|1|$0.00||
 |Heat shield on the starboard lower bench front, facing the stove door: stainless sheet 688 x 520 mm in 3 pieces, each on 30 mm ceramic standoffs on its bench front panel|1|$0.00||
 |Plywood, 1/2 in (15/32 in) sanded, 4 x 8 ft sheet|2|$0.00||
+|Portable toilet hold-down brackets (pair), stainless, screwed to the floor|1|$0.00||
 |1-1/4 in closet rod with pair of rod sockets|1|$0.00||
 |Dressing room changing bench, cedar: 4 seat slats 830 x 65 x 25 mm on two 38 mm end panels, seat 450 mm high|1|$0.00||
 |Cedar coat-hook rail, 600 x 90 x 19 mm, with 4 pegs|1|$0.00||
 |Cubby unit under the clothes rail: 18 mm plywood, 860 x 450 x 300 mm, 8 cubbies|1|$0.00||
 |Base flashing (drip edge), galvanized steel bent to profile, 12 ft|2|$0.00||
-|Window flashing (head, sill and jamb trim), bent aluminum|5|$0.00||
+|Window flashing (head, sill and jamb trim), bent aluminum|7|$0.00||
 |End skirt flashing, galvanized steel, 87 x 2458 mm|2|$0.00||
 |Gable rake trim, galvanized steel, made in short sections to follow the roof curve (about 6.4 m per end)|2|$0.00||
 |2 in XPS rigid foam board (e.g. Foamular 250), 4 x 8 ft|3|$0.00||
@@ -59,6 +60,6 @@
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |327|$4770.23| |
+|Total: |330|$4770.23| |
 
 _Amazon links in this list are affiliate links to fund development_
