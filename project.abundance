@@ -92490,7 +92490,7 @@
             },
             {
               "name": "Lid_Angle",
-              "ioValue": 40
+              "ioValue": 0
             }
           ],
           "topLevel": false,
@@ -92592,7 +92592,7 @@
                 },
                 {
                   "name": "Lid_Angle",
-                  "ioValue": 40
+                  "ioValue": 0
                 }
               ],
               "topLevel": false,
@@ -178332,7 +178332,7 @@
                   "ioValues": [
                     {
                       "name": "Lid_Angle",
-                      "ioValue": 40
+                      "ioValue": 0
                     }
                   ],
                   "topLevel": false,
@@ -183057,7 +183057,7 @@
                       "ioValues": [
                         {
                           "name": "Lid_Angle",
-                          "ioValue": 40
+                          "ioValue": 0
                         },
                         {
                           "name": "Drain_Slope",
@@ -183119,7 +183119,7 @@
                             },
                             {
                               "name": "Lid_Angle",
-                              "ioValue": 40
+                              "ioValue": 0
                             },
                             {
                               "name": "Drain_Slope",
@@ -183220,7 +183220,7 @@
                                 },
                                 {
                                   "name": "x-axis degrees",
-                                  "ioValue": -44,
+                                  "ioValue": -4,
                                   "currentEquation": "-1*(Lid_Angle+Drain_Slope)"
                                 },
                                 {
@@ -185044,8 +185044,8 @@
                       "faceCount": 12,
                       "faceNormal": [
                         0,
-                        -0.6946583704589973,
-                        -0.7193398003386512
+                        -0.0697564737441253,
+                        -0.9975640502598242
                       ]
                     },
                     {
