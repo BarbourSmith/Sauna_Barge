@@ -16,7 +16,7 @@
 |Bus bar, 12 terminals, 1/4 in stud, with cover, black|1|$0.00||
 |Ring terminal, #8 screw, 22-16 AWG|2|$0.00||
 |Stainless steel sauna door hinge (pair)|3|$0.00||
-|Heat shield: 1/2 in fiber cement board on 1 in ceramic standoffs, 1000 x 1100 mm|1|$0.00||
+|Heat shield: 1/2 in fiber cement board on 1 in ceramic standoffs, 790 x 1000 mm|1|$0.00||
 |Bench heat shield set, one side of the stove: 3 stainless sheets 800 mm long on 25 mm ceramic standoffs|2|$0.00||
 |Plywood, 1/2 in (15/32 in) sanded, 4 x 8 ft sheet|2|$0.00||
 |1-1/4 in closet rod with pair of rod sockets|1|$0.00||
