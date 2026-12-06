@@ -18,7 +18,7 @@
 |Stainless steel sauna door hinge (pair)|3|$0.00||
 |Insulated stainless chimney through the roof (115 mm flue, 225 mm outer) with ceiling support box and firestop, for HUUM HIVE Wood|1|$0.00||
 |Roof flashing boot (EPDM or silicone) for 225 mm chimney on corrugated roofing|1|$0.00||
-|Double heat shield on the port wall: 2 stainless sheets 708 x 1600 mm on 30 mm ceramic standoffs|1|$0.00||
+|Double heat shield on the port wall: 2 stainless sheets 570 x 1600 mm on 30 mm ceramic standoffs|1|$0.00||
 |Double heat shield on the partition: 2 stainless sheets 668 x 1600 mm on 30 mm ceramic standoffs|1|$0.00||
 |Double heat shield at the port bench ends: 2 stainless sheets 599 x 1100 mm on 30 mm ceramic standoffs|1|$0.00||
 |Plywood, 1/2 in (15/32 in) sanded, 4 x 8 ft sheet|2|$0.00||

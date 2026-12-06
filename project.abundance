@@ -53453,7 +53453,7 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 708
+                          "ioValue": 570
                         },
                         {
                           "name": "y length",
@@ -53489,7 +53489,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 1374
+                          "ioValue": 1443
                         },
                         {
                           "name": "yDist",
@@ -53514,7 +53514,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 1374
+                          "ioValue": 1443
                         },
                         {
                           "name": "yDist",
@@ -53540,8 +53540,8 @@
                         },
                         {
                           "name": "Item Name",
-                          "ioValue": "Double heat shield on the port wall: 2 stainless sheets 708 x 1600 mm on 30 mm ceramic standoffs",
-                          "currentEquation": "Double heat shield on the port wall: 2 stainless sheets 708 x 1600 mm on 30 mm ceramic standoffs"
+                          "ioValue": "Double heat shield on the port wall: 2 stainless sheets 570 x 1600 mm on 30 mm ceramic standoffs",
+                          "currentEquation": "Double heat shield on the port wall: 2 stainless sheets 570 x 1600 mm on 30 mm ceramic standoffs"
                         },
                         {
                           "name": "Number Needed",
@@ -53557,7 +53557,7 @@
                         }
                       ],
                       "BOMitem": {
-                        "BOMitemName": "Double heat shield on the port wall: 2 stainless sheets 708 x 1600 mm on 30 mm ceramic standoffs",
+                        "BOMitemName": "Double heat shield on the port wall: 2 stainless sheets 570 x 1600 mm on 30 mm ceramic standoffs",
                         "numberNeeded": 1,
                         "costUSD": 0,
                         "source": ""
@@ -53929,7 +53929,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 985.75
+                          "ioValue": 1123.75
                         },
                         {
                           "name": "yDist",
@@ -53954,7 +53954,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 1017.25
+                          "ioValue": 1155.25
                         },
                         {
                           "name": "yDist",
@@ -65089,7 +65089,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 885
+                  "ioValue": 1023
                 },
                 {
                   "name": "y length",
@@ -65125,7 +65125,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 512.5
+                  "ioValue": 581.5
                 },
                 {
                   "name": "yDist",
