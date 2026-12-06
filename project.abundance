@@ -20,8 +20,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.65,
-      "y": 0.05,
+      "x": 0.5344,
+      "y": 0.119,
       "uniqueID": "id-2067",
       "name": "raft",
       "topLevel": false,
@@ -49069,8 +49069,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.45,
-      "y": 0.75,
+      "x": 0.2758,
+      "y": 0.779,
       "uniqueID": "id-37457",
       "name": "Barge Sauna",
       "topLevel": false,
@@ -67415,8 +67415,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.6,
-      "y": 0.75,
+      "x": 0.4471,
+      "y": 0.8159,
       "uniqueID": "id-37538",
       "ioValues": [
         {
@@ -67440,8 +67440,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.8,
-      "y": 0.6,
+      "x": 0.6634,
+      "y": 0.8187,
       "uniqueID": "id-37544",
       "ioValues": [
         {
@@ -67464,8 +67464,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.4802,
-      "y": 0.3484,
+      "x": 0.2526,
+      "y": 0.2691,
       "uniqueID": "id-4113",
       "name": "Acessories",
       "topLevel": false,
@@ -79778,14 +79778,6 @@
             {
               "name": "Shape3",
               "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape4",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape5",
-              "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
         },
@@ -85164,8 +85156,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.6978,
-          "y": 0.4816,
+          "x": 0.6792,
+          "y": 0.3513,
           "uniqueID": "id-4907",
           "ioValues": [
             {
@@ -178415,19 +178407,9 @@
           "ap2ID": "id-4908"
         },
         {
-          "ap2Name": "Shape3",
-          "ap1ID": "id-4905",
-          "ap2ID": "id-4667"
-        },
-        {
           "ap2Name": "geometry",
           "ap1ID": "id-4906",
           "ap2ID": "id-4905"
-        },
-        {
-          "ap2Name": "Shape4",
-          "ap1ID": "id-4907",
-          "ap2ID": "id-4667"
         },
         {
           "ap2Name": "geometry",
@@ -178448,9 +178430,273 @@
       "fileTypeVersion": 1
     },
     {
+      "atomType": "GitHubMolecule",
+      "x": 0.7837,
+      "y": 0.3541,
+      "uniqueID": "id-41579",
+      "name": "Cross-Section",
+      "ioValues": [
+        {
+          "name": "Offset",
+          "ioValue": 2500
+        },
+        {
+          "name": "Angle X",
+          "ioValue": 0,
+          "currentEquation": "0"
+        },
+        {
+          "name": "Angle Z",
+          "ioValue": 0
+        },
+        {
+          "name": "Angle Y",
+          "ioValue": 0
+        }
+      ],
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "Output",
+          "x": 0.98,
+          "y": 0.5,
+          "uniqueID": "id-41568",
+          "ioValues": [
+            {
+              "name": "number or geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.1538,
+          "uniqueID": "id-41569",
+          "name": "Geometry",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.2462,
+          "uniqueID": "id-41570",
+          "name": "Offset",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.3385,
+          "uniqueID": "id-41571",
+          "name": "Angle X",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.4308,
+          "uniqueID": "id-41572",
+          "name": "Angle Z",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0254,
+          "y": 0.5231,
+          "uniqueID": "id-41573",
+          "name": "Angle Y",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Rectangle",
+          "x": 0.1786,
+          "y": 0.3611,
+          "uniqueID": "id-41574",
+          "ioValues": [
+            {
+              "name": "x length",
+              "ioValue": 40000
+            },
+            {
+              "name": "y length",
+              "ioValue": 40000
+            }
+          ]
+        },
+        {
+          "atomType": "Extrude",
+          "x": 0.2824,
+          "y": 0.4847,
+          "uniqueID": "id-41575",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "height",
+              "ioValue": 4000
+            }
+          ]
+        },
+        {
+          "atomType": "Move",
+          "x": 0.3452,
+          "y": 0.6713,
+          "uniqueID": "id-41576",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "xDist",
+              "ioValue": 0
+            },
+            {
+              "name": "yDist",
+              "ioValue": 0
+            },
+            {
+              "name": "zDist",
+              "ioValue": 2500
+            }
+          ]
+        },
+        {
+          "atomType": "Rotate",
+          "x": 0.4094,
+          "y": 0.8301,
+          "uniqueID": "id-41577",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "x-axis degrees",
+              "ioValue": 0
+            },
+            {
+              "name": "y-axis degrees",
+              "ioValue": 0
+            },
+            {
+              "name": "z-axis degrees",
+              "ioValue": 0
+            }
+          ]
+        },
+        {
+          "atomType": "Difference",
+          "x": 0.5238,
+          "y": 0.2423,
+          "uniqueID": "id-41578",
+          "ioValues": [
+            {
+              "name": "retain",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "remove",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        }
+      ],
+      "allConnectors": [
+        {
+          "ap2Name": "retain",
+          "ap1ID": "id-41569",
+          "ap2ID": "id-41578"
+        },
+        {
+          "ap2Name": "zDist",
+          "ap1ID": "id-41570",
+          "ap2ID": "id-41576"
+        },
+        {
+          "ap2Name": "x-axis degrees",
+          "ap1ID": "id-41571",
+          "ap2ID": "id-41577"
+        },
+        {
+          "ap2Name": "z-axis degrees",
+          "ap1ID": "id-41572",
+          "ap2ID": "id-41577"
+        },
+        {
+          "ap2Name": "y-axis degrees",
+          "ap1ID": "id-41573",
+          "ap2ID": "id-41577"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-41574",
+          "ap2ID": "id-41575"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-41575",
+          "ap2ID": "id-41576"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-41576",
+          "ap2ID": "id-41577"
+        },
+        {
+          "ap2Name": "remove",
+          "ap1ID": "id-41577",
+          "ap2ID": "id-41578"
+        },
+        {
+          "ap2Name": "number or geometry",
+          "ap1ID": "id-41578",
+          "ap2ID": "id-41568"
+        }
+      ],
+      "parentRepo": {
+        "contentURL": "https://raw.githubusercontent.com/BarbourSmith/Cross-Section/master/project.abundance?sanitize=true",
+        "dateCreated": "2025-02-04T20:50:02Z",
+        "dateModified": "2026-01-23T18:20:41Z",
+        "description": "Takes a cross section of the input",
+        "forks": 0,
+        "githubMoleculesUsed": [],
+        "html_url": "https://github.com/BarbourSmith/Cross-Section",
+        "lastFoundGit": "2026-12-06T18:23:38.970Z",
+        "likes": 0,
+        "owner": "BarbourSmith",
+        "pngURL": "https://raw.githubusercontent.com/BarbourSmith/Cross-Section/master/project.png?sanitize=true",
+        "privateRepo": false,
+        "pullRequests": [],
+        "ranking": 3,
+        "readme": "https://raw.githubusercontent.com/BarbourSmith/Cross-Section/master/README.md?sanitize=true",
+        "searchField": "cross-section barboursmith takes a cross section of the input ",
+        "svgURL": "https://raw.githubusercontent.com/BarbourSmith/Cross-Section/master/project.svg?sanitize=true",
+        "topMoleculeID": "",
+        "topics": [],
+        "userRanking": 0,
+        "userSetAsThumbnail": false,
+        "yyyy": 2025,
+        "repoName": "Cross-Section",
+        "isLocal": false
+      },
+      "unitsKey": "MM",
+      "fileTypeVersion": 1,
+      "scaleToProjectUnits": true,
+      "lastReloadedFromGithubAt": 1796586045187
+    },
+    {
       "atomType": "Assembly",
-      "x": 0.75,
-      "y": 0.35,
+      "x": 0.5589,
+      "y": 0.4391,
       "uniqueID": "id-5",
       "ioValues": [
         {
@@ -178473,8 +178719,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.5946,
-      "y": 0.3881,
+      "x": 0.4034,
+      "y": 0.2663,
       "uniqueID": "id-7",
       "ioValues": [
         {
@@ -178516,6 +178762,11 @@
       "ap2Name": "number or geometry",
       "ap1ID": "id-37544",
       "ap2ID": "id-2"
+    },
+    {
+      "ap2Name": "Geometry",
+      "ap1ID": "id-37544",
+      "ap2ID": "id-41579"
     },
     {
       "ap2Name": "geometry",
