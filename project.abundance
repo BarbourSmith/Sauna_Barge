@@ -54549,7 +54549,7 @@
                     },
                     {
                       "name": "y length",
-                      "ioValue": 1100
+                      "ioValue": 1000
                     }
                   ]
                 },
@@ -54570,7 +54570,7 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 550
+                      "ioValue": 500
                     },
                     {
                       "name": "zDist",
@@ -56487,11 +56487,11 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 1700
+                          "ioValue": 1880
                         },
                         {
                           "name": "y length",
-                          "ioValue": 420
+                          "ioValue": 530
                         }
                       ]
                     },
@@ -56512,7 +56512,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 1310
+                          "ioValue": 1265
                         },
                         {
                           "name": "zDist",
@@ -56661,7 +56661,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 882
+                          "ioValue": 972
                         },
                         {
                           "name": "yDist",
@@ -56686,7 +56686,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": -882
+                          "ioValue": -972
                         },
                         {
                           "name": "yDist",
@@ -56707,7 +56707,7 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 1700
+                          "ioValue": 1880
                         },
                         {
                           "name": "y length",
@@ -56732,7 +56732,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 1552
+                          "ioValue": 1562
                         },
                         {
                           "name": "zDist",
@@ -56758,7 +56758,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 1068
+                          "ioValue": 968
                         },
                         {
                           "name": "zDist",
@@ -60721,11 +60721,11 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 1700
+                      "ioValue": 1880
                     },
                     {
                       "name": "y length",
-                      "ioValue": 420
+                      "ioValue": 530
                     }
                   ]
                 },
@@ -60737,11 +60737,11 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 1662
+                      "ioValue": 1842
                     },
                     {
                       "name": "y length",
-                      "ioValue": 382
+                      "ioValue": 492
                     }
                   ]
                 },
@@ -60886,7 +60886,7 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 1310
+                      "ioValue": 1265
                     },
                     {
                       "name": "zDist",
@@ -178438,7 +178438,8 @@
       "ioValues": [
         {
           "name": "Offset",
-          "ioValue": 2500
+          "ioValue": 2000,
+          "currentEquation": "2000"
         },
         {
           "name": "Angle X",
@@ -178565,7 +178566,7 @@
             },
             {
               "name": "zDist",
-              "ioValue": 2500
+              "ioValue": 2000
             }
           ]
         },
