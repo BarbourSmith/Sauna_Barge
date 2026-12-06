@@ -24,12 +24,19 @@
 |Heat shield on the starboard lower bench front, facing the stove door: stainless sheet 688 x 520 mm on 30 mm ceramic standoffs|1|$0.00||
 |Plywood, 1/2 in (15/32 in) sanded, 4 x 8 ft sheet|2|$0.00||
 |1-1/4 in closet rod with pair of rod sockets|1|$0.00||
+|Dressing room changing bench, cedar: 4 seat slats 830 x 65 x 25 mm on two 38 mm end panels, seat 450 mm high|1|$0.00||
+|Cedar coat-hook rail, 600 x 90 x 19 mm, with 4 pegs|1|$0.00||
 |Base flashing (drip edge), galvanized steel bent to profile, 12 ft|2|$0.00||
 |Window flashing (head, sill and jamb trim), bent aluminum|3|$0.00||
 |End skirt flashing, galvanized steel, 87 x 2458 mm|2|$0.00||
+|Gable rake trim, galvanized steel, made in short sections to follow the roof curve (about 6.4 m per end)|2|$0.00||
 |2 in XPS rigid foam board (e.g. Foamular 250), 4 x 8 ft|3|$0.00||
 |Plywood, 3/4 in (23/32 in), 4 x 8 ft sheet (floor)|3|$0.00||
 |Stove hearth pad set flush in the floor: 60 mm concrete or stacked fiber cement board, 875 x 1040 mm|1|$0.00||
+|Sauna fresh-air intake for the wood stove: 100 mm duct through the wall, stainless grille behind the stove shield, exterior louvered hood|1|$0.00||
+|Sauna exhaust vent: 100 mm through the bow wall, cedar cover with sliding damper inside, louvered hood outside|1|$0.00||
+|Wooden sauna bucket (about 4 L) with ladle|1|$0.00||
+|Sauna thermometer and hygrometer, 130 mm dial|1|$0.00||
 |1/4in by 4 in Low Profile Bolt |4|$4.00|https://amzn.to/4fCtj98|
 |35mm Bearing|2|$6.78|https://amzn.to/4n8PNkd|
 |Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|1|$8.32|https://orangealuminum.com/c6305000500063/|
@@ -49,6 +56,6 @@
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |315|$4770.23| |
+|Total: |323|$4770.23| |
 
 _Amazon links in this list are affiliate links to fund development_
