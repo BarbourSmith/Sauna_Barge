@@ -178438,8 +178438,8 @@
       "ioValues": [
         {
           "name": "Offset",
-          "ioValue": 2000,
-          "currentEquation": "2000"
+          "ioValue": 1900,
+          "currentEquation": "1900"
         },
         {
           "name": "Angle X",
@@ -178566,7 +178566,7 @@
             },
             {
               "name": "zDist",
-              "ioValue": 2000
+              "ioValue": 1900
             }
           ]
         },
