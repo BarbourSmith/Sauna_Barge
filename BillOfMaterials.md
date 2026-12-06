@@ -18,7 +18,10 @@
 |Stainless steel sauna door hinge (pair)|3|$0.00||
 |Heat shield: 1/2 in fiber cement board on 1 in ceramic standoffs, 1000 x 1100 mm|1|$0.00||
 |Bench heat shield set, one side of the stove: 3 stainless sheets 800 mm long on 25 mm ceramic standoffs|2|$0.00||
+|Plywood, 1/2 in (15/32 in) sanded, 4 x 8 ft sheet|2|$0.00||
 |1-1/4 in closet rod with pair of rod sockets|1|$0.00||
+|Base flashing (drip edge), galvanized steel bent to profile, 12 ft|2|$0.00||
+|Window flashing (head, sill and jamb trim), bent aluminum|3|$0.00||
 |1/4in by 4 in Low Profile Bolt |4|$4.00|https://amzn.to/4fCtj98|
 |35mm Bearing|2|$6.78|https://amzn.to/4n8PNkd|
 |Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|1|$8.32|https://orangealuminum.com/c6305000500063/|
@@ -39,6 +42,6 @@
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |297|$4970.23| |
+|Total: |304|$4970.23| |
 
 _Amazon links in this list are affiliate links to fund development_
