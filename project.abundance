@@ -53887,18 +53887,19 @@
                 },
                 {
                   "name": "Cost (USD)",
-                  "ioValue": 0
+                  "ioValue": 2350
                 },
                 {
                   "name": "Source Link",
-                  "ioValue": ""
+                  "ioValue": "https://thesaunaheater.com/products/huum-hive-wood-17",
+                  "currentEquation": "https://thesaunaheater.com/products/huum-hive-wood-17"
                 }
               ],
               "BOMitem": {
                 "BOMitemName": "HUUM HIVE Wood 17 kW wood-burning sauna heater",
                 "numberNeeded": 1,
-                "costUSD": 0,
-                "source": ""
+                "costUSD": 2350,
+                "source": "https://thesaunaheater.com/products/huum-hive-wood-17"
               }
             },
             {
@@ -54223,8 +54224,8 @@
                     },
                     {
                       "name": "Item Name",
-                      "ioValue": "HUUM chimney kit: single-wall flue, insulated wall pass-through and rain cap",
-                      "currentEquation": "HUUM chimney kit: single-wall flue, insulated wall pass-through and rain cap"
+                      "ioValue": "HUUM Thru-Wall Chimney Kit (H3102) for HIVE Wood 13/17",
+                      "currentEquation": "HUUM Thru-Wall Chimney Kit (H3102) for HIVE Wood 13/17"
                     },
                     {
                       "name": "Number Needed",
@@ -54236,14 +54237,15 @@
                     },
                     {
                       "name": "Source Link",
-                      "ioValue": ""
+                      "ioValue": "https://topture.com/products/huum-thru-wall-chimney-kit",
+                      "currentEquation": "https://topture.com/products/huum-thru-wall-chimney-kit"
                     }
                   ],
                   "BOMitem": {
-                    "BOMitemName": "HUUM chimney kit: single-wall flue, insulated wall pass-through and rain cap",
+                    "BOMitemName": "HUUM Thru-Wall Chimney Kit (H3102) for HIVE Wood 13/17",
                     "numberNeeded": 1,
                     "costUSD": 0,
-                    "source": ""
+                    "source": "https://topture.com/products/huum-thru-wall-chimney-kit"
                   }
                 },
                 {
@@ -66500,18 +66502,19 @@
                     },
                     {
                       "name": "Cost (USD)",
-                      "ioValue": 0
+                      "ioValue": 168.13
                     },
                     {
                       "name": "Source Link",
-                      "ioValue": ""
+                      "ioValue": "https://www.walmart.com/ip/860241659",
+                      "currentEquation": "https://www.walmart.com/ip/860241659"
                     }
                   ],
                   "BOMitem": {
                     "BOMitemName": "Thetford Porta Potti 365 portable toilet",
                     "numberNeeded": 1,
-                    "costUSD": 0,
-                    "source": ""
+                    "costUSD": 168.13,
+                    "source": "https://www.walmart.com/ip/860241659"
                   }
                 },
                 {
