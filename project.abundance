@@ -98830,8 +98830,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.55,
-      "y": 0.25,
+      "x": 0.5476,
+      "y": 0.2436,
       "uniqueID": "id-4",
       "ioValues": [
         {
@@ -209857,15 +209857,7 @@
           "ioValue": "__GEOMETRY_INPUT__"
         },
         {
-          "name": "Shape 4",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
           "name": "Shape 7",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "Shape8",
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ]
@@ -210355,11 +210347,6 @@
       "ap2ID": "id-6"
     },
     {
-      "ap2Name": "Shape 2",
-      "ap1ID": "id-4",
-      "ap2ID": "id-5"
-    },
-    {
       "ap2Name": "geometry",
       "ap1ID": "id-4113",
       "ap2ID": "id-7"
@@ -210382,11 +210369,6 @@
     {
       "ap2Name": "Shape 7",
       "ap1ID": "id-7",
-      "ap2ID": "id-5"
-    },
-    {
-      "ap2Name": "Shape 4",
-      "ap1ID": "id-8",
       "ap2ID": "id-5"
     },
     {
