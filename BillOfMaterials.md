@@ -15,6 +15,10 @@
 |Bus bar, 12 terminals, 1/4 in stud, with cover, red|1|$0.00||
 |Bus bar, 12 terminals, 1/4 in stud, with cover, black|1|$0.00||
 |Ring terminal, #8 screw, 22-16 AWG|2|$0.00||
+|Stainless steel sauna door hinge (pair)|3|$0.00||
+|HUUM HIVE Wood 17 kW wood-burning sauna heater|1|$0.00||
+|HUUM chimney kit: single-wall flue, insulated wall pass-through and rain cap|1|$0.00||
+|Heat shield: 1/2 in fiber cement board on 1 in ceramic standoffs, 1000 x 1100 mm|1|$0.00||
 |1/4in by 4 in Low Profile Bolt |4|$4.00|https://amzn.to/4fCtj98|
 |35mm Bearing|2|$6.78|https://amzn.to/4n8PNkd|
 |Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|1|$8.32|https://orangealuminum.com/c6305000500063/|
@@ -33,6 +37,6 @@
 |#8 x 1-1/4 in. exterior star-drive deck screws, 1 lb box (186 pcs)|2|$21.94|https://www.homedepot.com/p/DECKMATE-8-x-1-1-4-in-Tan-Star-Flat-Head-Wood-Deck-Screw-1-lb-186-Piece-115975/306587122|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |289|$2474.04| |
+|Total: |295|$2474.04| |
 
 _Amazon links in this list are affiliate links to fund development_
