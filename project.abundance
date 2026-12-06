@@ -43431,7 +43431,7 @@
             },
             {
               "name": "yDist",
-              "ioValue": 0
+              "ioValue": 800
             },
             {
               "name": "zDist",
@@ -79587,11 +79587,11 @@
             },
             {
               "name": "xDist",
-              "ioValue": 4250
+              "ioValue": 4300
             },
             {
               "name": "yDist",
-              "ioValue": 0
+              "ioValue": -450
             },
             {
               "name": "zDist",
@@ -84912,11 +84912,11 @@
             },
             {
               "name": "xDist",
-              "ioValue": 3500
+              "ioValue": 4500
             },
             {
               "name": "yDist",
-              "ioValue": 400
+              "ioValue": 1140
             },
             {
               "name": "zDist",
@@ -84944,7 +84944,7 @@
             },
             {
               "name": "z-axis degrees",
-              "ioValue": 140
+              "ioValue": 270
             }
           ]
         },
@@ -84960,11 +84960,11 @@
             },
             {
               "name": "xDist",
-              "ioValue": 3600
+              "ioValue": 3480
             },
             {
               "name": "yDist",
-              "ioValue": -400
+              "ioValue": -170
             },
             {
               "name": "zDist",
@@ -84992,7 +84992,7 @@
             },
             {
               "name": "z-axis degrees",
-              "ioValue": 210
+              "ioValue": 270
             }
           ]
         },
