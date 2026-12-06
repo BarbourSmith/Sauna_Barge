@@ -67444,6 +67444,10 @@
                 {
                   "name": "Shape8",
                   "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape9",
+                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
             },
@@ -68251,6 +68255,457 @@
                 }
               ],
               "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.6,
+              "y": 0.9,
+              "uniqueID": "id-44096",
+              "name": "Cubby Unit",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-44098",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.05,
+                  "y": 0.2,
+                  "uniqueID": "id-44100",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 859.74
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 450
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.05,
+                  "y": 0.5,
+                  "uniqueID": "id-44104",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 192.43
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 198
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.18,
+                  "y": 0.35,
+                  "uniqueID": "id-44108",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -315.65
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 108
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.18,
+                  "y": 0.45,
+                  "uniqueID": "id-44114",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -105.22
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 108
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.18,
+                  "y": 0.55,
+                  "uniqueID": "id-44120",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 105.22
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 108
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.18,
+                  "y": 0.65,
+                  "uniqueID": "id-44126",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 315.65
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 108
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Fusion",
+                  "x": 0.3,
+                  "y": 0.5,
+                  "uniqueID": "id-44132",
+                  "ioValues": [
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape4",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "unionType": "Fusion"
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.4,
+                  "y": 0.65,
+                  "uniqueID": "id-44140",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": -216
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Fusion",
+                  "x": 0.5,
+                  "y": 0.5,
+                  "uniqueID": "id-44146",
+                  "ioValues": [
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "unionType": "Fusion"
+                },
+                {
+                  "atomType": "Difference",
+                  "x": 0.6,
+                  "y": 0.35,
+                  "uniqueID": "id-44152",
+                  "ioValues": [
+                    {
+                      "name": "retain",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "remove",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.7,
+                  "y": 0.35,
+                  "uniqueID": "id-44156",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 300
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.8,
+                  "y": 0.35,
+                  "uniqueID": "id-44160",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 90
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.8,
+                  "y": 0.55,
+                  "uniqueID": "id-44166",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 2294.13
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": -705.74
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 225
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Color",
+                  "x": 0.88,
+                  "y": 0.55,
+                  "uniqueID": "id-44172",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "selectedColor": "Sand"
+                },
+                {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.95,
+                  "y": 0.55,
+                  "uniqueID": "id-44175",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "Cubby unit under the clothes rail: 18 mm plywood, 860 x 450 x 300 mm, 8 cubbies",
+                      "currentEquation": "Cubby unit under the clothes rail: 18 mm plywood, 860 x 450 x 300 mm, 8 cubbies"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 1
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": ""
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "Cubby unit under the clothes rail: 18 mm plywood, 860 x 450 x 300 mm, 8 cubbies",
+                    "numberNeeded": 1,
+                    "costUSD": 0,
+                    "source": ""
+                  }
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "retain",
+                  "ap1ID": "id-44100",
+                  "ap2ID": "id-44152"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-44104",
+                  "ap2ID": "id-44108"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-44104",
+                  "ap2ID": "id-44114"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-44104",
+                  "ap2ID": "id-44120"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-44104",
+                  "ap2ID": "id-44126"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-44108",
+                  "ap2ID": "id-44132"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-44114",
+                  "ap2ID": "id-44132"
+                },
+                {
+                  "ap2Name": "Shape3",
+                  "ap1ID": "id-44120",
+                  "ap2ID": "id-44132"
+                },
+                {
+                  "ap2Name": "Shape4",
+                  "ap1ID": "id-44126",
+                  "ap2ID": "id-44132"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-44132",
+                  "ap2ID": "id-44140"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-44132",
+                  "ap2ID": "id-44146"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-44140",
+                  "ap2ID": "id-44146"
+                },
+                {
+                  "ap2Name": "remove",
+                  "ap1ID": "id-44146",
+                  "ap2ID": "id-44152"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-44152",
+                  "ap2ID": "id-44156"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-44156",
+                  "ap2ID": "id-44160"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-44160",
+                  "ap2ID": "id-44166"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-44166",
+                  "ap2ID": "id-44172"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-44172",
+                  "ap2ID": "id-44175"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-44175",
+                  "ap2ID": "id-44098"
+                }
+              ],
+              "fileTypeVersion": 1
             }
           ],
           "allConnectors": [
@@ -68292,6 +68747,11 @@
             {
               "ap2Name": "Shape7",
               "ap1ID": "id-43828",
+              "ap2ID": "id-41400"
+            },
+            {
+              "ap2Name": "Shape8",
+              "ap1ID": "id-44096",
               "ap2ID": "id-41400"
             }
           ],

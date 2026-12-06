@@ -26,6 +26,7 @@
 |1-1/4 in closet rod with pair of rod sockets|1|$0.00||
 |Dressing room changing bench, cedar: 4 seat slats 830 x 65 x 25 mm on two 38 mm end panels, seat 450 mm high|1|$0.00||
 |Cedar coat-hook rail, 600 x 90 x 19 mm, with 4 pegs|1|$0.00||
+|Cubby unit under the clothes rail: 18 mm plywood, 860 x 450 x 300 mm, 8 cubbies|1|$0.00||
 |Base flashing (drip edge), galvanized steel bent to profile, 12 ft|2|$0.00||
 |Window flashing (head, sill and jamb trim), bent aluminum|3|$0.00||
 |End skirt flashing, galvanized steel, 87 x 2458 mm|2|$0.00||
@@ -56,6 +57,6 @@
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |323|$4770.23| |
+|Total: |324|$4770.23| |
 
 _Amazon links in this list are affiliate links to fund development_
