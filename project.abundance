@@ -70427,86 +70427,6 @@
             }
           ],
           "fileTypeVersion": 1
-        },
-        {
-          "atomType": "Assembly",
-          "x": 0.9,
-          "y": 0.1,
-          "uniqueID": "id-43185",
-          "ioValues": [
-            {
-              "name": "makeDisjoint",
-              "ioValue": false
-            },
-            {
-              "name": "Shape 1",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape2",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape3",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape4",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape5",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape6",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape7",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape8",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape9",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape10",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape11",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ]
-        },
-        {
-          "atomType": "Assembly",
-          "x": 0.9,
-          "y": 0.2,
-          "uniqueID": "id-43199",
-          "ioValues": [
-            {
-              "name": "makeDisjoint",
-              "ioValue": false
-            },
-            {
-              "name": "Shape 1",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape2",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape3",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ]
         }
       ],
       "allConnectors": [
@@ -70517,18 +70437,8 @@
         },
         {
           "ap2Name": "Shape2",
-          "ap1ID": "id-37461",
-          "ap2ID": "id-43199"
-        },
-        {
-          "ap2Name": "Shape2",
           "ap1ID": "id-37641",
           "ap2ID": "id-38187"
-        },
-        {
-          "ap2Name": "Shape6",
-          "ap1ID": "id-37641",
-          "ap2ID": "id-43185"
         },
         {
           "ap2Name": "Window Openings",
@@ -70556,19 +70466,9 @@
           "ap2ID": "id-38187"
         },
         {
-          "ap2Name": "Shape5",
-          "ap1ID": "id-37942",
-          "ap2ID": "id-43185"
-        },
-        {
           "ap2Name": "Shape4",
           "ap1ID": "id-38096",
           "ap2ID": "id-38187"
-        },
-        {
-          "ap2Name": "Shape4",
-          "ap1ID": "id-38096",
-          "ap2ID": "id-43185"
         },
         {
           "ap2Name": "number or geometry",
@@ -70581,24 +70481,9 @@
           "ap2ID": "id-38187"
         },
         {
-          "ap2Name": "Shape 1",
-          "ap1ID": "id-38195",
-          "ap2ID": "id-43185"
-        },
-        {
-          "ap2Name": "Shape 1",
-          "ap1ID": "id-38195",
-          "ap2ID": "id-43199"
-        },
-        {
           "ap2Name": "Shape5",
           "ap1ID": "id-38991",
           "ap2ID": "id-38187"
-        },
-        {
-          "ap2Name": "Shape7",
-          "ap1ID": "id-38991",
-          "ap2ID": "id-43185"
         },
         {
           "ap2Name": "Shape6",
@@ -70606,29 +70491,14 @@
           "ap2ID": "id-38187"
         },
         {
-          "ap2Name": "Shape10",
-          "ap1ID": "id-39819",
-          "ap2ID": "id-43185"
-        },
-        {
           "ap2Name": "Shape7",
           "ap1ID": "id-39957",
           "ap2ID": "id-38187"
         },
         {
-          "ap2Name": "Shape8",
-          "ap1ID": "id-39957",
-          "ap2ID": "id-43185"
-        },
-        {
           "ap2Name": "Shape9",
           "ap1ID": "id-40347",
           "ap2ID": "id-38187"
-        },
-        {
-          "ap2Name": "Shape2",
-          "ap1ID": "id-40347",
-          "ap2ID": "id-43185"
         },
         {
           "ap2Name": "Shape10",
@@ -70646,19 +70516,9 @@
           "ap2ID": "id-38187"
         },
         {
-          "ap2Name": "Shape3",
-          "ap1ID": "id-41937",
-          "ap2ID": "id-43185"
-        },
-        {
           "ap2Name": "Shape13",
           "ap1ID": "id-42427",
           "ap2ID": "id-38187"
-        },
-        {
-          "ap2Name": "Shape9",
-          "ap1ID": "id-42427",
-          "ap2ID": "id-43185"
         }
       ],
       "fileTypeVersion": 1
