@@ -70289,79 +70289,6 @@
             }
           ],
           "fileTypeVersion": 1
-        },
-        {
-          "atomType": "Rectangle",
-          "x": 0.95,
-          "y": 0.05,
-          "uniqueID": "id-42906",
-          "ioValues": [
-            {
-              "name": "x length",
-              "ioValue": 4000
-            },
-            {
-              "name": "y length",
-              "ioValue": 3000
-            }
-          ]
-        },
-        {
-          "atomType": "Extrude",
-          "x": 0.95,
-          "y": 0.1,
-          "uniqueID": "id-42910",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "height",
-              "ioValue": 1500
-            }
-          ]
-        },
-        {
-          "atomType": "Move",
-          "x": 0.95,
-          "y": 0.15,
-          "uniqueID": "id-42914",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "xDist",
-              "ioValue": 1828.8
-            },
-            {
-              "name": "yDist",
-              "ioValue": 0,
-              "currentEquation": "0"
-            },
-            {
-              "name": "zDist",
-              "ioValue": -200
-            }
-          ]
-        },
-        {
-          "atomType": "Intersection",
-          "x": 0.95,
-          "y": 0.2,
-          "uniqueID": "id-42920",
-          "ioValues": [
-            {
-              "name": "geometry1",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "geometry2",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ]
         }
       ],
       "allConnectors": [
@@ -70411,11 +70338,6 @@
           "ap2ID": "id-37459"
         },
         {
-          "ap2Name": "geometry1",
-          "ap1ID": "id-38187",
-          "ap2ID": "id-42920"
-        },
-        {
           "ap2Name": "Shape8",
           "ap1ID": "id-38195",
           "ap2ID": "id-38187"
@@ -70459,21 +70381,6 @@
           "ap2Name": "Shape13",
           "ap1ID": "id-42427",
           "ap2ID": "id-38187"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-42906",
-          "ap2ID": "id-42910"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-42910",
-          "ap2ID": "id-42914"
-        },
-        {
-          "ap2Name": "geometry2",
-          "ap1ID": "id-42914",
-          "ap2ID": "id-42920"
         }
       ],
       "fileTypeVersion": 1
