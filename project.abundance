@@ -74098,102 +74098,6 @@
             }
           ],
           "fileTypeVersion": 1
-        },
-        {
-          "atomType": "Assembly",
-          "x": 0.9,
-          "y": 0.1,
-          "uniqueID": "id-44032",
-          "ioValues": [
-            {
-              "name": "makeDisjoint",
-              "ioValue": false
-            },
-            {
-              "name": "Shape 1",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape2",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape3",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape4",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape5",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape6",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape7",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape8",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape9",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape10",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape11",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape12",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape13",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ]
-        },
-        {
-          "atomType": "Assembly",
-          "x": 0.9,
-          "y": 0.2,
-          "uniqueID": "id-44048",
-          "ioValues": [
-            {
-              "name": "makeDisjoint",
-              "ioValue": false
-            },
-            {
-              "name": "Shape 1",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape2",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape3",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape4",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape5",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ]
         }
       ],
       "allConnectors": [
@@ -74204,18 +74108,8 @@
         },
         {
           "ap2Name": "Shape2",
-          "ap1ID": "id-37461",
-          "ap2ID": "id-44048"
-        },
-        {
-          "ap2Name": "Shape2",
           "ap1ID": "id-37641",
           "ap2ID": "id-38187"
-        },
-        {
-          "ap2Name": "Shape4",
-          "ap1ID": "id-37641",
-          "ap2ID": "id-44048"
         },
         {
           "ap2Name": "Window Openings",
@@ -74243,19 +74137,9 @@
           "ap2ID": "id-38187"
         },
         {
-          "ap2Name": "Shape11",
-          "ap1ID": "id-37942",
-          "ap2ID": "id-44032"
-        },
-        {
           "ap2Name": "Shape4",
           "ap1ID": "id-38096",
           "ap2ID": "id-38187"
-        },
-        {
-          "ap2Name": "Shape7",
-          "ap1ID": "id-38096",
-          "ap2ID": "id-44032"
         },
         {
           "ap2Name": "number or geometry",
@@ -74268,19 +74152,9 @@
           "ap2ID": "id-38187"
         },
         {
-          "ap2Name": "Shape6",
-          "ap1ID": "id-38195",
-          "ap2ID": "id-44032"
-        },
-        {
           "ap2Name": "Shape5",
           "ap1ID": "id-38991",
           "ap2ID": "id-38187"
-        },
-        {
-          "ap2Name": "Shape8",
-          "ap1ID": "id-38991",
-          "ap2ID": "id-44032"
         },
         {
           "ap2Name": "Shape6",
@@ -74294,28 +74168,13 @@
         },
         {
           "ap2Name": "Shape9",
-          "ap1ID": "id-39957",
-          "ap2ID": "id-44032"
-        },
-        {
-          "ap2Name": "Shape9",
           "ap1ID": "id-40347",
           "ap2ID": "id-38187"
-        },
-        {
-          "ap2Name": "Shape5",
-          "ap1ID": "id-40347",
-          "ap2ID": "id-44032"
         },
         {
           "ap2Name": "Shape10",
           "ap1ID": "id-40949",
           "ap2ID": "id-38187"
-        },
-        {
-          "ap2Name": "Shape4",
-          "ap1ID": "id-40949",
-          "ap2ID": "id-44032"
         },
         {
           "ap2Name": "Shape11",
@@ -74323,24 +74182,9 @@
           "ap2ID": "id-38187"
         },
         {
-          "ap2Name": "Shape2",
-          "ap1ID": "id-41650",
-          "ap2ID": "id-44032"
-        },
-        {
-          "ap2Name": "Shape 1",
-          "ap1ID": "id-41650",
-          "ap2ID": "id-44048"
-        },
-        {
           "ap2Name": "Shape12",
           "ap1ID": "id-41937",
           "ap2ID": "id-38187"
-        },
-        {
-          "ap2Name": "Shape10",
-          "ap1ID": "id-41937",
-          "ap2ID": "id-44032"
         },
         {
           "ap2Name": "Shape13",
@@ -74348,34 +74192,14 @@
           "ap2ID": "id-38187"
         },
         {
-          "ap2Name": "Shape12",
-          "ap1ID": "id-42427",
-          "ap2ID": "id-44032"
-        },
-        {
           "ap2Name": "Shape14",
           "ap1ID": "id-43455",
           "ap2ID": "id-38187"
         },
         {
-          "ap2Name": "Shape 1",
-          "ap1ID": "id-43455",
-          "ap2ID": "id-44032"
-        },
-        {
-          "ap2Name": "Shape3",
-          "ap1ID": "id-43455",
-          "ap2ID": "id-44048"
-        },
-        {
           "ap2Name": "Shape15",
           "ap1ID": "id-43904",
           "ap2ID": "id-38187"
-        },
-        {
-          "ap2Name": "Shape3",
-          "ap1ID": "id-43904",
-          "ap2ID": "id-44032"
         }
       ],
       "fileTypeVersion": 1
