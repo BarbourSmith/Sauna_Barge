@@ -51082,6 +51082,62 @@
                 {
                   "name": "Shape3",
                   "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape4",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Circle",
+              "x": 0.1,
+              "y": 0.9,
+              "uniqueID": "id-42867",
+              "ioValues": [
+                {
+                  "name": "diameter",
+                  "ioValue": 280
+                }
+              ]
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.25,
+              "y": 0.9,
+              "uniqueID": "id-42870",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 500
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.4,
+              "y": 0.9,
+              "uniqueID": "id-42874",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 1390.85
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": -603.25
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 1900
                 }
               ]
             }
@@ -51121,6 +51177,21 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-37922",
               "ap2ID": "id-37892"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-42867",
+              "ap2ID": "id-42870"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-42870",
+              "ap2ID": "id-42874"
+            },
+            {
+              "ap2Name": "Shape3",
+              "ap1ID": "id-42874",
+              "ap2ID": "id-37922"
             }
           ],
           "fileTypeVersion": 1
@@ -53803,7 +53874,7 @@
                 },
                 {
                   "name": "z-axis degrees",
-                  "ioValue": 90
+                  "ioValue": -90
                 }
               ]
             },
@@ -53819,12 +53890,11 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 598.4
+                  "ioValue": 1390.85
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 0,
-                  "currentEquation": "0"
+                  "ioValue": -603.25
                 },
                 {
                   "name": "zDist",
@@ -53914,7 +53984,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 1057.5
+                      "ioValue": 750
                     }
                   ]
                 },
@@ -53930,83 +54000,15 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 598.4
+                      "ioValue": 1390.85
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": -603.25
                     },
                     {
                       "name": "zDist",
                       "ioValue": 750
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Extrude",
-                  "x": 0.18,
-                  "y": 0.3,
-                  "uniqueID": "id-40167",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "height",
-                      "ioValue": 498.4
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Rotate",
-                  "x": 0.3,
-                  "y": 0.3,
-                  "uniqueID": "id-40171",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "x-axis degrees",
-                      "ioValue": 0,
-                      "currentEquation": "0"
-                    },
-                    {
-                      "name": "y-axis degrees",
-                      "ioValue": -90
-                    },
-                    {
-                      "name": "z-axis degrees",
-                      "ioValue": 0,
-                      "currentEquation": "0"
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Move",
-                  "x": 0.42,
-                  "y": 0.3,
-                  "uniqueID": "id-40177",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "xDist",
-                      "ioValue": 598.4
-                    },
-                    {
-                      "name": "yDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
-                    },
-                    {
-                      "name": "zDist",
-                      "ioValue": 1750
                     }
                   ]
                 },
@@ -54027,10 +54029,6 @@
                     {
                       "name": "Shape2",
                       "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "Shape3",
-                      "ioValue": "__GEOMETRY_INPUT__"
                     }
                   ]
                 },
@@ -54046,85 +54044,6 @@
                     }
                   ],
                   "selectedColor": "Black"
-                },
-                {
-                  "atomType": "Circle",
-                  "x": 0.05,
-                  "y": 0.5,
-                  "uniqueID": "id-40192",
-                  "ioValues": [
-                    {
-                      "name": "diameter",
-                      "ioValue": 220
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Extrude",
-                  "x": 0.18,
-                  "y": 0.5,
-                  "uniqueID": "id-40195",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "height",
-                      "ioValue": 275
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Rotate",
-                  "x": 0.3,
-                  "y": 0.5,
-                  "uniqueID": "id-40199",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "x-axis degrees",
-                      "ioValue": 0,
-                      "currentEquation": "0"
-                    },
-                    {
-                      "name": "y-axis degrees",
-                      "ioValue": -90
-                    },
-                    {
-                      "name": "z-axis degrees",
-                      "ioValue": 0,
-                      "currentEquation": "0"
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Move",
-                  "x": 0.42,
-                  "y": 0.5,
-                  "uniqueID": "id-40205",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "xDist",
-                      "ioValue": 100
-                    },
-                    {
-                      "name": "yDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
-                    },
-                    {
-                      "name": "zDist",
-                      "ioValue": 1750
-                    }
-                  ]
                 },
                 {
                   "atomType": "Circle",
@@ -54150,7 +54069,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 1259.3
+                      "ioValue": 1650
                     }
                   ]
                 },
@@ -54166,16 +54085,15 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -175
+                      "ioValue": 1390.85
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": -603.25
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 1637.5
+                      "ioValue": 1500
                     }
                   ]
                 },
@@ -54192,8 +54110,8 @@
                     },
                     {
                       "name": "Item Name",
-                      "ioValue": "HUUM Thru-Wall Chimney Kit (H3102) for HIVE Wood 13/17",
-                      "currentEquation": "HUUM Thru-Wall Chimney Kit (H3102) for HIVE Wood 13/17"
+                      "ioValue": "Insulated stainless chimney through the roof (115 mm flue, 225 mm outer) with ceiling support box and firestop, for HUUM HIVE Wood",
+                      "currentEquation": "Insulated stainless chimney through the roof (115 mm flue, 225 mm outer) with ceiling support box and firestop, for HUUM HIVE Wood"
                     },
                     {
                       "name": "Number Needed",
@@ -54205,15 +54123,14 @@
                     },
                     {
                       "name": "Source Link",
-                      "ioValue": "https://topture.com/products/huum-thru-wall-chimney-kit",
-                      "currentEquation": "https://topture.com/products/huum-thru-wall-chimney-kit"
+                      "ioValue": ""
                     }
                   ],
                   "BOMitem": {
-                    "BOMitemName": "HUUM Thru-Wall Chimney Kit (H3102) for HIVE Wood 13/17",
+                    "BOMitemName": "Insulated stainless chimney through the roof (115 mm flue, 225 mm outer) with ceiling support box and firestop, for HUUM HIVE Wood",
                     "numberNeeded": 1,
                     "costUSD": 0,
-                    "source": "https://topture.com/products/huum-thru-wall-chimney-kit"
+                    "source": ""
                   }
                 },
                 {
@@ -54256,16 +54173,15 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -175
+                      "ioValue": 1390.85
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": -603.25
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 2896.8
+                      "ioValue": 3150
                     }
                   ]
                 },
@@ -54309,114 +54225,15 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -175
+                      "ioValue": 1390.85
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": -603.25
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 2976.8
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Rectangle",
-                  "x": 0.55,
-                  "y": 0.85,
-                  "uniqueID": "id-40257",
-                  "ioValues": [
-                    {
-                      "name": "x length",
-                      "ioValue": 400
-                    },
-                    {
-                      "name": "y length",
-                      "ioValue": 400
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Difference",
-                  "x": 0.62,
-                  "y": 0.85,
-                  "uniqueID": "id-40261",
-                  "ioValues": [
-                    {
-                      "name": "retain",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "remove",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Extrude",
-                  "x": 0.7,
-                  "y": 0.85,
-                  "uniqueID": "id-40265",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "height",
-                      "ioValue": 3
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Rotate",
-                  "x": 0.78,
-                  "y": 0.85,
-                  "uniqueID": "id-40269",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "x-axis degrees",
-                      "ioValue": 90
-                    },
-                    {
-                      "name": "y-axis degrees",
-                      "ioValue": 0,
-                      "currentEquation": "0"
-                    },
-                    {
-                      "name": "z-axis degrees",
-                      "ioValue": 90
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Move",
-                  "x": 0.86,
-                  "y": 0.85,
-                  "uniqueID": "id-40275",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "xDist",
-                      "ioValue": -3
-                    },
-                    {
-                      "name": "yDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
-                    },
-                    {
-                      "name": "zDist",
-                      "ioValue": 1750
+                      "ioValue": 3230
                     }
                   ]
                 },
@@ -54444,14 +54261,6 @@
                     },
                     {
                       "name": "Shape4",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "Shape5",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "Shape6",
                       "ioValue": "__GEOMETRY_INPUT__"
                     }
                   ]
@@ -54490,8 +54299,201 @@
                     {
                       "name": "Shape3",
                       "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape4",
+                      "ioValue": "__GEOMETRY_INPUT__"
                     }
                   ]
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.85,
+                  "y": 0.9,
+                  "uniqueID": "id-42700",
+                  "name": "Roof Flashing Boot",
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-42702",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Circle",
+                      "x": 0.1,
+                      "y": 0.3,
+                      "uniqueID": "id-42704",
+                      "ioValues": [
+                        {
+                          "name": "diameter",
+                          "ioValue": 400
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Circle",
+                      "x": 0.1,
+                      "y": 0.7,
+                      "uniqueID": "id-42707",
+                      "ioValues": [
+                        {
+                          "name": "diameter",
+                          "ioValue": 225
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Difference",
+                      "x": 0.25,
+                      "y": 0.5,
+                      "uniqueID": "id-42710",
+                      "ioValues": [
+                        {
+                          "name": "retain",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "remove",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Extrude",
+                      "x": 0.4,
+                      "y": 0.5,
+                      "uniqueID": "id-42714",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "height",
+                          "ioValue": 60
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.55,
+                      "y": 0.5,
+                      "uniqueID": "id-42718",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 1390.85
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": -603.25
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 2235.2
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Color",
+                      "x": 0.7,
+                      "y": 0.5,
+                      "uniqueID": "id-42724",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ],
+                      "selectedColor": "Black"
+                    },
+                    {
+                      "atomType": "Add-BOM-Tag",
+                      "x": 0.85,
+                      "y": 0.5,
+                      "uniqueID": "id-42727",
+                      "name": "Add BOM Tag",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Item Name",
+                          "ioValue": "Roof flashing boot (EPDM or silicone) for 225 mm chimney on corrugated roofing",
+                          "currentEquation": "Roof flashing boot (EPDM or silicone) for 225 mm chimney on corrugated roofing"
+                        },
+                        {
+                          "name": "Number Needed",
+                          "ioValue": 1
+                        },
+                        {
+                          "name": "Cost (USD)",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "Source Link",
+                          "ioValue": ""
+                        }
+                      ],
+                      "BOMitem": {
+                        "BOMitemName": "Roof flashing boot (EPDM or silicone) for 225 mm chimney on corrugated roofing",
+                        "numberNeeded": 1,
+                        "costUSD": 0,
+                        "source": ""
+                      }
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "retain",
+                      "ap1ID": "id-42704",
+                      "ap2ID": "id-42710"
+                    },
+                    {
+                      "ap2Name": "remove",
+                      "ap1ID": "id-42707",
+                      "ap2ID": "id-42710"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-42710",
+                      "ap2ID": "id-42714"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-42714",
+                      "ap2ID": "id-42718"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-42718",
+                      "ap2ID": "id-42724"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-42724",
+                      "ap2ID": "id-42727"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-42727",
+                      "ap2ID": "id-42702"
+                    }
+                  ],
+                  "fileTypeVersion": 1
                 }
               ],
               "allConnectors": [
@@ -54502,32 +54504,12 @@
                 },
                 {
                   "ap2Name": "geometry",
-                  "ap1ID": "id-40154",
-                  "ap2ID": "id-40167"
-                },
-                {
-                  "ap2Name": "geometry",
                   "ap1ID": "id-40157",
                   "ap2ID": "id-40161"
                 },
                 {
                   "ap2Name": "Shape 1",
                   "ap1ID": "id-40161",
-                  "ap2ID": "id-40183"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-40167",
-                  "ap2ID": "id-40171"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-40171",
-                  "ap2ID": "id-40177"
-                },
-                {
-                  "ap2Name": "Shape2",
-                  "ap1ID": "id-40177",
                   "ap2ID": "id-40183"
                 },
                 {
@@ -54542,33 +54524,8 @@
                 },
                 {
                   "ap2Name": "geometry",
-                  "ap1ID": "id-40192",
-                  "ap2ID": "id-40195"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-40195",
-                  "ap2ID": "id-40199"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-40199",
-                  "ap2ID": "id-40205"
-                },
-                {
-                  "ap2Name": "Shape 1",
-                  "ap1ID": "id-40205",
-                  "ap2ID": "id-40281"
-                },
-                {
-                  "ap2Name": "geometry",
                   "ap1ID": "id-40211",
                   "ap2ID": "id-40214"
-                },
-                {
-                  "ap2Name": "remove",
-                  "ap1ID": "id-40211",
-                  "ap2ID": "id-40261"
                 },
                 {
                   "ap2Name": "geometry",
@@ -54616,31 +54573,6 @@
                   "ap2ID": "id-40281"
                 },
                 {
-                  "ap2Name": "retain",
-                  "ap1ID": "id-40257",
-                  "ap2ID": "id-40261"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-40261",
-                  "ap2ID": "id-40265"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-40265",
-                  "ap2ID": "id-40269"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-40269",
-                  "ap2ID": "id-40275"
-                },
-                {
-                  "ap2Name": "Shape5",
-                  "ap1ID": "id-40275",
-                  "ap2ID": "id-40281"
-                },
-                {
                   "ap2Name": "geometry",
                   "ap1ID": "id-40281",
                   "ap2ID": "id-40290"
@@ -54654,224 +54586,11 @@
                   "ap2Name": "number or geometry",
                   "ap1ID": "id-40293",
                   "ap2ID": "id-40152"
-                }
-              ],
-              "fileTypeVersion": 1
-            },
-            {
-              "atomType": "Molecule",
-              "x": 0.35,
-              "y": 0.85,
-              "uniqueID": "id-40299",
-              "name": "Heat Shield",
-              "topLevel": false,
-              "allAtoms": [
-                {
-                  "atomType": "Output",
-                  "x": 0.98,
-                  "y": 0.5,
-                  "uniqueID": "id-40301",
-                  "ioValues": [
-                    {
-                      "name": "number or geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    }
-                  ]
                 },
                 {
-                  "atomType": "Rectangle",
-                  "x": 0.15,
-                  "y": 0.5,
-                  "uniqueID": "id-40303",
-                  "ioValues": [
-                    {
-                      "name": "x length",
-                      "ioValue": 790
-                    },
-                    {
-                      "name": "y length",
-                      "ioValue": 1000
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Move",
-                  "x": 0.3,
-                  "y": 0.5,
-                  "uniqueID": "id-40307",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "xDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
-                    },
-                    {
-                      "name": "yDist",
-                      "ioValue": 500
-                    },
-                    {
-                      "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Extrude",
-                  "x": 0.45,
-                  "y": 0.5,
-                  "uniqueID": "id-40313",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "height",
-                      "ioValue": 12
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Rotate",
-                  "x": 0.6,
-                  "y": 0.5,
-                  "uniqueID": "id-40317",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "x-axis degrees",
-                      "ioValue": 90
-                    },
-                    {
-                      "name": "y-axis degrees",
-                      "ioValue": 0,
-                      "currentEquation": "0"
-                    },
-                    {
-                      "name": "z-axis degrees",
-                      "ioValue": 90
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Move",
-                  "x": 0.72,
-                  "y": 0.5,
-                  "uniqueID": "id-40323",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "xDist",
-                      "ioValue": 95.92
-                    },
-                    {
-                      "name": "yDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
-                    },
-                    {
-                      "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Add-BOM-Tag",
-                  "x": 0.82,
-                  "y": 0.5,
-                  "uniqueID": "id-40329",
-                  "name": "Add BOM Tag",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "Item Name",
-                      "ioValue": "Heat shield: 1/2 in fiber cement board on 1 in ceramic standoffs, 790 x 1000 mm",
-                      "currentEquation": "Heat shield: 1/2 in fiber cement board on 1 in ceramic standoffs, 790 x 1000 mm"
-                    },
-                    {
-                      "name": "Number Needed",
-                      "ioValue": 1
-                    },
-                    {
-                      "name": "Cost (USD)",
-                      "ioValue": 0
-                    },
-                    {
-                      "name": "Source Link",
-                      "ioValue": ""
-                    }
-                  ],
-                  "BOMitem": {
-                    "BOMitemName": "Heat shield: 1/2 in fiber cement board on 1 in ceramic standoffs, 790 x 1000 mm",
-                    "numberNeeded": 1,
-                    "costUSD": 0,
-                    "source": ""
-                  }
-                },
-                {
-                  "atomType": "Color",
-                  "x": 0.9,
-                  "y": 0.5,
-                  "uniqueID": "id-40336",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    }
-                  ],
-                  "selectedColor": "Grey"
-                }
-              ],
-              "allConnectors": [
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-40303",
-                  "ap2ID": "id-40307"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-40307",
-                  "ap2ID": "id-40313"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-40313",
-                  "ap2ID": "id-40317"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-40317",
-                  "ap2ID": "id-40323"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-40323",
-                  "ap2ID": "id-40329"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-40329",
-                  "ap2ID": "id-40336"
-                },
-                {
-                  "ap2Name": "number or geometry",
-                  "ap1ID": "id-40336",
-                  "ap2ID": "id-40301"
+                  "ap2Name": "Shape3",
+                  "ap1ID": "id-42700",
+                  "ap2ID": "id-40293"
                 }
               ],
               "fileTypeVersion": 1
@@ -54901,26 +54620,22 @@
                 {
                   "name": "Shape4",
                   "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "Shape5",
-                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
             },
             {
               "atomType": "Molecule",
-              "x": 0.6,
-              "y": 0.85,
-              "uniqueID": "id-41471",
-              "name": "Bench Heat Shields",
+              "x": 0.5,
+              "y": 0.8,
+              "uniqueID": "id-42735",
+              "name": "Stove Heat Shields",
               "topLevel": false,
               "allAtoms": [
                 {
                   "atomType": "Output",
                   "x": 0.98,
                   "y": 0.5,
-                  "uniqueID": "id-41473",
+                  "uniqueID": "id-42737",
                   "ioValues": [
                     {
                       "name": "number or geometry",
@@ -54929,168 +54644,670 @@
                   ]
                 },
                 {
-                  "atomType": "Rectangle",
-                  "x": 0.1,
-                  "y": 0.3,
-                  "uniqueID": "id-41475",
-                  "ioValues": [
+                  "atomType": "Molecule",
+                  "x": 0.3,
+                  "y": 0.25,
+                  "uniqueID": "id-42739",
+                  "name": "Port Wall Heat Shield",
+                  "topLevel": false,
+                  "allAtoms": [
                     {
-                      "name": "x length",
-                      "ioValue": 800
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-42741",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
                     },
                     {
-                      "name": "y length",
-                      "ioValue": 1.5
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Extrude",
-                  "x": 0.22,
-                  "y": 0.2,
-                  "uniqueID": "id-41479",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
+                      "atomType": "Rectangle",
+                      "x": 0.1,
+                      "y": 0.5,
+                      "uniqueID": "id-42743",
+                      "ioValues": [
+                        {
+                          "name": "x length",
+                          "ioValue": 909
+                        },
+                        {
+                          "name": "y length",
+                          "ioValue": 1.5
+                        }
+                      ]
                     },
                     {
-                      "name": "height",
-                      "ioValue": 520
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Move",
-                  "x": 0.35,
-                  "y": 0.1,
-                  "uniqueID": "id-41483",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
+                      "atomType": "Extrude",
+                      "x": 0.25,
+                      "y": 0.5,
+                      "uniqueID": "id-42747",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "height",
+                          "ioValue": 1600
+                        }
+                      ]
                     },
                     {
-                      "name": "xDist",
-                      "ioValue": 600
+                      "atomType": "Move",
+                      "x": 0.4,
+                      "y": 0.3,
+                      "uniqueID": "id-42751",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 1283.5
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": -979.99
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0,
+                          "currentEquation": "0"
+                        }
+                      ]
                     },
                     {
-                      "name": "yDist",
-                      "ioValue": -375.99
+                      "atomType": "Move",
+                      "x": 0.4,
+                      "y": 0.7,
+                      "uniqueID": "id-42757",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 1283.5
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": -952.99
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0,
+                          "currentEquation": "0"
+                        }
+                      ]
                     },
                     {
-                      "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Add-BOM-Tag",
-                  "x": 0.47,
-                  "y": 0.1,
-                  "uniqueID": "id-41489",
-                  "name": "Add BOM Tag",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
+                      "atomType": "Add-BOM-Tag",
+                      "x": 0.55,
+                      "y": 0.3,
+                      "uniqueID": "id-42763",
+                      "name": "Add BOM Tag",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Item Name",
+                          "ioValue": "Double heat shield on the port wall: 2 stainless sheets 909 x 1600 mm on 25 mm ceramic standoffs",
+                          "currentEquation": "Double heat shield on the port wall: 2 stainless sheets 909 x 1600 mm on 25 mm ceramic standoffs"
+                        },
+                        {
+                          "name": "Number Needed",
+                          "ioValue": 1
+                        },
+                        {
+                          "name": "Cost (USD)",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "Source Link",
+                          "ioValue": ""
+                        }
+                      ],
+                      "BOMitem": {
+                        "BOMitemName": "Double heat shield on the port wall: 2 stainless sheets 909 x 1600 mm on 25 mm ceramic standoffs",
+                        "numberNeeded": 1,
+                        "costUSD": 0,
+                        "source": ""
+                      }
                     },
                     {
-                      "name": "Item Name",
-                      "ioValue": "Bench heat shield set, one side of the stove: 3 stainless sheets 800 mm long on 25 mm ceramic standoffs",
-                      "currentEquation": "Bench heat shield set, one side of the stove: 3 stainless sheets 800 mm long on 25 mm ceramic standoffs"
+                      "atomType": "Assembly",
+                      "x": 0.7,
+                      "y": 0.5,
+                      "uniqueID": "id-42770",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": false
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
                     },
                     {
-                      "name": "Number Needed",
-                      "ioValue": 1
-                    },
-                    {
-                      "name": "Cost (USD)",
-                      "ioValue": 0
-                    },
-                    {
-                      "name": "Source Link",
-                      "ioValue": ""
+                      "atomType": "Color",
+                      "x": 0.85,
+                      "y": 0.5,
+                      "uniqueID": "id-42776",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ],
+                      "selectedColor": "Grey"
                     }
                   ],
-                  "BOMitem": {
-                    "BOMitemName": "Bench heat shield set, one side of the stove: 3 stainless sheets 800 mm long on 25 mm ceramic standoffs",
-                    "numberNeeded": 1,
-                    "costUSD": 0,
-                    "source": ""
-                  }
-                },
-                {
-                  "atomType": "Move",
-                  "x": 0.35,
-                  "y": 0.3,
-                  "uniqueID": "id-41496",
-                  "ioValues": [
+                  "allConnectors": [
                     {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-42743",
+                      "ap2ID": "id-42747"
                     },
                     {
-                      "name": "xDist",
-                      "ioValue": 600
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-42747",
+                      "ap2ID": "id-42751"
                     },
                     {
-                      "name": "yDist",
-                      "ioValue": -349.49
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-42747",
+                      "ap2ID": "id-42757"
                     },
                     {
-                      "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-42751",
+                      "ap2ID": "id-42763"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-42757",
+                      "ap2ID": "id-42770"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-42763",
+                      "ap2ID": "id-42770"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-42770",
+                      "ap2ID": "id-42776"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-42776",
+                      "ap2ID": "id-42741"
                     }
-                  ]
+                  ],
+                  "fileTypeVersion": 1
                 },
                 {
-                  "atomType": "Extrude",
-                  "x": 0.22,
+                  "atomType": "Molecule",
+                  "x": 0.3,
                   "y": 0.5,
-                  "uniqueID": "id-41502",
-                  "ioValues": [
+                  "uniqueID": "id-42779",
+                  "name": "Partition Heat Shield",
+                  "topLevel": false,
+                  "allAtoms": [
                     {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-42781",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
                     },
                     {
-                      "name": "height",
-                      "ioValue": 433
+                      "atomType": "Rectangle",
+                      "x": 0.1,
+                      "y": 0.5,
+                      "uniqueID": "id-42783",
+                      "ioValues": [
+                        {
+                          "name": "x length",
+                          "ioValue": 1.5
+                        },
+                        {
+                          "name": "y length",
+                          "ioValue": 668
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Extrude",
+                      "x": 0.25,
+                      "y": 0.5,
+                      "uniqueID": "id-42787",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "height",
+                          "ioValue": 1600
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.4,
+                      "y": 0.3,
+                      "uniqueID": "id-42791",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 1767.59
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": -669
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0,
+                          "currentEquation": "0"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.4,
+                      "y": 0.7,
+                      "uniqueID": "id-42797",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 1741.09
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": -669
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0,
+                          "currentEquation": "0"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Add-BOM-Tag",
+                      "x": 0.55,
+                      "y": 0.3,
+                      "uniqueID": "id-42803",
+                      "name": "Add BOM Tag",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Item Name",
+                          "ioValue": "Double heat shield on the partition: 2 stainless sheets 668 x 1600 mm on 25 mm ceramic standoffs",
+                          "currentEquation": "Double heat shield on the partition: 2 stainless sheets 668 x 1600 mm on 25 mm ceramic standoffs"
+                        },
+                        {
+                          "name": "Number Needed",
+                          "ioValue": 1
+                        },
+                        {
+                          "name": "Cost (USD)",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "Source Link",
+                          "ioValue": ""
+                        }
+                      ],
+                      "BOMitem": {
+                        "BOMitemName": "Double heat shield on the partition: 2 stainless sheets 668 x 1600 mm on 25 mm ceramic standoffs",
+                        "numberNeeded": 1,
+                        "costUSD": 0,
+                        "source": ""
+                      }
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.7,
+                      "y": 0.5,
+                      "uniqueID": "id-42810",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": false
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Color",
+                      "x": 0.85,
+                      "y": 0.5,
+                      "uniqueID": "id-42816",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ],
+                      "selectedColor": "Grey"
                     }
-                  ]
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-42783",
+                      "ap2ID": "id-42787"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-42787",
+                      "ap2ID": "id-42791"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-42787",
+                      "ap2ID": "id-42797"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-42791",
+                      "ap2ID": "id-42803"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-42797",
+                      "ap2ID": "id-42810"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-42803",
+                      "ap2ID": "id-42810"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-42810",
+                      "ap2ID": "id-42816"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-42816",
+                      "ap2ID": "id-42781"
+                    }
+                  ],
+                  "fileTypeVersion": 1
                 },
                 {
-                  "atomType": "Move",
-                  "x": 0.35,
-                  "y": 0.5,
-                  "uniqueID": "id-41506",
-                  "ioValues": [
+                  "atomType": "Molecule",
+                  "x": 0.3,
+                  "y": 0.75,
+                  "uniqueID": "id-42819",
+                  "name": "Bench End Heat Shield",
+                  "topLevel": false,
+                  "allAtoms": [
                     {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-42821",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
                     },
                     {
-                      "name": "xDist",
-                      "ioValue": 600
+                      "atomType": "Rectangle",
+                      "x": 0.1,
+                      "y": 0.5,
+                      "uniqueID": "id-42823",
+                      "ioValues": [
+                        {
+                          "name": "x length",
+                          "ioValue": 1.5
+                        },
+                        {
+                          "name": "y length",
+                          "ioValue": 599
+                        }
+                      ]
                     },
                     {
-                      "name": "yDist",
-                      "ioValue": -677.99
+                      "atomType": "Extrude",
+                      "x": 0.25,
+                      "y": 0.5,
+                      "uniqueID": "id-42827",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "height",
+                          "ioValue": 1100
+                        }
+                      ]
                     },
                     {
-                      "name": "zDist",
-                      "ioValue": 520
+                      "atomType": "Move",
+                      "x": 0.4,
+                      "y": 0.3,
+                      "uniqueID": "id-42831",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 571.67
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": -703.5
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0,
+                          "currentEquation": "0"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.4,
+                      "y": 0.7,
+                      "uniqueID": "id-42837",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 598.17
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": -703.5
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0,
+                          "currentEquation": "0"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Add-BOM-Tag",
+                      "x": 0.55,
+                      "y": 0.3,
+                      "uniqueID": "id-42843",
+                      "name": "Add BOM Tag",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Item Name",
+                          "ioValue": "Double heat shield at the port bench ends: 2 stainless sheets 599 x 1100 mm on 25 mm ceramic standoffs",
+                          "currentEquation": "Double heat shield at the port bench ends: 2 stainless sheets 599 x 1100 mm on 25 mm ceramic standoffs"
+                        },
+                        {
+                          "name": "Number Needed",
+                          "ioValue": 1
+                        },
+                        {
+                          "name": "Cost (USD)",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "Source Link",
+                          "ioValue": ""
+                        }
+                      ],
+                      "BOMitem": {
+                        "BOMitemName": "Double heat shield at the port bench ends: 2 stainless sheets 599 x 1100 mm on 25 mm ceramic standoffs",
+                        "numberNeeded": 1,
+                        "costUSD": 0,
+                        "source": ""
+                      }
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.7,
+                      "y": 0.5,
+                      "uniqueID": "id-42850",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": false
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Color",
+                      "x": 0.85,
+                      "y": 0.5,
+                      "uniqueID": "id-42856",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ],
+                      "selectedColor": "Grey"
                     }
-                  ]
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-42823",
+                      "ap2ID": "id-42827"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-42827",
+                      "ap2ID": "id-42831"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-42827",
+                      "ap2ID": "id-42837"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-42831",
+                      "ap2ID": "id-42843"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-42837",
+                      "ap2ID": "id-42850"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-42843",
+                      "ap2ID": "id-42850"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-42850",
+                      "ap2ID": "id-42856"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-42856",
+                      "ap2ID": "id-42821"
+                    }
+                  ],
+                  "fileTypeVersion": 1
                 },
                 {
                   "atomType": "Assembly",
-                  "x": 0.58,
-                  "y": 0.3,
-                  "uniqueID": "id-41512",
+                  "x": 0.65,
+                  "y": 0.5,
+                  "uniqueID": "id-42859",
                   "ioValues": [
                     {
                       "name": "makeDisjoint",
@@ -55113,172 +55330,28 @@
                       "ioValue": "__GEOMETRY_INPUT__"
                     }
                   ]
-                },
-                {
-                  "atomType": "Rotate",
-                  "x": 0.68,
-                  "y": 0.6,
-                  "uniqueID": "id-41519",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "x-axis degrees",
-                      "ioValue": 0,
-                      "currentEquation": "0"
-                    },
-                    {
-                      "name": "y-axis degrees",
-                      "ioValue": 0,
-                      "currentEquation": "0"
-                    },
-                    {
-                      "name": "z-axis degrees",
-                      "ioValue": 180
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Move",
-                  "x": 0.78,
-                  "y": 0.6,
-                  "uniqueID": "id-41525",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "xDist",
-                      "ioValue": 1200
-                    },
-                    {
-                      "name": "yDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
-                    },
-                    {
-                      "name": "zDist",
-                      "ioValue": 0,
-                      "currentEquation": "0"
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Assembly",
-                  "x": 0.85,
-                  "y": 0.4,
-                  "uniqueID": "id-41531",
-                  "ioValues": [
-                    {
-                      "name": "makeDisjoint",
-                      "ioValue": false
-                    },
-                    {
-                      "name": "Shape 1",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "Shape2",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "Shape3",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    }
-                  ]
-                },
-                {
-                  "atomType": "Color",
-                  "x": 0.93,
-                  "y": 0.4,
-                  "uniqueID": "id-41537",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    }
-                  ],
-                  "selectedColor": "Grey"
                 }
               ],
               "allConnectors": [
                 {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-41475",
-                  "ap2ID": "id-41479"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-41475",
-                  "ap2ID": "id-41502"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-41479",
-                  "ap2ID": "id-41483"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-41479",
-                  "ap2ID": "id-41496"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-41483",
-                  "ap2ID": "id-41489"
-                },
-                {
                   "ap2Name": "Shape 1",
-                  "ap1ID": "id-41489",
-                  "ap2ID": "id-41512"
+                  "ap1ID": "id-42739",
+                  "ap2ID": "id-42859"
                 },
                 {
                   "ap2Name": "Shape2",
-                  "ap1ID": "id-41496",
-                  "ap2ID": "id-41512"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-41502",
-                  "ap2ID": "id-41506"
+                  "ap1ID": "id-42779",
+                  "ap2ID": "id-42859"
                 },
                 {
                   "ap2Name": "Shape3",
-                  "ap1ID": "id-41506",
-                  "ap2ID": "id-41512"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-41512",
-                  "ap2ID": "id-41519"
-                },
-                {
-                  "ap2Name": "Shape 1",
-                  "ap1ID": "id-41512",
-                  "ap2ID": "id-41531"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-41519",
-                  "ap2ID": "id-41525"
-                },
-                {
-                  "ap2Name": "Shape2",
-                  "ap1ID": "id-41525",
-                  "ap2ID": "id-41531"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-41531",
-                  "ap2ID": "id-41537"
+                  "ap1ID": "id-42819",
+                  "ap2ID": "id-42859"
                 },
                 {
                   "ap2Name": "number or geometry",
-                  "ap1ID": "id-41537",
-                  "ap2ID": "id-41473"
+                  "ap1ID": "id-42859",
+                  "ap2ID": "id-42737"
                 }
               ],
               "fileTypeVersion": 1
@@ -55311,18 +55384,13 @@
               "ap2ID": "id-40339"
             },
             {
-              "ap2Name": "Shape3",
-              "ap1ID": "id-40299",
-              "ap2ID": "id-40339"
-            },
-            {
               "ap2Name": "number or geometry",
               "ap1ID": "id-40339",
               "ap2ID": "id-38197"
             },
             {
-              "ap2Name": "Shape4",
-              "ap1ID": "id-41471",
+              "ap2Name": "Shape3",
+              "ap1ID": "id-42735",
               "ap2ID": "id-40339"
             }
           ],
@@ -56663,44 +56731,6 @@
                       ]
                     },
                     {
-                      "atomType": "Circle",
-                      "x": 0.2,
-                      "y": 0.7,
-                      "uniqueID": "id-39252",
-                      "ioValues": [
-                        {
-                          "name": "diameter",
-                          "ioValue": 300
-                        }
-                      ]
-                    },
-                    {
-                      "atomType": "Move",
-                      "x": 0.4,
-                      "y": 0.7,
-                      "uniqueID": "id-39255",
-                      "ioValues": [
-                        {
-                          "name": "geometry",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "xDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
-                        },
-                        {
-                          "name": "yDist",
-                          "ioValue": 1750
-                        },
-                        {
-                          "name": "zDist",
-                          "ioValue": 0,
-                          "currentEquation": "0"
-                        }
-                      ]
-                    },
-                    {
                       "atomType": "Assembly",
                       "x": 0.65,
                       "y": 0.5,
@@ -56717,10 +56747,6 @@
                         {
                           "name": "Shape2",
                           "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "Shape3",
-                          "ioValue": "__GEOMETRY_INPUT__"
                         }
                       ]
                     }
@@ -56734,16 +56760,6 @@
                     {
                       "ap2Name": "Shape 1",
                       "ap1ID": "id-39246",
-                      "ap2ID": "id-39261"
-                    },
-                    {
-                      "ap2Name": "geometry",
-                      "ap1ID": "id-39252",
-                      "ap2ID": "id-39255"
-                    },
-                    {
-                      "ap2Name": "Shape2",
-                      "ap1ID": "id-39255",
                       "ap2ID": "id-39261"
                     },
                     {
@@ -64788,6 +64804,10 @@
                 {
                   "name": "Shape3",
                   "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape4",
+                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
             },
@@ -64922,28 +64942,244 @@
                   "currentEquation": "0"
                 }
               ]
+            },
+            {
+              "atomType": "Rectangle",
+              "x": 0.05,
+              "y": 0.85,
+              "uniqueID": "id-42647",
+              "ioValues": [
+                {
+                  "name": "x length",
+                  "ioValue": 475.92
+                },
+                {
+                  "name": "y length",
+                  "ioValue": 800
+                }
+              ]
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.12,
+              "y": 0.85,
+              "uniqueID": "id-42651",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 1100
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.19,
+              "y": 0.85,
+              "uniqueID": "id-42655",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 307.96
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": -700
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": -10
+                }
+              ]
+            },
+            {
+              "atomType": "Intersection",
+              "x": 0.3,
+              "y": 0.2,
+              "uniqueID": "id-42661",
+              "ioValues": [
+                {
+                  "name": "geometry1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "geometry2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Intersection",
+              "x": 0.3,
+              "y": 0.4,
+              "uniqueID": "id-42665",
+              "ioValues": [
+                {
+                  "name": "geometry1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "geometry2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Rectangle",
+              "x": 0.05,
+              "y": 0.95,
+              "uniqueID": "id-42669",
+              "ioValues": [
+                {
+                  "name": "x length",
+                  "ioValue": 809.4
+                },
+                {
+                  "name": "y length",
+                  "ioValue": 800
+                }
+              ]
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.12,
+              "y": 0.95,
+              "uniqueID": "id-42673",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 1100
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.19,
+              "y": 0.95,
+              "uniqueID": "id-42677",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 474.7
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": -700
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": -10
+                }
+              ]
+            },
+            {
+              "atomType": "Intersection",
+              "x": 0.3,
+              "y": 0.6,
+              "uniqueID": "id-42683",
+              "ioValues": [
+                {
+                  "name": "geometry1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "geometry2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Rotate",
+              "x": 0.4,
+              "y": 0.6,
+              "uniqueID": "id-42687",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "x-axis degrees",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "y-axis degrees",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "z-axis degrees",
+                  "ioValue": -90
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.5,
+              "y": 0.6,
+              "uniqueID": "id-42693",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 779.66
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 477.66
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                }
+              ]
             }
           ],
           "allConnectors": [
-            {
-              "ap2Name": "Shape 1",
-              "ap1ID": "id-40351",
-              "ap2ID": "id-40910"
-            },
             {
               "ap2Name": "geometry",
               "ap1ID": "id-40351",
               "ap2ID": "id-40916"
             },
             {
-              "ap2Name": "Shape2",
-              "ap1ID": "id-40630",
-              "ap2ID": "id-40910"
+              "ap2Name": "geometry1",
+              "ap1ID": "id-40351",
+              "ap2ID": "id-42661"
             },
             {
               "ap2Name": "geometry",
               "ap1ID": "id-40630",
               "ap2ID": "id-40936"
+            },
+            {
+              "ap2Name": "geometry1",
+              "ap1ID": "id-40630",
+              "ap2ID": "id-42665"
+            },
+            {
+              "ap2Name": "geometry1",
+              "ap1ID": "id-40630",
+              "ap2ID": "id-42683"
             },
             {
               "ap2Name": "Shape 1",
@@ -64974,6 +65210,66 @@
               "ap2Name": "Shape3",
               "ap1ID": "id-40942",
               "ap2ID": "id-40928"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-42647",
+              "ap2ID": "id-42651"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-42651",
+              "ap2ID": "id-42655"
+            },
+            {
+              "ap2Name": "geometry2",
+              "ap1ID": "id-42655",
+              "ap2ID": "id-42661"
+            },
+            {
+              "ap2Name": "geometry2",
+              "ap1ID": "id-42655",
+              "ap2ID": "id-42665"
+            },
+            {
+              "ap2Name": "Shape 1",
+              "ap1ID": "id-42661",
+              "ap2ID": "id-40910"
+            },
+            {
+              "ap2Name": "Shape2",
+              "ap1ID": "id-42665",
+              "ap2ID": "id-40910"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-42669",
+              "ap2ID": "id-42673"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-42673",
+              "ap2ID": "id-42677"
+            },
+            {
+              "ap2Name": "geometry2",
+              "ap1ID": "id-42677",
+              "ap2ID": "id-42683"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-42683",
+              "ap2ID": "id-42687"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-42687",
+              "ap2ID": "id-42693"
+            },
+            {
+              "ap2Name": "Shape3",
+              "ap1ID": "id-42693",
+              "ap2ID": "id-40910"
             }
           ],
           "fileTypeVersion": 1
@@ -69196,11 +69492,37 @@
                     },
                     {
                       "name": "yDist",
-                      "ioValue": -571.4
+                      "ioValue": 571.4
                     },
                     {
                       "name": "zDist",
                       "ioValue": 139.6
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.9,
+                  "y": 0.25,
+                  "uniqueID": "id-42881",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 180
                     }
                   ]
                 }
@@ -69294,12 +69616,17 @@
                 {
                   "ap2Name": "geometry",
                   "ap1ID": "id-42382",
-                  "ap2ID": "id-42389"
+                  "ap2ID": "id-42881"
                 },
                 {
                   "ap2Name": "number or geometry",
                   "ap1ID": "id-42389",
                   "ap2ID": "id-42323"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-42881",
+                  "ap2ID": "id-42389"
                 }
               ],
               "fileTypeVersion": 1

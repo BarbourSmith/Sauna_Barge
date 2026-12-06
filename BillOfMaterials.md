@@ -16,8 +16,11 @@
 |Bus bar, 12 terminals, 1/4 in stud, with cover, black|1|$0.00||
 |Ring terminal, #8 screw, 22-16 AWG|2|$0.00||
 |Stainless steel sauna door hinge (pair)|3|$0.00||
-|Heat shield: 1/2 in fiber cement board on 1 in ceramic standoffs, 790 x 1000 mm|1|$0.00||
-|Bench heat shield set, one side of the stove: 3 stainless sheets 800 mm long on 25 mm ceramic standoffs|2|$0.00||
+|Insulated stainless chimney through the roof (115 mm flue, 225 mm outer) with ceiling support box and firestop, for HUUM HIVE Wood|1|$0.00||
+|Roof flashing boot (EPDM or silicone) for 225 mm chimney on corrugated roofing|1|$0.00||
+|Double heat shield on the port wall: 2 stainless sheets 909 x 1600 mm on 25 mm ceramic standoffs|1|$0.00||
+|Double heat shield on the partition: 2 stainless sheets 668 x 1600 mm on 25 mm ceramic standoffs|1|$0.00||
+|Double heat shield at the port bench ends: 2 stainless sheets 599 x 1100 mm on 25 mm ceramic standoffs|1|$0.00||
 |Plywood, 1/2 in (15/32 in) sanded, 4 x 8 ft sheet|2|$0.00||
 |1-1/4 in closet rod with pair of rod sockets|1|$0.00||
 |Base flashing (drip edge), galvanized steel bent to profile, 12 ft|2|$0.00||
@@ -29,7 +32,6 @@
 |35mm Bearing|2|$6.78|https://amzn.to/4n8PNkd|
 |Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|1|$8.32|https://orangealuminum.com/c6305000500063/|
 |HUUM HIVE Wood 17 kW wood-burning sauna heater|1|$2350.00|https://thesaunaheater.com/products/huum-hive-wood-17|
-|HUUM Thru-Wall Chimney Kit (H3102) for HIVE Wood 13/17|1|$0.00|https://topture.com/products/huum-thru-wall-chimney-kit|
 |Swim Ladder Hinge|1|$100.00|[Amazon](https://www.amazon.com/Laorde-Stainless-Hinges-Casting-Cabinet/dp/B0CG17WC8P?tag=maslowcnc01-20)|
 |Sebnux LED bow navigation lights, red/green 2-pack, white (12V)|1|$12.79|[Amazon](https://www.amazon.com/dp/B087D6PH3N?tag=maslowcnc01-20)|
 |RED WOLF 60A waterproof circuit breaker, surface mount, manual reset|5|$79.95|[Amazon](https://www.amazon.com/dp/B08LYG7ZYF?tag=maslowcnc01-20)|
@@ -45,6 +47,6 @@
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |312|$4970.23| |
+|Total: |313|$4970.23| |
 
 _Amazon links in this list are affiliate links to fund development_
