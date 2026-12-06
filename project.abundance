@@ -54110,8 +54110,168 @@
                     {
                       "name": "Shape4",
                       "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape5",
+                      "ioValue": "__GEOMETRY_INPUT__"
                     }
                   ]
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.3,
+                  "y": 0.9,
+                  "uniqueID": "id-43386",
+                  "name": "Bench Front Heat Shield",
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-43388",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Rectangle",
+                      "x": 0.15,
+                      "y": 0.5,
+                      "uniqueID": "id-43390",
+                      "ioValues": [
+                        {
+                          "name": "x length",
+                          "ioValue": 688
+                        },
+                        {
+                          "name": "y length",
+                          "ioValue": 1.5
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Extrude",
+                      "x": 0.35,
+                      "y": 0.5,
+                      "uniqueID": "id-43394",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "height",
+                          "ioValue": 520
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.55,
+                      "y": 0.5,
+                      "uniqueID": "id-43398",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 1444
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 370.99
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0,
+                          "currentEquation": "0"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Color",
+                      "x": 0.7,
+                      "y": 0.5,
+                      "uniqueID": "id-43404",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ],
+                      "selectedColor": "Grey"
+                    },
+                    {
+                      "atomType": "Add-BOM-Tag",
+                      "x": 0.85,
+                      "y": 0.5,
+                      "uniqueID": "id-43407",
+                      "name": "Add BOM Tag",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Item Name",
+                          "ioValue": "Heat shield on the starboard lower bench front, facing the stove door: stainless sheet 688 x 520 mm on 30 mm ceramic standoffs",
+                          "currentEquation": "Heat shield on the starboard lower bench front, facing the stove door: stainless sheet 688 x 520 mm on 30 mm ceramic standoffs"
+                        },
+                        {
+                          "name": "Number Needed",
+                          "ioValue": 1
+                        },
+                        {
+                          "name": "Cost (USD)",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "Source Link",
+                          "ioValue": ""
+                        }
+                      ],
+                      "BOMitem": {
+                        "BOMitemName": "Heat shield on the starboard lower bench front, facing the stove door: stainless sheet 688 x 520 mm on 30 mm ceramic standoffs",
+                        "numberNeeded": 1,
+                        "costUSD": 0,
+                        "source": ""
+                      }
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-43390",
+                      "ap2ID": "id-43394"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-43394",
+                      "ap2ID": "id-43398"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-43398",
+                      "ap2ID": "id-43404"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-43404",
+                      "ap2ID": "id-43407"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-43407",
+                      "ap2ID": "id-43388"
+                    }
+                  ],
+                  "fileTypeVersion": 1
                 }
               ],
               "allConnectors": [
@@ -54134,6 +54294,11 @@
                   "ap2Name": "number or geometry",
                   "ap1ID": "id-42859",
                   "ap2ID": "id-42737"
+                },
+                {
+                  "ap2Name": "Shape4",
+                  "ap1ID": "id-43386",
+                  "ap2ID": "id-42859"
                 }
               ],
               "fileTypeVersion": 1
@@ -65291,78 +65456,6 @@
                   "currentEquation": "0"
                 }
               ]
-            },
-            {
-              "atomType": "Rectangle",
-              "x": 0.05,
-              "y": 0.75,
-              "uniqueID": "id-43261",
-              "ioValues": [
-                {
-                  "name": "x length",
-                  "ioValue": 885
-                },
-                {
-                  "name": "y length",
-                  "ioValue": 500
-                }
-              ]
-            },
-            {
-              "atomType": "Extrude",
-              "x": 0.12,
-              "y": 0.75,
-              "uniqueID": "id-43265",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "height",
-                  "ioValue": 1100
-                }
-              ]
-            },
-            {
-              "atomType": "Move",
-              "x": 0.19,
-              "y": 0.75,
-              "uniqueID": "id-43269",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "xDist",
-                  "ioValue": 512.5
-                },
-                {
-                  "name": "yDist",
-                  "ioValue": 550
-                },
-                {
-                  "name": "zDist",
-                  "ioValue": -10
-                }
-              ]
-            },
-            {
-              "atomType": "Intersection",
-              "x": 0.6,
-              "y": 0.8,
-              "uniqueID": "id-43275",
-              "ioValues": [
-                {
-                  "name": "geometry1",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "geometry2",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ]
             }
           ],
           "allConnectors": [
@@ -65417,9 +65510,9 @@
               "ap2ID": "id-40942"
             },
             {
-              "ap2Name": "geometry1",
+              "ap2Name": "Shape3",
               "ap1ID": "id-40942",
-              "ap2ID": "id-43275"
+              "ap2ID": "id-40928"
             },
             {
               "ap2Name": "geometry",
@@ -65480,26 +65573,6 @@
               "ap2Name": "Shape3",
               "ap1ID": "id-42693",
               "ap2ID": "id-40910"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-43261",
-              "ap2ID": "id-43265"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-43265",
-              "ap2ID": "id-43269"
-            },
-            {
-              "ap2Name": "geometry2",
-              "ap1ID": "id-43269",
-              "ap2ID": "id-43275"
-            },
-            {
-              "ap2Name": "Shape3",
-              "ap1ID": "id-43275",
-              "ap2ID": "id-40928"
             }
           ],
           "fileTypeVersion": 1

@@ -21,6 +21,7 @@
 |Double heat shield on the port wall: 2 stainless sheets 570 x 1600 mm on 30 mm ceramic standoffs|1|$0.00||
 |Double heat shield on the partition: 2 stainless sheets 668 x 1600 mm on 30 mm ceramic standoffs|1|$0.00||
 |Double heat shield at the port bench ends: 2 stainless sheets 599 x 1100 mm on 30 mm ceramic standoffs|1|$0.00||
+|Heat shield on the starboard lower bench front, facing the stove door: stainless sheet 688 x 520 mm on 30 mm ceramic standoffs|1|$0.00||
 |Plywood, 1/2 in (15/32 in) sanded, 4 x 8 ft sheet|2|$0.00||
 |1-1/4 in closet rod with pair of rod sockets|1|$0.00||
 |Base flashing (drip edge), galvanized steel bent to profile, 12 ft|2|$0.00||
@@ -48,6 +49,6 @@
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |314|$4770.23| |
+|Total: |315|$4770.23| |
 
 _Amazon links in this list are affiliate links to fund development_
