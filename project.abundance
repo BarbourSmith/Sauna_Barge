@@ -77885,6 +77885,351 @@
             }
           ],
           "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.85,
+          "y": 0.9,
+          "uniqueID": "id-44824",
+          "name": "Exterior Light",
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-44826",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.3,
+              "y": 0.5,
+              "uniqueID": "id-44828",
+              "name": "Passageway Light",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-44830",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.25,
+                  "y": 0.35,
+                  "uniqueID": "id-44832",
+                  "name": "Elbow Arm",
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-44834",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "GitHubMolecule",
+                      "x": 0.2,
+                      "y": 0.6,
+                      "uniqueID": "id-44844",
+                      "name": "torus",
+                      "ioValues": [
+                        {
+                          "name": "minor radius",
+                          "ioValue": 50
+                        },
+                        {
+                          "name": "major radius",
+                          "ioValue": 25
+                        }
+                      ],
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-44837",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Code",
+                          "x": 0.6102,
+                          "y": 0.4814,
+                          "uniqueID": "id-44838",
+                          "ioValues": [
+                            {
+                              "name": "circleShape",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "majorRadius",
+                              "ioValue": 25
+                            }
+                          ],
+                          "interpreterVersion": 0,
+                          "code": "\n      const Inputs = [\n       {inputName: \"circleShape\", type: \"geometry\", defaultValue: null},\n      {inputName: \"majorRadius\", type: \"number\", defaultValue: 10},\n      ]\n\n       let createdRectangle = library[circleShape]\n      const newPlane = new replicad.Plane().pivot(0, 'Y')\n    //Use the built-in Move function to move the shape in the X direction\n      let movedShape = await Move(createdRectangle, majorRadius, 0, 0)\n\n       const torus =  movedShape.geometry[0].sketchOnPlane(\"XZ\").revolve();\n \n      //Wrap the raw replicad geometry in our assembly format\n      let shape2 = {\n          geometry: [torus],\n          dimension: \"3D\",\n          tags: [\"createdShape\"],\n          color: '#A3CE5B',\n          plane: newPlane,\n          bom: []\n      }\n      return shape2"
+                        },
+                        {
+                          "atomType": "Circle",
+                          "x": 0.1583,
+                          "y": 0.3012,
+                          "uniqueID": "id-44839",
+                          "ioValues": [
+                            {
+                              "name": "diameter",
+                              "ioValue": 50
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Rotate",
+                          "x": 0.2992,
+                          "y": 0.3727,
+                          "uniqueID": "id-44840",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "x-axis degrees",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "y-axis degrees",
+                              "ioValue": 90
+                            },
+                            {
+                              "name": "z-axis degrees",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.4263,
+                          "y": 0.3075,
+                          "uniqueID": "id-44841",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 15
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0254,
+                          "y": 0.1538,
+                          "uniqueID": "id-44842",
+                          "name": "minor radius",
+                          "type": "number",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0254,
+                          "y": 0.2462,
+                          "uniqueID": "id-44843",
+                          "name": "major radius",
+                          "type": "number",
+                          "options": []
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-44838",
+                          "ap2ID": "id-44837"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-44839",
+                          "ap2ID": "id-44840"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-44840",
+                          "ap2ID": "id-44841"
+                        },
+                        {
+                          "ap2Name": "circleShape",
+                          "ap1ID": "id-44841",
+                          "ap2ID": "id-44838"
+                        },
+                        {
+                          "ap2Name": "diameter",
+                          "ap1ID": "id-44842",
+                          "ap2ID": "id-44839"
+                        },
+                        {
+                          "ap2Name": "majorRadius",
+                          "ap1ID": "id-44843",
+                          "ap2ID": "id-44838"
+                        }
+                      ],
+                      "parentRepo": {
+                        "owner": "alzatin",
+                        "repoName": "torus",
+                        "privateRepo": false,
+                        "dateModified": "2025-10-06T20:38:18Z"
+                      },
+                      "unitsKey": "MM",
+                      "fileTypeVersion": 1,
+                      "scaleToProjectUnits": true,
+                      "lastReloadedFromGithubAt": 1796600157761
+                    }
+                  ],
+                  "allConnectors": [],
+                  "fileTypeVersion": 1
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.25,
+                  "y": 0.65,
+                  "uniqueID": "id-44868",
+                  "name": "Glass Globe",
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-44870",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "GitHubMolecule",
+                      "x": 0.2,
+                      "y": 0.6,
+                      "uniqueID": "id-44877",
+                      "name": "Sphere",
+                      "ioValues": [
+                        {
+                          "name": "Radius",
+                          "ioValue": 61
+                        }
+                      ],
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-44873",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Code",
+                          "x": 0.458,
+                          "y": 0.5091,
+                          "uniqueID": "id-44874",
+                          "ioValues": [
+                            {
+                              "name": "radius",
+                              "ioValue": 61
+                            }
+                          ],
+                          "interpreterVersion": 0,
+                          "code": "//Inputs:[radius];\n\n//let shape = replicad.makeSphere(radius)\n\nconst newPlane = new replicad.Plane().pivot(0, 'Y');\n\n return { geometry: [replicad.makeSphere(radius)], tags: [],\n      color: '#A3CE5B',\n      bom:[],\n      plane: newPlane}\n\n\n    /**\n    To Use the Code Atom, enter your inputs to the input list a.e Inputs:[shape, height]\n    If your input is connected to another atom with a replicad geometry you can access its geometry by looking up its ID in your library. a.e library[Input1].geometry[0] \n    Use any replicad available methods to modify your geometry. Learn more about all of the available methods at \n    https://replicad.xyz/docs/introapp/UserGuide.html \n    Return a replicad object that includes geometry, color, tags and plane. \n\n\n    Example Code Atom:\n\n      Inputs:[shape, x];\n\n      let finalShape = library[shape].geometry[0].clone.translate[x,0,0]\n\n      return {geometry: finalShape, color: library[shape].color, plane: library[shape].plane, tags: library[shape].tags }\n\n      - See more examples at _______ \n\n\n    */\n"
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0254,
+                          "y": 0.1538,
+                          "uniqueID": "id-44875",
+                          "name": "Radius",
+                          "type": "number",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Constant",
+                          "x": 0.2471,
+                          "y": 0.8576,
+                          "uniqueID": "id-44876",
+                          "value": 10
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-44874",
+                          "ap2ID": "id-44873"
+                        },
+                        {
+                          "ap2Name": "radius",
+                          "ap1ID": "id-44875",
+                          "ap2ID": "id-44874"
+                        }
+                      ],
+                      "parentRepo": {
+                        "owner": "alzatin",
+                        "repoName": "Sphere",
+                        "privateRepo": false
+                      },
+                      "unitsKey": "Inches",
+                      "fileTypeVersion": 1,
+                      "scaleToProjectUnits": true,
+                      "lastReloadedFromGithubAt": 1796600158805
+                    }
+                  ],
+                  "allConnectors": [],
+                  "fileTypeVersion": 1
+                }
+              ],
+              "allConnectors": [],
+              "fileTypeVersion": 1
+            }
+          ],
+          "allConnectors": [],
+          "fileTypeVersion": 1
         }
       ],
       "allConnectors": [
@@ -189274,8 +189619,8 @@
     },
     {
       "atomType": "GitHubMolecule",
-      "x": 0.8221,
-      "y": 0.8017,
+      "x": 0.8274,
+      "y": 0.7932,
       "uniqueID": "id-42598",
       "name": "Cross-Section",
       "ioValues": [
