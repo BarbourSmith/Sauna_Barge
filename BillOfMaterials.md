@@ -41,6 +41,10 @@
 |Wooden sauna bucket (about 4 L) with ladle|1|$0.00||
 |Sauna thermometer and hygrometer, 130 mm dial|1|$0.00||
 |Brass ship passageway light: 90 degree elbow arm, caged glass globe, about 355 mm tall with 245 mm projection, weatherproof, LED bulb|1|$0.00||
+|Indoor direct-vent propane tankless water heater (compact, about 520 x 350 x 160 mm) with horizontal concentric vent kit through the port wall|1|$0.00||
+|1/2 in PEX supply lines (red hot, blue cold), about 2 m, with fittings and wall clips|1|$0.00||
+|Propane supply line to the heater with quarter-turn gas shutoff (tank and regulator not modeled)|1|$0.00||
+|Brass exposed outdoor shower set: 2 quarter-turn valves, riser, 350 mm arm, 200 mm rain head and wall brackets|1|$0.00||
 |1/4in by 4 in Low Profile Bolt |4|$4.00|https://amzn.to/4fCtj98|
 |35mm Bearing|2|$6.78|https://amzn.to/4n8PNkd|
 |Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|1|$8.32|https://orangealuminum.com/c6305000500063/|
@@ -60,6 +64,6 @@
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |330|$4770.23| |
+|Total: |334|$4770.23| |
 
 _Amazon links in this list are affiliate links to fund development_
