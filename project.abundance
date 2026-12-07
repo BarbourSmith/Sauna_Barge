@@ -101135,8 +101135,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.6065,
-          "y": 0.7649,
+          "x": 0.5972,
+          "y": 0.7394,
           "uniqueID": "id-4668",
           "ioValues": [
             {
@@ -101149,7 +101149,8 @@
             },
             {
               "name": "yDist",
-              "ioValue": -450
+              "ioValue": 0,
+              "currentEquation": "0"
             },
             {
               "name": "zDist",
