@@ -2,7 +2,7 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
-|New Item|39|$0.00||
+|New Item|33|$0.00||
 |8' 2x6 Trex Board|16|$0.00||
 |Home Depot U Bolt|4|$19.96||
 |25mm M3 Bolt|32|$0.00||
@@ -64,6 +64,6 @@
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |334|$4770.23| |
+|Total: |328|$4770.23| |
 
 _Amazon links in this list are affiliate links to fund development_
