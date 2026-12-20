@@ -49081,8 +49081,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.2758,
-      "y": 0.779,
+      "x": 0.2712,
+      "y": 0.7761,
       "uniqueID": "id-37457",
       "name": "Barge Sauna",
       "topLevel": false,
@@ -70152,8 +70152,8 @@
             },
             {
               "atomType": "Assembly",
-              "x": 0.45,
-              "y": 0.5,
+              "x": 0.5536,
+              "y": 0.3816,
               "uniqueID": "id-40910",
               "ioValues": [
                 {
@@ -70170,10 +70170,6 @@
                 },
                 {
                   "name": "Shape3",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "Shape4",
                   "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
@@ -70464,8 +70460,8 @@
             },
             {
               "atomType": "Rotate",
-              "x": 0.4,
-              "y": 0.6,
+              "x": 0.3829,
+              "y": 0.637,
               "uniqueID": "id-42687",
               "ioValues": [
                 {
@@ -70488,8 +70484,8 @@
             },
             {
               "atomType": "Move",
-              "x": 0.5,
-              "y": 0.6,
+              "x": 0.4497,
+              "y": 0.5918,
               "uniqueID": "id-42693",
               "ioValues": [
                 {
@@ -70621,11 +70617,6 @@
               "ap2Name": "geometry",
               "ap1ID": "id-42687",
               "ap2ID": "id-42693"
-            },
-            {
-              "ap2Name": "Shape3",
-              "ap1ID": "id-42693",
-              "ap2ID": "id-40910"
             }
           ],
           "fileTypeVersion": 1
@@ -199803,7 +199794,7 @@
     },
     {
       "atomType": "GitHubMolecule",
-      "x": 0.8069,
+      "x": 0.8102,
       "y": 0.2749,
       "uniqueID": "id-41579",
       "name": "Cross-Section",
