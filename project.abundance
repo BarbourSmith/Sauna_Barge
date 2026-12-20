@@ -100016,8 +100016,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.287,
-          "y": 0.4958,
+          "x": 0.2189,
+          "y": 0.4398,
           "uniqueID": "id-4624",
           "name": "Electronics Crate",
           "topLevel": false,
@@ -100436,10 +100436,6 @@
                     {
                       "name": "Length (Y)",
                       "ioValue": 120
-                    },
-                    {
-                      "name": "Geometry",
-                      "ioValue": 10
                     }
                   ],
                   "topLevel": false,
@@ -199731,6 +199727,84 @@
           "unitsKey": "MM",
           "fileTypeVersion": 1,
           "scaleToProjectUnits": true
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.3188,
+          "y": 0.3977,
+          "uniqueID": "id-74418",
+          "name": "Molecule",
+          "ioValues": [
+            {
+              "name": "input",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "input_1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-74420",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0187,
+              "y": 0.1136,
+              "uniqueID": "id-74422",
+              "name": "input",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0187,
+              "y": 0.5562,
+              "uniqueID": "id-74425",
+              "name": "input_1",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Assembly",
+              "x": 0.2579,
+              "y": 0.5335,
+              "uniqueID": "id-74428",
+              "ioValues": [
+                {
+                  "name": "makeDisjoint",
+                  "ioValue": true
+                },
+                {
+                  "name": "Shape 1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "Shape 1",
+              "ap1ID": "id-74425",
+              "ap2ID": "id-74428"
+            }
+          ],
+          "fileTypeVersion": 1
         }
       ],
       "allConnectors": [
@@ -199748,6 +199822,11 @@
           "ap2Name": "Shape 1",
           "ap1ID": "id-4623",
           "ap2ID": "id-4667"
+        },
+        {
+          "ap2Name": "input",
+          "ap1ID": "id-4624",
+          "ap2ID": "id-74418"
         },
         {
           "ap2Name": "number or geometry",
@@ -199788,13 +199867,18 @@
           "ap2Name": "geometry",
           "ap1ID": "id-4910",
           "ap2ID": "id-4622"
+        },
+        {
+          "ap2Name": "input_1",
+          "ap1ID": "id-4910",
+          "ap2ID": "id-74418"
         }
       ],
       "fileTypeVersion": 1
     },
     {
       "atomType": "GitHubMolecule",
-      "x": 0.8102,
+      "x": 0.8168,
       "y": 0.2749,
       "uniqueID": "id-41579",
       "name": "Cross-Section",
