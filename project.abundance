@@ -199778,13 +199778,13 @@
             },
             {
               "atomType": "Assembly",
-              "x": 0.2579,
-              "y": 0.5335,
+              "x": 0.2659,
+              "y": 0.5271,
               "uniqueID": "id-74428",
               "ioValues": [
                 {
                   "name": "makeDisjoint",
-                  "ioValue": true
+                  "ioValue": false
                 },
                 {
                   "name": "Shape 1",
@@ -199793,11 +199793,20 @@
                 {
                   "name": "Shape2",
                   "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape3",
+                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
             }
           ],
           "allConnectors": [
+            {
+              "ap2Name": "Shape2",
+              "ap1ID": "id-74422",
+              "ap2ID": "id-74428"
+            },
             {
               "ap2Name": "Shape 1",
               "ap1ID": "id-74425",
