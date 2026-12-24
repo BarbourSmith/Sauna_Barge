@@ -72456,94 +72456,6 @@
             {
               "atomType": "Rectangle",
               "x": 0.05,
-              "y": 0.85,
-              "uniqueID": "id-42647",
-              "ioValues": [
-                {
-                  "name": "x length",
-                  "ioValue": 1023
-                },
-                {
-                  "name": "y length",
-                  "ioValue": 800
-                }
-              ]
-            },
-            {
-              "atomType": "Extrude",
-              "x": 0.12,
-              "y": 0.85,
-              "uniqueID": "id-42651",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "height",
-                  "ioValue": 1100
-                }
-              ]
-            },
-            {
-              "atomType": "Move",
-              "x": 0.19,
-              "y": 0.85,
-              "uniqueID": "id-42655",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "xDist",
-                  "ioValue": 581.5
-                },
-                {
-                  "name": "yDist",
-                  "ioValue": -700
-                },
-                {
-                  "name": "zDist",
-                  "ioValue": -10
-                }
-              ]
-            },
-            {
-              "atomType": "Intersection",
-              "x": 0.3,
-              "y": 0.2,
-              "uniqueID": "id-42661",
-              "ioValues": [
-                {
-                  "name": "geometry1",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "geometry2",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ]
-            },
-            {
-              "atomType": "Intersection",
-              "x": 0.3,
-              "y": 0.4,
-              "uniqueID": "id-42665",
-              "ioValues": [
-                {
-                  "name": "geometry1",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "geometry2",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ]
-            },
-            {
-              "atomType": "Rectangle",
-              "x": 0.05,
               "y": 0.95,
               "uniqueID": "id-42669",
               "ioValues": [
@@ -72664,24 +72576,24 @@
           ],
           "allConnectors": [
             {
+              "ap2Name": "Shape 1",
+              "ap1ID": "id-40351",
+              "ap2ID": "id-40910"
+            },
+            {
               "ap2Name": "geometry",
               "ap1ID": "id-40351",
               "ap2ID": "id-40916"
             },
             {
-              "ap2Name": "geometry1",
-              "ap1ID": "id-40351",
-              "ap2ID": "id-42661"
+              "ap2Name": "Shape2",
+              "ap1ID": "id-40630",
+              "ap2ID": "id-40910"
             },
             {
               "ap2Name": "geometry",
               "ap1ID": "id-40630",
               "ap2ID": "id-40936"
-            },
-            {
-              "ap2Name": "geometry1",
-              "ap1ID": "id-40630",
-              "ap2ID": "id-42665"
             },
             {
               "ap2Name": "geometry1",
@@ -72717,36 +72629,6 @@
               "ap2Name": "Shape3",
               "ap1ID": "id-40942",
               "ap2ID": "id-40928"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-42647",
-              "ap2ID": "id-42651"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-42651",
-              "ap2ID": "id-42655"
-            },
-            {
-              "ap2Name": "geometry2",
-              "ap1ID": "id-42655",
-              "ap2ID": "id-42661"
-            },
-            {
-              "ap2Name": "geometry2",
-              "ap1ID": "id-42655",
-              "ap2ID": "id-42665"
-            },
-            {
-              "ap2Name": "Shape 1",
-              "ap1ID": "id-42661",
-              "ap2ID": "id-40910"
-            },
-            {
-              "ap2Name": "Shape2",
-              "ap1ID": "id-42665",
-              "ap2ID": "id-40910"
             },
             {
               "ap2Name": "geometry",
