@@ -17,11 +17,11 @@
 |Ring terminal, #8 screw, 22-16 AWG|2|$0.00||
 |Sauna glass door: 8 mm bronze-tinted tempered glass, 646 x 1796 mm, with 2 clamp hinges and a wooden handle|1|$0.00||
 |Stainless steel sauna door hinge (pair)|2|$0.00||
-|Insulated stainless chimney through the roof (115 mm flue, 225 mm outer) with ceiling support box and firestop, for HUUM HIVE Wood|1|$0.00||
+|Insulated stainless chimney through the roof (115 mm flue, 225 mm outer) with ceiling support box and firestop, for Harvia M3|1|$0.00||
 |Roof flashing boot (EPDM or silicone) for 225 mm chimney on corrugated roofing|1|$0.00||
 |Double heat shield on the port wall: 2 stainless sheets 570 x 1600 mm on 30 mm ceramic standoffs|1|$0.00||
-|Double heat shield on the partition: 2 stainless sheets 668 x 1600 mm on 30 mm ceramic standoffs|1|$0.00||
-|Double heat shield at the port bench ends: 2 stepped stainless sheets following the bench profile (978 mm high over the upper bench, 501.5 mm over the lower), on 30 mm ceramic standoffs|1|$0.00||
+|Heat shield on the partition: stainless sheet 668 x 1600 mm on 50 mm ceramic standoffs|1|$0.00||
+|Heat shield at the port bench ends: stepped stainless sheet following the bench profile (978 mm high over the upper bench, 501.5 mm over the lower), on 50 mm ceramic standoffs|1|$0.00||
 |Heat shield on the starboard lower bench front, facing the stove door: stainless sheet 688 x 520 mm in 3 pieces, each on 30 mm ceramic standoffs on its bench front panel|1|$0.00||
 |Plywood, 1/2 in (15/32 in) sanded, 4 x 8 ft sheet|2|$0.00||
 |Portable toilet hold-down brackets (pair), stainless, screwed to the floor|1|$0.00||
@@ -49,7 +49,8 @@
 |35mm Bearing|2|$6.78|https://amzn.to/4n8PNkd|
 |Everbilt 3-1/2 in. stainless steel adjustable staple safety hasp (33777)|3|$24.81|https://homedepot.com/p/Everbilt-3-1-2-in-Stainless-Steel-Adjustable-Staple-Safety-Hasp-33777/327599555|
 |Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|3|$24.96|https://orangealuminum.com/c6305000500063/|
-|HUUM HIVE Wood 13 kW wood-burning sauna heater|1|$2150.00|https://thesaunaheater.com/products/huum-hive-wood-13|
+|Harvia M3 wood-burning sauna stove, 16.5 kW (WKM3)|1|$969.00|https://saunamarketplace.com/product/harvia-m3/|
+|Harvia AC3020 split-face olivine diabase sauna stones, 4-6 in, 44.1 lb box (the M3 holds 66 lb)|2|$124.00|https://saunamarketplace.com/product/harvia-sauna-rocks/?attribute_pa_model=ac3020|
 |Master Lock 1SSTRILFHC stainless marine padlock (keyed-alike 3-pack, $54.99)|3|$54.99|https://www.acehardware.com/departments/hardware/safety-and-security/padlocks/5006953|
 |Swim Ladder Hinge|1|$100.00|[Amazon](https://www.amazon.com/Laorde-Stainless-Hinges-Casting-Cabinet/dp/B0CG17WC8P?tag=maslowcnc01-20)|
 |Sebnux LED bow navigation lights, red/green 2-pack, white (12V)|1|$12.79|[Amazon](https://www.amazon.com/dp/B087D6PH3N?tag=maslowcnc01-20)|
@@ -67,6 +68,6 @@
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |342|$4981.99| |
+|Total: |344|$3924.99| |
 
 _Amazon links in this list are affiliate links to fund development_
