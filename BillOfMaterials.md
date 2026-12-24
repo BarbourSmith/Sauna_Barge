@@ -10,6 +10,9 @@
 |1.25in screw|20|$0.00||
 |M3 nylon-insert locknut, stainless|24|$0.00||
 |40mm M3 Bolt|2|$0.00||
+|M8 washer, stainless|32|$0.00||
+|M8 nylon-insert locknut, stainless|16|$0.00||
+|M8 x 65 mm hex bolt, stainless|16|$0.00||
 |8 AWG copper battery cable lug, 1/4 in hole|12|$0.00||
 |8 AWG copper battery cable lug, 5/16 in hole|10|$0.00||
 |Bus bar, 12 terminals, 1/4 in stud, with cover, red|1|$0.00||
@@ -65,6 +68,6 @@
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |341|$4308.89| |
+|Total: |405|$4308.89| |
 
 _Amazon links in this list are affiliate links to fund development_
