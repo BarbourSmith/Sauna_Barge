@@ -28,8 +28,8 @@
       "allAtoms": [
         {
           "atomType": "Molecule",
-          "x": 0.78,
-          "y": 0.8722,
+          "x": 0.4,
+          "y": 0.238,
           "uniqueID": "id-122109",
           "name": "Side Railings",
           "ioValues": [
@@ -9134,6 +9134,58 @@
             }
           ],
           "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Assembly",
+          "x": 0.52,
+          "y": 0.1944,
+          "uniqueID": "id-124784",
+          "ioValues": [
+            {
+              "name": "makeDisjoint",
+              "ioValue": false
+            },
+            {
+              "name": "Shape 1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape2",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape3",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Assembly",
+          "x": 0.67,
+          "y": 0.3194,
+          "uniqueID": "id-124790",
+          "ioValues": [
+            {
+              "name": "makeDisjoint",
+              "ioValue": false
+            },
+            {
+              "name": "Shape 1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape2",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape3",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape4",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
         },
         {
           "atomType": "Output",
@@ -56913,9 +56965,24 @@
       ],
       "allConnectors": [
         {
+          "ap2Name": "Shape2",
+          "ap1ID": "id-122109",
+          "ap2ID": "id-124784"
+        },
+        {
+          "ap2Name": "Shape3",
+          "ap1ID": "id-122109",
+          "ap2ID": "id-124790"
+        },
+        {
           "ap2Name": "Shape8",
           "ap1ID": "id-122109",
           "ap2ID": "id-2364"
+        },
+        {
+          "ap2Name": "Shape2",
+          "ap1ID": "id-2069",
+          "ap2ID": "id-124790"
         },
         {
           "ap2Name": "Shape7",
@@ -56988,6 +57055,11 @@
           "ap2ID": "id-2557"
         },
         {
+          "ap2Name": "Shape 1",
+          "ap1ID": "id-2564",
+          "ap2ID": "id-124784"
+        },
+        {
           "ap2Name": "Shape 2",
           "ap1ID": "id-2564",
           "ap2ID": "id-2364"
@@ -57016,6 +57088,11 @@
           "ap2Name": "Shape5",
           "ap1ID": "id-3872",
           "ap2ID": "id-2364"
+        },
+        {
+          "ap2Name": "Shape 1",
+          "ap1ID": "id-3925",
+          "ap2ID": "id-124790"
         },
         {
           "ap2Name": "Shape6",
