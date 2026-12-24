@@ -49,7 +49,6 @@
 |Harvia M3 wood-burning sauna stove, 16.5 kW (WKM3)|1|$969.00|https://saunamarketplace.com/product/harvia-m3/|
 |Harvia AC3020 split-face olivine diabase sauna stones, 4-6 in, 44.1 lb box (the M3 holds 66 lb)|2|$124.00|https://saunamarketplace.com/product/harvia-sauna-rocks/?attribute_pa_model=ac3020|
 |Master Lock 1SSTRILFHC stainless marine padlock (keyed-alike 3-pack, $54.99)|3|$54.99|https://www.acehardware.com/departments/hardware/safety-and-security/padlocks/5006953|
-|Swim Ladder Hinge|1|$100.00|[Amazon](https://www.amazon.com/Laorde-Stainless-Hinges-Casting-Cabinet/dp/B0CG17WC8P?tag=maslowcnc01-20)|
 |Sebnux LED bow navigation lights, red/green 2-pack, white (12V)|1|$12.79|[Amazon](https://www.amazon.com/dp/B087D6PH3N?tag=maslowcnc01-20)|
 |RED WOLF 60A waterproof circuit breaker, surface mount, manual reset|5|$79.95|[Amazon](https://www.amazon.com/dp/B08LYG7ZYF?tag=maslowcnc01-20)|
 |Nilight 30 A RV shore power inlet, 125 V, NEMA L5-30P (50397RV)|1|$19.54|[Amazon](https://www.amazon.com/dp/B0CPSHZDF4?tag=maslowcnc01-20)|
@@ -61,10 +60,11 @@
 |TRUVALUX 12V 100Ah LiFePO4 battery, Group 24, Bluetooth|8|$1519.92|[Amazon](https://www.amazon.com/dp/B0DZXDWJXR?tag=maslowcnc01-20)|
 |Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)|5|$39.99|[Amazon](https://www.amazon.com/dp/B0F9WGB8Y8?tag=maslowcnc01-20)|
 |KeBen heavy duty power strip surge protector, individual switches, 6 ft, 15 A|1|$24.99|[Amazon](https://www.amazon.com/dp/B0G8J8RVSD?tag=maslowcnc01-20)|
+|VEVOR 4-step telescoping stainless boat ladder, model 8341SH4|1|$74.90|[Amazon](https://www.amazon.com/dp/B0GWZPPNJC?tag=maslowcnc01-20)|
 |Sea-Dog 205142-1 butt hinge, 316 stainless, 2 x 2 in|6|$115.32|https://www.fisheriessupply.com/sea-dog-line-butt-hinge-205140-2/205142-1|
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |341|$4333.99| |
+|Total: |341|$4308.89| |
 
 _Amazon links in this list are affiliate links to fund development_
