@@ -58297,7 +58297,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 750
+                      "ioValue": 200
                     }
                   ]
                 },
@@ -58382,7 +58382,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 1335
+                      "ioValue": 1885
                     }
                   ]
                 },
@@ -58406,7 +58406,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 1500
+                      "ioValue": 950
                     }
                   ]
                 },
@@ -58423,8 +58423,8 @@
                     },
                     {
                       "name": "Item Name",
-                      "ioValue": "Insulated stainless chimney through the roof (115 mm flue, 225 mm outer) with ceiling support box and firestop, for Harvia M3",
-                      "currentEquation": "Insulated stainless chimney through the roof (115 mm flue, 225 mm outer) with ceiling support box and firestop, for Harvia M3"
+                      "ioValue": "Insulated stainless chimney through the roof (115 mm flue, 225 mm outer, 1.9 m insulated) with ceiling support box, firestop and radiation cover for the short bare pipe, for Harvia M3",
+                      "currentEquation": "Insulated stainless chimney through the roof (115 mm flue, 225 mm outer, 1.9 m insulated) with ceiling support box, firestop and radiation cover for the short bare pipe, for Harvia M3"
                     },
                     {
                       "name": "Number Needed",
@@ -58440,7 +58440,7 @@
                     }
                   ],
                   "BOMitem": {
-                    "BOMitemName": "Insulated stainless chimney through the roof (115 mm flue, 225 mm outer) with ceiling support box and firestop, for Harvia M3",
+                    "BOMitemName": "Insulated stainless chimney through the roof (115 mm flue, 225 mm outer, 1.9 m insulated) with ceiling support box, firestop and radiation cover for the short bare pipe, for Harvia M3",
                     "numberNeeded": 1,
                     "costUSD": 0,
                     "source": ""
@@ -59234,7 +59234,7 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 570
+                          "ioValue": 593
                         },
                         {
                           "name": "y length",
@@ -59319,8 +59319,8 @@
                         },
                         {
                           "name": "Item Name",
-                          "ioValue": "Double heat shield on the port wall: 2 stainless sheets 570 x 1600 mm on 30 mm ceramic standoffs",
-                          "currentEquation": "Double heat shield on the port wall: 2 stainless sheets 570 x 1600 mm on 30 mm ceramic standoffs"
+                          "ioValue": "Double heat shield on the port wall: 2 stainless sheets 593 x 1600 mm on 30 mm ceramic standoffs",
+                          "currentEquation": "Double heat shield on the port wall: 2 stainless sheets 593 x 1600 mm on 30 mm ceramic standoffs"
                         },
                         {
                           "name": "Number Needed",
@@ -59336,7 +59336,7 @@
                         }
                       ],
                       "BOMitem": {
-                        "BOMitemName": "Double heat shield on the port wall: 2 stainless sheets 570 x 1600 mm on 30 mm ceramic standoffs",
+                        "BOMitemName": "Double heat shield on the port wall: 2 stainless sheets 593 x 1600 mm on 30 mm ceramic standoffs",
                         "numberNeeded": 1,
                         "costUSD": 0,
                         "source": ""
@@ -59652,8 +59652,8 @@
                         },
                         {
                           "name": "Item Name",
-                          "ioValue": "Heat shield at the port bench ends: stepped stainless sheet following the bench profile (978 mm high over the upper bench, 501.5 mm over the lower), on 50 mm ceramic standoffs",
-                          "currentEquation": "Heat shield at the port bench ends: stepped stainless sheet following the bench profile (978 mm high over the upper bench, 501.5 mm over the lower), on 50 mm ceramic standoffs"
+                          "ioValue": "Heat shield at the port bench ends: stainless sheet 639 x 978 mm on 50 mm ceramic standoffs",
+                          "currentEquation": "Heat shield at the port bench ends: stainless sheet 639 x 978 mm on 50 mm ceramic standoffs"
                         },
                         {
                           "name": "Number Needed",
@@ -59669,7 +59669,7 @@
                         }
                       ],
                       "BOMitem": {
-                        "BOMitemName": "Heat shield at the port bench ends: stepped stainless sheet following the bench profile (978 mm high over the upper bench, 501.5 mm over the lower), on 50 mm ceramic standoffs",
+                        "BOMitemName": "Heat shield at the port bench ends: stainless sheet 639 x 978 mm on 50 mm ceramic standoffs",
                         "numberNeeded": 1,
                         "costUSD": 0,
                         "source": ""
@@ -59691,46 +59691,6 @@
                     {
                       "atomType": "Rectangle",
                       "x": 0.1,
-                      "y": 0.15,
-                      "uniqueID": "id-45360",
-                      "ioValues": [
-                        {
-                          "name": "x length",
-                          "ioValue": 337.26
-                        },
-                        {
-                          "name": "y length",
-                          "ioValue": 978
-                        }
-                      ]
-                    },
-                    {
-                      "atomType": "Move",
-                      "x": 0.2,
-                      "y": 0.15,
-                      "uniqueID": "id-45364",
-                      "ioValues": [
-                        {
-                          "name": "geometry",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "xDist",
-                          "ioValue": -834.37
-                        },
-                        {
-                          "name": "yDist",
-                          "ioValue": 489
-                        },
-                        {
-                          "name": "zDist",
-                          "ioValue": 0
-                        }
-                      ]
-                    },
-                    {
-                      "atomType": "Rectangle",
-                      "x": 0.1,
                       "y": 0.35,
                       "uniqueID": "id-45370",
                       "ioValues": [
@@ -59740,7 +59700,7 @@
                         },
                         {
                           "name": "y length",
-                          "ioValue": 501.5
+                          "ioValue": 978
                         }
                       ]
                     },
@@ -59760,30 +59720,13 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 250.75
+                          "ioValue": 489
                         },
                         {
                           "name": "zDist",
                           "ioValue": 0
                         }
                       ]
-                    },
-                    {
-                      "atomType": "Fusion",
-                      "x": 0.3,
-                      "y": 0.25,
-                      "uniqueID": "id-45380",
-                      "ioValues": [
-                        {
-                          "name": "Shape 1",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "Shape2",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        }
-                      ],
-                      "unionType": "Fusion"
                     },
                     {
                       "atomType": "Rotate",
@@ -59833,27 +59776,12 @@
                     },
                     {
                       "ap2Name": "geometry",
-                      "ap1ID": "id-45360",
-                      "ap2ID": "id-45364"
-                    },
-                    {
-                      "ap2Name": "Shape 1",
-                      "ap1ID": "id-45364",
-                      "ap2ID": "id-45380"
-                    },
-                    {
-                      "ap2Name": "geometry",
                       "ap1ID": "id-45370",
                       "ap2ID": "id-45374"
                     },
                     {
-                      "ap2Name": "Shape2",
-                      "ap1ID": "id-45374",
-                      "ap2ID": "id-45380"
-                    },
-                    {
                       "ap2Name": "geometry",
-                      "ap1ID": "id-45380",
+                      "ap1ID": "id-45374",
                       "ap2ID": "id-42827"
                     },
                     {

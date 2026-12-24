@@ -17,11 +17,11 @@
 |Ring terminal, #8 screw, 22-16 AWG|2|$0.00||
 |Sauna glass door: 8 mm bronze-tinted tempered glass, 646 x 1796 mm, with 2 clamp hinges and a wooden handle|1|$0.00||
 |Stainless steel sauna door hinge (pair)|2|$0.00||
-|Insulated stainless chimney through the roof (115 mm flue, 225 mm outer) with ceiling support box and firestop, for Harvia M3|1|$0.00||
+|Insulated stainless chimney through the roof (115 mm flue, 225 mm outer, 1.9 m insulated) with ceiling support box, firestop and radiation cover for the short bare pipe, for Harvia M3|1|$0.00||
 |Roof flashing boot (EPDM or silicone) for 225 mm chimney on corrugated roofing|1|$0.00||
-|Double heat shield on the port wall: 2 stainless sheets 570 x 1600 mm on 30 mm ceramic standoffs|1|$0.00||
+|Double heat shield on the port wall: 2 stainless sheets 593 x 1600 mm on 30 mm ceramic standoffs|1|$0.00||
 |Heat shield on the partition: stainless sheet 668 x 1600 mm on 50 mm ceramic standoffs|1|$0.00||
-|Heat shield at the port bench ends: stepped stainless sheet following the bench profile (978 mm high over the upper bench, 501.5 mm over the lower), on 50 mm ceramic standoffs|1|$0.00||
+|Heat shield at the port bench ends: stainless sheet 639 x 978 mm on 50 mm ceramic standoffs|1|$0.00||
 |Heat shield on the starboard lower bench front, facing the stove door: stainless sheet 688 x 520 mm in 3 pieces, each on 30 mm ceramic standoffs on its bench front panel|1|$0.00||
 |Plywood, 1/2 in (15/32 in) sanded, 4 x 8 ft sheet|2|$0.00||
 |Portable toilet hold-down brackets (pair), stainless, screwed to the floor|1|$0.00||
