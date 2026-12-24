@@ -47,8 +47,10 @@
 |Brass exposed outdoor shower set: 2 quarter-turn valves, riser, 350 mm arm, 200 mm rain head and wall brackets|1|$0.00||
 |1/4in by 4 in Low Profile Bolt |4|$4.00|https://amzn.to/4fCtj98|
 |35mm Bearing|2|$6.78|https://amzn.to/4n8PNkd|
-|Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|1|$8.32|https://orangealuminum.com/c6305000500063/|
+|Everbilt 3-1/2 in. stainless steel adjustable staple safety hasp (33777)|3|$24.81|https://homedepot.com/p/Everbilt-3-1-2-in-Stainless-Steel-Adjustable-Staple-Safety-Hasp-33777/327599555|
+|Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|3|$24.96|https://orangealuminum.com/c6305000500063/|
 |HUUM HIVE Wood 13 kW wood-burning sauna heater|1|$2150.00|https://thesaunaheater.com/products/huum-hive-wood-13|
+|Master Lock 1SSTRILFHC stainless marine padlock (keyed-alike 3-pack, $54.99)|3|$54.99|https://www.acehardware.com/departments/hardware/safety-and-security/padlocks/5006953|
 |Swim Ladder Hinge|1|$100.00|[Amazon](https://www.amazon.com/Laorde-Stainless-Hinges-Casting-Cabinet/dp/B0CG17WC8P?tag=maslowcnc01-20)|
 |Sebnux LED bow navigation lights, red/green 2-pack, white (12V)|1|$12.79|[Amazon](https://www.amazon.com/dp/B087D6PH3N?tag=maslowcnc01-20)|
 |RED WOLF 60A waterproof circuit breaker, surface mount, manual reset|5|$79.95|[Amazon](https://www.amazon.com/dp/B08LYG7ZYF?tag=maslowcnc01-20)|
@@ -61,9 +63,10 @@
 |TRUVALUX 12V 100Ah LiFePO4 battery, Group 24, Bluetooth|8|$1519.92|[Amazon](https://www.amazon.com/dp/B0DZXDWJXR?tag=maslowcnc01-20)|
 |Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)|5|$39.99|[Amazon](https://www.amazon.com/dp/B0F9WGB8Y8?tag=maslowcnc01-20)|
 |KeBen heavy duty power strip surge protector, individual switches, 6 ft, 15 A|1|$24.99|[Amazon](https://www.amazon.com/dp/B0G8J8RVSD?tag=maslowcnc01-20)|
+|Sea-Dog 205142-1 butt hinge, 316 stainless, 2 x 2 in|6|$115.32|https://www.fisheriessupply.com/sea-dog-line-butt-hinge-205140-2/205142-1|
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |328|$4770.23| |
+|Total: |342|$4981.99| |
 
 _Amazon links in this list are affiliate links to fund development_

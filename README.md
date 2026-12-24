@@ -16,7 +16,5 @@
 
 The bow fenders carry the Sebnux side lights on their outboard faces, lens end forward. Each light is held by a 40 mm Thread_In_M3 bolt through the light's screw hole, threaded 12 mm into the fender, and its wire drops from the grommet down a groove in the fender face, hidden under the light, to the fender's bottom edge. The light outline and hole positions were measured from a photo of the light's back (102.5 mm long). Nav Light Mount places the bolt and groove with the light's big end 11 mm aft of the bow face and its centerline 31.75 mm below the frame top; the lights in Sebnux Bow Lights are placed to match, so move both together.
 
-__GEOMETRY_INPUT__
-
 
 
