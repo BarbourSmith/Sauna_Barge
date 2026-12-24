@@ -10,7 +10,6 @@
 |1.25in screw|20|$0.00||
 |M3 nylon-insert locknut, stainless|24|$0.00||
 |40mm M3 Bolt|2|$0.00||
-|M8 x 40 mm carriage bolt, 18-8 stainless|18|$0.00||
 |8 AWG copper battery cable lug, 1/4 in hole|12|$0.00||
 |8 AWG copper battery cable lug, 5/16 in hole|10|$0.00||
 |Bus bar, 12 terminals, 1/4 in stud, with cover, red|1|$0.00||
@@ -46,6 +45,7 @@
 |Brass exposed outdoor shower set: 2 quarter-turn valves, riser, 350 mm arm, 200 mm rain head and wall brackets|1|$0.00||
 |1/4in by 4 in Low Profile Bolt |4|$4.00|https://amzn.to/4fCtj98|
 |35mm Bearing|2|$6.78|https://amzn.to/4n8PNkd|
+|M8 x 40 mm carriage bolt, 18-8 stainless|18|$20.52|https://belmetric.com/m8x1-25-carriage-bolt-a2-stainless-din-603/|
 |M8 flat washer, 18-8 stainless|24|$1.92|https://boltdepot.com/Metric_flat_washers_Stainless_steel_18-8_(A-2)|
 |M8 x 30 mm hex tap bolt (full thread), 18-8 stainless|10|$5.70|https://boltdepot.com/Metric_tap_bolts_Stainless_steel_18-8_(A-2)_8mm_x_1.25mm|
 |#14 x 1-1/2 in flat head sheet metal screw, 316 stainless|16|$12.64|https://boltdepot.com/Product-Details?product=17068|
@@ -80,6 +80,6 @@
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |552|$4622.05| |
+|Total: |552|$4642.57| |
 
 _Amazon links in this list are affiliate links to fund development_
