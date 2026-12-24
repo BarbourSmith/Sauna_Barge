@@ -69057,6 +69057,535 @@
               "topLevel": false,
               "allAtoms": [
                 {
+                  "atomType": "Molecule",
+                  "x": 0.22,
+                  "y": 0.575,
+                  "uniqueID": "id-122797",
+                  "name": "Double-Pane Glass",
+                  "ioValues": [
+                    {
+                      "name": "Outline",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Glass_Thickness",
+                      "ioValue": 6
+                    },
+                    {
+                      "name": "Air_Gap",
+                      "ioValue": 12
+                    }
+                  ],
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-122799",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1136,
+                      "uniqueID": "id-122801",
+                      "name": "Outline",
+                      "type": "geometry",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1818,
+                      "uniqueID": "id-122804",
+                      "name": "Glass_Thickness",
+                      "type": "number",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.25,
+                      "uniqueID": "id-122807",
+                      "name": "Air_Gap",
+                      "type": "number",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Extrude",
+                      "x": 0.1543,
+                      "y": 0.4,
+                      "uniqueID": "id-122810",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "height",
+                          "ioValue": 6
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Color",
+                      "x": 0.3194,
+                      "y": 0.4,
+                      "uniqueID": "id-122814",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ],
+                      "selectedColor": "Custom",
+                      "customColor": "#e6f3fe",
+                      "material": "glass"
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.4846,
+                      "y": 0.3,
+                      "uniqueID": "id-122817",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 6,
+                          "currentEquation": "Air_Gap / 2"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.4846,
+                      "y": 0.5,
+                      "uniqueID": "id-122823",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": -12,
+                          "currentEquation": "-(Air_Gap / 2 + Glass_Thickness)"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Molecule",
+                      "x": 0.4846,
+                      "y": 0.7,
+                      "uniqueID": "id-122829",
+                      "name": "Edge Spacer",
+                      "ioValues": [
+                        {
+                          "name": "Outline",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Air_Gap",
+                          "ioValue": 12
+                        }
+                      ],
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.6246,
+                          "uniqueID": "id-122831",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1136,
+                          "uniqueID": "id-122833",
+                          "name": "Outline",
+                          "type": "geometry",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1818,
+                          "uniqueID": "id-122836",
+                          "name": "Air_Gap",
+                          "type": "number",
+                          "options": []
+                        },
+                        {
+                          "atomType": "GitHubMolecule",
+                          "x": 0.1283,
+                          "y": 0.4198,
+                          "uniqueID": "id-122844",
+                          "name": "Offset_2D",
+                          "ioValues": [
+                            {
+                              "name": "2D_Shape",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Offset",
+                              "ioValue": -12
+                            }
+                          ],
+                          "topLevel": false,
+                          "allAtoms": [
+                            {
+                              "atomType": "Output",
+                              "x": 1,
+                              "y": 0.5,
+                              "uniqueID": "id-122840",
+                              "ioValues": [
+                                {
+                                  "name": "number or geometry",
+                                  "ioValue": "__GEOMETRY_INPUT__"
+                                }
+                              ]
+                            },
+                            {
+                              "atomType": "Input",
+                              "x": 0.0187,
+                              "y": 0.1136,
+                              "uniqueID": "id-122841",
+                              "name": "2D_Shape",
+                              "type": "geometry",
+                              "options": []
+                            },
+                            {
+                              "atomType": "Input",
+                              "x": 0.0187,
+                              "y": 0.1818,
+                              "uniqueID": "id-122842",
+                              "name": "Offset",
+                              "options": []
+                            },
+                            {
+                              "atomType": "Code",
+                              "x": 0.5,
+                              "y": 0.4,
+                              "uniqueID": "id-122843",
+                              "ioValues": [
+                                {
+                                  "name": "shape",
+                                  "ioValue": "__GEOMETRY_INPUT__"
+                                },
+                                {
+                                  "name": "distance",
+                                  "ioValue": -12
+                                }
+                              ],
+                              "interpreterVersion": 1,
+                              "code": "function run(shape: Assembly, distance: number = 1): Assembly {\n  const total = shape.leafCount();\n  let done = 0;\n  progress(`offsetting ${total} parts`);\n  return shape.onLeafs((leaf) => {\n    progress(`offsetting part ${done + 1}/${total}`);\n    leaf.geometry = leaf.geometry.offset(distance);\n    done++;\n    return leaf;\n  }) as Assembly;\n}",
+                              "compiledCode": "\"use strict\";\nfunction run(shape, distance = 1) {\n    const total = shape.leafCount();\n    let done = 0;\n    progress(`offsetting ${total} parts`);\n    return shape.onLeafs((leaf) => {\n        progress(`offsetting part ${done + 1}/${total}`);\n        leaf.geometry = leaf.geometry.offset(distance);\n        done++;\n        return leaf;\n    });\n}\n"
+                            }
+                          ],
+                          "allConnectors": [
+                            {
+                              "ap2Name": "shape",
+                              "ap1ID": "id-122841",
+                              "ap2ID": "id-122843"
+                            },
+                            {
+                              "ap2Name": "distance",
+                              "ap1ID": "id-122842",
+                              "ap2ID": "id-122843"
+                            },
+                            {
+                              "ap2Name": "number or geometry",
+                              "ap1ID": "id-122843",
+                              "ap2ID": "id-122840"
+                            }
+                          ],
+                          "parentRepo": {
+                            "owner": "BarbourSmith",
+                            "repoName": "Offset_2D",
+                            "privateRepo": false,
+                            "dateModified": "739888"
+                          },
+                          "lastReloadedFromGithubAt": 1798134771960,
+                          "unitsKey": "MM",
+                          "fileTypeVersion": 1,
+                          "scaleToProjectUnits": true
+                        },
+                        {
+                          "atomType": "Difference",
+                          "x": 0.2986,
+                          "y": 0.3745,
+                          "uniqueID": "id-122856",
+                          "ioValues": [
+                            {
+                              "name": "retain",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "remove",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Extrude",
+                          "x": 0.469,
+                          "y": 0.6246,
+                          "uniqueID": "id-122860",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "height",
+                              "ioValue": 12
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.6393,
+                          "y": 0.6246,
+                          "uniqueID": "id-122864",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": -6,
+                              "currentEquation": "-Air_Gap / 2"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Color",
+                          "x": 0.8097,
+                          "y": 0.6246,
+                          "uniqueID": "id-122870",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ],
+                          "selectedColor": "Black"
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "2D_Shape",
+                          "ap1ID": "id-122833",
+                          "ap2ID": "id-122844"
+                        },
+                        {
+                          "ap2Name": "retain",
+                          "ap1ID": "id-122833",
+                          "ap2ID": "id-122856"
+                        },
+                        {
+                          "ap2Name": "height",
+                          "ap1ID": "id-122836",
+                          "ap2ID": "id-122860"
+                        },
+                        {
+                          "ap2Name": "remove",
+                          "ap1ID": "id-122844",
+                          "ap2ID": "id-122856"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-122856",
+                          "ap2ID": "id-122860"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-122860",
+                          "ap2ID": "id-122864"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-122864",
+                          "ap2ID": "id-122870"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-122870",
+                          "ap2ID": "id-122831"
+                        }
+                      ],
+                      "fileTypeVersion": 1
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.6497,
+                      "y": 0.5,
+                      "uniqueID": "id-122873",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": false
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape4",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Add-BOM-Tag",
+                      "x": 0.8149,
+                      "y": 0.5,
+                      "uniqueID": "id-122880",
+                      "name": "Add BOM Tag",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Item Name",
+                          "ioValue": "Insulated glass unit (double-pane), bow window: two 6 mm clear tempered panes with a 12 mm gap, for a 1842 x 492 mm opening with 131 mm corner radius, edge seal rated for sauna heat",
+                          "currentEquation": "Insulated glass unit (double-pane), bow window: two 6 mm clear tempered panes with a 12 mm gap, for a 1842 x 492 mm opening with 131 mm corner radius, edge seal rated for sauna heat"
+                        },
+                        {
+                          "name": "Number Needed",
+                          "ioValue": 1
+                        },
+                        {
+                          "name": "Cost (USD)",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "Source Link",
+                          "ioValue": ""
+                        }
+                      ],
+                      "BOMitem": {
+                        "BOMitemName": "Insulated glass unit (double-pane), bow window: two 6 mm clear tempered panes with a 12 mm gap, for a 1842 x 492 mm opening with 131 mm corner radius, edge seal rated for sauna heat",
+                        "numberNeeded": 1,
+                        "costUSD": 0,
+                        "source": ""
+                      }
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-122801",
+                      "ap2ID": "id-122810"
+                    },
+                    {
+                      "ap2Name": "Outline",
+                      "ap1ID": "id-122801",
+                      "ap2ID": "id-122829"
+                    },
+                    {
+                      "ap2Name": "height",
+                      "ap1ID": "id-122804",
+                      "ap2ID": "id-122810"
+                    },
+                    {
+                      "ap2Name": "Air_Gap",
+                      "ap1ID": "id-122807",
+                      "ap2ID": "id-122829"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-122810",
+                      "ap2ID": "id-122814"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-122814",
+                      "ap2ID": "id-122817"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-122814",
+                      "ap2ID": "id-122823"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-122817",
+                      "ap2ID": "id-122873"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-122823",
+                      "ap2ID": "id-122873"
+                    },
+                    {
+                      "ap2Name": "Shape3",
+                      "ap1ID": "id-122829",
+                      "ap2ID": "id-122873"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-122873",
+                      "ap2ID": "id-122880"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-122880",
+                      "ap2ID": "id-122799"
+                    }
+                  ],
+                  "fileTypeVersion": 1
+                },
+                {
                   "atomType": "Output",
                   "x": 0.98,
                   "y": 0.5,
@@ -69114,22 +69643,6 @@
                   "selectedColor": "Brown"
                 },
                 {
-                  "atomType": "Extrude",
-                  "x": 0.4,
-                  "y": 0.6,
-                  "uniqueID": "id-39984",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "height",
-                      "ioValue": 6
-                    }
-                  ]
-                },
-                {
                   "atomType": "Move",
                   "x": 0.5,
                   "y": 0.6,
@@ -69149,22 +69662,9 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 32.46
+                      "ioValue": 35.46
                     }
                   ]
-                },
-                {
-                  "atomType": "Color",
-                  "x": 0.6,
-                  "y": 0.6,
-                  "uniqueID": "id-39994",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    }
-                  ],
-                  "selectedColor": "Glass"
                 },
                 {
                   "atomType": "Assembly",
@@ -69472,6 +69972,11 @@
               "allConnectors": [
                 {
                   "ap2Name": "geometry",
+                  "ap1ID": "id-122797",
+                  "ap2ID": "id-39988"
+                },
+                {
+                  "ap2Name": "geometry",
                   "ap1ID": "id-39973",
                   "ap2ID": "id-39977"
                 },
@@ -69486,18 +69991,8 @@
                   "ap2ID": "id-39997"
                 },
                 {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-39984",
-                  "ap2ID": "id-39988"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-39988",
-                  "ap2ID": "id-39994"
-                },
-                {
                   "ap2Name": "Shape2",
-                  "ap1ID": "id-39994",
+                  "ap1ID": "id-39988",
                   "ap2ID": "id-39997"
                 },
                 {
@@ -69521,14 +70016,14 @@
                   "ap2ID": "id-39973"
                 },
                 {
+                  "ap2Name": "Outline",
+                  "ap1ID": "id-44618",
+                  "ap2ID": "id-122797"
+                },
+                {
                   "ap2Name": "remove",
                   "ap1ID": "id-44618",
                   "ap2ID": "id-39973"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-44618",
-                  "ap2ID": "id-39984"
                 }
               ],
               "fileTypeVersion": 1
@@ -70556,6 +71051,535 @@
               "topLevel": false,
               "allAtoms": [
                 {
+                  "atomType": "Molecule",
+                  "x": 0.22,
+                  "y": 0.625,
+                  "uniqueID": "id-122887",
+                  "name": "Double-Pane Glass",
+                  "ioValues": [
+                    {
+                      "name": "Outline",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Glass_Thickness",
+                      "ioValue": 6
+                    },
+                    {
+                      "name": "Air_Gap",
+                      "ioValue": 12
+                    }
+                  ],
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-122889",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1136,
+                      "uniqueID": "id-122891",
+                      "name": "Outline",
+                      "type": "geometry",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1818,
+                      "uniqueID": "id-122894",
+                      "name": "Glass_Thickness",
+                      "type": "number",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.25,
+                      "uniqueID": "id-122897",
+                      "name": "Air_Gap",
+                      "type": "number",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Extrude",
+                      "x": 0.1543,
+                      "y": 0.4,
+                      "uniqueID": "id-122900",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "height",
+                          "ioValue": 6
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Color",
+                      "x": 0.3194,
+                      "y": 0.4,
+                      "uniqueID": "id-122904",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ],
+                      "selectedColor": "Custom",
+                      "customColor": "#e6f3fe",
+                      "material": "glass"
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.4846,
+                      "y": 0.3,
+                      "uniqueID": "id-122907",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 6,
+                          "currentEquation": "Air_Gap / 2"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.4846,
+                      "y": 0.5,
+                      "uniqueID": "id-122913",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": -12,
+                          "currentEquation": "-(Air_Gap / 2 + Glass_Thickness)"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Molecule",
+                      "x": 0.4846,
+                      "y": 0.7,
+                      "uniqueID": "id-122919",
+                      "name": "Edge Spacer",
+                      "ioValues": [
+                        {
+                          "name": "Outline",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Air_Gap",
+                          "ioValue": 12
+                        }
+                      ],
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.6246,
+                          "uniqueID": "id-122921",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1136,
+                          "uniqueID": "id-122923",
+                          "name": "Outline",
+                          "type": "geometry",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1818,
+                          "uniqueID": "id-122926",
+                          "name": "Air_Gap",
+                          "type": "number",
+                          "options": []
+                        },
+                        {
+                          "atomType": "GitHubMolecule",
+                          "x": 0.1283,
+                          "y": 0.4198,
+                          "uniqueID": "id-122934",
+                          "name": "Offset_2D",
+                          "ioValues": [
+                            {
+                              "name": "2D_Shape",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Offset",
+                              "ioValue": -12
+                            }
+                          ],
+                          "topLevel": false,
+                          "allAtoms": [
+                            {
+                              "atomType": "Output",
+                              "x": 1,
+                              "y": 0.5,
+                              "uniqueID": "id-122930",
+                              "ioValues": [
+                                {
+                                  "name": "number or geometry",
+                                  "ioValue": "__GEOMETRY_INPUT__"
+                                }
+                              ]
+                            },
+                            {
+                              "atomType": "Input",
+                              "x": 0.0187,
+                              "y": 0.1136,
+                              "uniqueID": "id-122931",
+                              "name": "2D_Shape",
+                              "type": "geometry",
+                              "options": []
+                            },
+                            {
+                              "atomType": "Input",
+                              "x": 0.0187,
+                              "y": 0.1818,
+                              "uniqueID": "id-122932",
+                              "name": "Offset",
+                              "options": []
+                            },
+                            {
+                              "atomType": "Code",
+                              "x": 0.5,
+                              "y": 0.4,
+                              "uniqueID": "id-122933",
+                              "ioValues": [
+                                {
+                                  "name": "shape",
+                                  "ioValue": "__GEOMETRY_INPUT__"
+                                },
+                                {
+                                  "name": "distance",
+                                  "ioValue": -12
+                                }
+                              ],
+                              "interpreterVersion": 1,
+                              "code": "function run(shape: Assembly, distance: number = 1): Assembly {\n  const total = shape.leafCount();\n  let done = 0;\n  progress(`offsetting ${total} parts`);\n  return shape.onLeafs((leaf) => {\n    progress(`offsetting part ${done + 1}/${total}`);\n    leaf.geometry = leaf.geometry.offset(distance);\n    done++;\n    return leaf;\n  }) as Assembly;\n}",
+                              "compiledCode": "\"use strict\";\nfunction run(shape, distance = 1) {\n    const total = shape.leafCount();\n    let done = 0;\n    progress(`offsetting ${total} parts`);\n    return shape.onLeafs((leaf) => {\n        progress(`offsetting part ${done + 1}/${total}`);\n        leaf.geometry = leaf.geometry.offset(distance);\n        done++;\n        return leaf;\n    });\n}\n"
+                            }
+                          ],
+                          "allConnectors": [
+                            {
+                              "ap2Name": "shape",
+                              "ap1ID": "id-122931",
+                              "ap2ID": "id-122933"
+                            },
+                            {
+                              "ap2Name": "distance",
+                              "ap1ID": "id-122932",
+                              "ap2ID": "id-122933"
+                            },
+                            {
+                              "ap2Name": "number or geometry",
+                              "ap1ID": "id-122933",
+                              "ap2ID": "id-122930"
+                            }
+                          ],
+                          "parentRepo": {
+                            "owner": "BarbourSmith",
+                            "repoName": "Offset_2D",
+                            "privateRepo": false,
+                            "dateModified": "739888"
+                          },
+                          "lastReloadedFromGithubAt": 1798134772028,
+                          "unitsKey": "MM",
+                          "fileTypeVersion": 1,
+                          "scaleToProjectUnits": true
+                        },
+                        {
+                          "atomType": "Difference",
+                          "x": 0.2986,
+                          "y": 0.3745,
+                          "uniqueID": "id-122946",
+                          "ioValues": [
+                            {
+                              "name": "retain",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "remove",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Extrude",
+                          "x": 0.469,
+                          "y": 0.6246,
+                          "uniqueID": "id-122950",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "height",
+                              "ioValue": 12
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.6393,
+                          "y": 0.6246,
+                          "uniqueID": "id-122954",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": -6,
+                              "currentEquation": "-Air_Gap / 2"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Color",
+                          "x": 0.8097,
+                          "y": 0.6246,
+                          "uniqueID": "id-122960",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ],
+                          "selectedColor": "Black"
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "2D_Shape",
+                          "ap1ID": "id-122923",
+                          "ap2ID": "id-122934"
+                        },
+                        {
+                          "ap2Name": "retain",
+                          "ap1ID": "id-122923",
+                          "ap2ID": "id-122946"
+                        },
+                        {
+                          "ap2Name": "height",
+                          "ap1ID": "id-122926",
+                          "ap2ID": "id-122950"
+                        },
+                        {
+                          "ap2Name": "remove",
+                          "ap1ID": "id-122934",
+                          "ap2ID": "id-122946"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-122946",
+                          "ap2ID": "id-122950"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-122950",
+                          "ap2ID": "id-122954"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-122954",
+                          "ap2ID": "id-122960"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-122960",
+                          "ap2ID": "id-122921"
+                        }
+                      ],
+                      "fileTypeVersion": 1
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.6497,
+                      "y": 0.5,
+                      "uniqueID": "id-122963",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": false
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape4",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Add-BOM-Tag",
+                      "x": 0.8149,
+                      "y": 0.5,
+                      "uniqueID": "id-122970",
+                      "name": "Add BOM Tag",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Item Name",
+                          "ioValue": "Insulated glass unit (double-pane), hot room side window: two 6 mm clear tempered panes with a 12 mm gap, for a 442 x 492 mm opening with 131 mm corner radius, edge seal rated for sauna heat",
+                          "currentEquation": "Insulated glass unit (double-pane), hot room side window: two 6 mm clear tempered panes with a 12 mm gap, for a 442 x 492 mm opening with 131 mm corner radius, edge seal rated for sauna heat"
+                        },
+                        {
+                          "name": "Number Needed",
+                          "ioValue": 1
+                        },
+                        {
+                          "name": "Cost (USD)",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "Source Link",
+                          "ioValue": ""
+                        }
+                      ],
+                      "BOMitem": {
+                        "BOMitemName": "Insulated glass unit (double-pane), hot room side window: two 6 mm clear tempered panes with a 12 mm gap, for a 442 x 492 mm opening with 131 mm corner radius, edge seal rated for sauna heat",
+                        "numberNeeded": 1,
+                        "costUSD": 0,
+                        "source": ""
+                      }
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-122891",
+                      "ap2ID": "id-122900"
+                    },
+                    {
+                      "ap2Name": "Outline",
+                      "ap1ID": "id-122891",
+                      "ap2ID": "id-122919"
+                    },
+                    {
+                      "ap2Name": "height",
+                      "ap1ID": "id-122894",
+                      "ap2ID": "id-122900"
+                    },
+                    {
+                      "ap2Name": "Air_Gap",
+                      "ap1ID": "id-122897",
+                      "ap2ID": "id-122919"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-122900",
+                      "ap2ID": "id-122904"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-122904",
+                      "ap2ID": "id-122907"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-122904",
+                      "ap2ID": "id-122913"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-122907",
+                      "ap2ID": "id-122963"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-122913",
+                      "ap2ID": "id-122963"
+                    },
+                    {
+                      "ap2Name": "Shape3",
+                      "ap1ID": "id-122919",
+                      "ap2ID": "id-122963"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-122963",
+                      "ap2ID": "id-122970"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-122970",
+                      "ap2ID": "id-122889"
+                    }
+                  ],
+                  "fileTypeVersion": 1
+                },
+                {
                   "atomType": "Output",
                   "x": 0.98,
                   "y": 0.5,
@@ -70843,22 +71867,6 @@
                   "selectedColor": "Brown"
                 },
                 {
-                  "atomType": "Extrude",
-                  "x": 0.25,
-                  "y": 0.65,
-                  "uniqueID": "id-45494",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "height",
-                      "ioValue": 6
-                    }
-                  ]
-                },
-                {
                   "atomType": "Move",
                   "x": 0.38,
                   "y": 0.65,
@@ -70878,22 +71886,9 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 103.73
+                      "ioValue": 106.73
                     }
                   ]
-                },
-                {
-                  "atomType": "Color",
-                  "x": 0.5,
-                  "y": 0.65,
-                  "uniqueID": "id-45504",
-                  "ioValues": [
-                    {
-                      "name": "geometry",
-                      "ioValue": "__GEOMETRY_INPUT__"
-                    }
-                  ],
-                  "selectedColor": "Glass"
                 },
                 {
                   "atomType": "Assembly",
@@ -70946,19 +71941,24 @@
               ],
               "allConnectors": [
                 {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-122887",
+                  "ap2ID": "id-45498"
+                },
+                {
                   "ap2Name": "retain",
                   "ap1ID": "id-45447",
                   "ap2ID": "id-45483"
                 },
                 {
+                  "ap2Name": "Outline",
+                  "ap1ID": "id-45468",
+                  "ap2ID": "id-122887"
+                },
+                {
                   "ap2Name": "remove",
                   "ap1ID": "id-45468",
                   "ap2ID": "id-45483"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-45468",
-                  "ap2ID": "id-45494"
                 },
                 {
                   "ap2Name": "geometry",
@@ -70976,18 +71976,8 @@
                   "ap2ID": "id-45507"
                 },
                 {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-45494",
-                  "ap2ID": "id-45498"
-                },
-                {
-                  "ap2Name": "geometry",
-                  "ap1ID": "id-45498",
-                  "ap2ID": "id-45504"
-                },
-                {
                   "ap2Name": "Shape2",
-                  "ap1ID": "id-45504",
+                  "ap1ID": "id-45498",
                   "ap2ID": "id-45507"
                 },
                 {
