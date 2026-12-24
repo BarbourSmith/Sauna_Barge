@@ -10,9 +10,6 @@
 |1.25in screw|20|$0.00||
 |M3 nylon-insert locknut, stainless|24|$0.00||
 |40mm M3 Bolt|2|$0.00||
-|M8 washer, stainless|32|$0.00||
-|M8 nylon-insert locknut, stainless|16|$0.00||
-|M8 x 65 mm hex bolt, stainless|16|$0.00||
 |8 AWG copper battery cable lug, 1/4 in hole|12|$0.00||
 |8 AWG copper battery cable lug, 5/16 in hole|10|$0.00||
 |Bus bar, 12 terminals, 1/4 in stud, with cover, red|1|$0.00||
@@ -48,6 +45,8 @@
 |Brass exposed outdoor shower set: 2 quarter-turn valves, riser, 350 mm arm, 200 mm rain head and wall brackets|1|$0.00||
 |1/4in by 4 in Low Profile Bolt |4|$4.00|https://amzn.to/4fCtj98|
 |35mm Bearing|2|$6.78|https://amzn.to/4n8PNkd|
+|M8 flat washer, 18-8 stainless|24|$1.92|https://boltdepot.com/Metric_flat_washers_Stainless_steel_18-8_(A-2)|
+|M8 nylon insert lock nut, 18-8 stainless|24|$4.08|https://boltdepot.com/Product-Details?product=4797|
 |Everbilt 3-1/2 in. stainless steel adjustable staple safety hasp (33777)|3|$24.81|https://homedepot.com/p/Everbilt-3-1-2-in-Stainless-Steel-Adjustable-Staple-Safety-Hasp-33777/327599555|
 |Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|3|$24.96|https://orangealuminum.com/c6305000500063/|
 |Harvia WL450 heat shield for the M3: black steel, wraps both sides and the back of the stove, 455 x 490 x 800 mm|1|$409.00|https://saunamarketplace.com/product/harvia-m3-protective-shield-wl450/|
@@ -66,10 +65,12 @@
 |Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)|5|$39.99|[Amazon](https://www.amazon.com/dp/B0F9WGB8Y8?tag=maslowcnc01-20)|
 |KeBen heavy duty power strip surge protector, individual switches, 6 ft, 15 A|1|$24.99|[Amazon](https://www.amazon.com/dp/B0G8J8RVSD?tag=maslowcnc01-20)|
 |VEVOR 4-step telescoping stainless boat ladder, model 8341SH4|1|$74.90|[Amazon](https://www.amazon.com/dp/B0GWZPPNJC?tag=maslowcnc01-20)|
+|M8 x 80 mm hex bolt, 18-8 stainless|24|$33.36|https://www.boltdepot.com/Metric_hex_bolts_Stainless_steel_18-8_(A-2)_8mm_x_1.25mm.aspx|
+|5/16 x 1-1/4 in fender washer, 18-8 stainless|24|$6.48|https://www.boltdepot.com/Product-Details.aspx?product=7677|
 |Sea-Dog 205142-1 butt hinge, 316 stainless, 2 x 2 in|6|$115.32|https://www.fisheriessupply.com/sea-dog-line-butt-hinge-205140-2/205142-1|
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |410|$4308.89| |
+|Total: |442|$4354.73| |
 
 _Amazon links in this list are affiliate links to fund development_
