@@ -18,20 +18,32 @@ The bow fenders carry the Sebnux side lights on their outboard faces, lens end f
 
 ### Side Railings
 
-Wooden railings for both sides of the aft deck, cut from 18 mm exterior or marine plywood on a CNC router. A clip-on chain closes the swim ladder opening (port) and the boarding opening (starboard).
+Wooden railings for both sides of the aft deck, cut from 18 mm exterior or marine plywood on a CNC router. Plywood braces tie six of the eight posts to the deck and the frame. A clip-on chain closes the swim ladder opening (port) and the boarding opening (starboard).
 
 **Cut**
-- Cut Sheets lays out the 32 wooden parts: three 4 x 8 ft sheets plus a piece of about 500 x 1350 mm.
+- Cut Sheets lays out the 38 wooden parts: three 4 x 8 ft sheets plus a 2 x 8 ft half sheet.
 - Cut everything from one side, pockets facing up, with a 1/4 in or smaller bit. The bolt head pockets are 10 mm deep and the tab pockets 12 mm.
 - The layout keeps the face grain along the posts and cap rails, which need it for strength. Keep it that way if you move parts.
+- Break the sharp edges of the slots and pockets so the braces and tabs seat fully.
 
 **Glue**
 - Each post has four layers: an outer plate (bolt head pockets outward), the leg of the panel, an inner plate and, below deck level, a spacer. Push the bolts through to line the layers up, and use waterproof glue.
+- Glue each brace into the slot in its post, square to the railing.
 - Glue the cap rail onto the tabs, then seal all edges and holes.
 
+**Steel for the braces**
+- Cut 2 x 2 x 1/4 in angle into six cross angles (1154 mm), six center clips (38 mm) and six foot angles (240 mm).
+- Tap the two deck bolt holes in each cross angle M8. Drill all other holes 9 mm. Paint or galvanize the steel.
+
 **Mount**
-- Hold each section against the frame and drill through the post holes into the side angles. The nuts go on the inside.
-- Brace the frame's lower side angle at both boarding posts and at the forward ladder post. They sit between frame joints, and by hand calculation a 200 lb push on the rail would bend the angle there. The railing has not been load tested.
+- Lift the deck boards over each cross angle, bolt its clip to the frame's center angle, then screw the boards back down.
+- Hold each railing section against the frame and drill through the post holes into the side angles. The nuts go on the inside.
+- Bolt a foot angle to each brace, then bolt it down through the deck into the cross angle. Screwing the braces to the deck boards alone adds little strength.
+
+**Strength**
+- By hand calculation, a 200 lb push on the rail would bend the frame's lower side angle at a post without a brace. At the six braced posts, the frame and the new steel stay below the yield strength of mild steel.
+- The two aft posts stand beside the storage bench, where a brace does not fit. They are not strong enough for a 200 lb push.
+- The calculation assumes a mild steel frame, and the railing has not been load tested.
 
 **Chains**
 - Buy 6 ft of chain and cut it to 25 links for the ladder opening and 37 for the boarding opening.
@@ -39,7 +51,8 @@ Wooden railings for both sides of the aft deck, cut from 18 mm exterior or marin
 - The chains only mark the openings. Don't lean on them.
 
 **Change**
-- Wood_Thickness and Rail_Height resize the railing. Rerun Cut Layout afterwards, and check the bolt length if the plywood is thicker.
+- Wood_Thickness, Rail_Height and Brace_Height resize the parts. Rerun Cut Layout afterwards, and check the bolt lengths if the plywood is thicker.
+- Each Brace_X input moves a brace together with its slot, steel and bolts. Keep the slot inside the post.
 - Hook_Angle in each chain is a fixed number for that opening. If the opening or the number of links changes, copy the new angle from the log of the chain's Code atom.
 
 
