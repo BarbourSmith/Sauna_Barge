@@ -17,12 +17,8 @@
 |Ring terminal, #8 screw, 22-16 AWG|2|$0.00||
 |Sauna glass door: 8 mm bronze-tinted tempered glass, 646 x 1796 mm, with 2 clamp hinges and a wooden handle|1|$0.00||
 |Stainless steel sauna door hinge (pair)|2|$0.00||
-|Insulated stainless chimney through the roof (115 mm flue, 225 mm outer, 1.9 m insulated) with ceiling support box, firestop and radiation cover for the short bare pipe, for Harvia M3|1|$0.00||
+|Insulated stainless chimney through the roof (115 mm flue, 225 mm outer, 2.0 m insulated, starting below the top of the stove's heat shield) with ceiling support, ceiling flange, 100 mm of lead-through insulation around it and a rain cap, for Harvia M3|1|$0.00||
 |Roof flashing boot (EPDM or silicone) for 225 mm chimney on corrugated roofing|1|$0.00||
-|Double heat shield on the port wall: 2 stainless sheets 593 x 1600 mm on 30 mm ceramic standoffs|1|$0.00||
-|Heat shield on the partition: stainless sheet 668 x 1600 mm on 50 mm ceramic standoffs|1|$0.00||
-|Heat shield at the port bench ends: stainless sheet 639 x 978 mm on 50 mm ceramic standoffs|1|$0.00||
-|Heat shield on the starboard lower bench front, facing the stove door: stainless sheet 688 x 520 mm in 3 pieces, each on 30 mm ceramic standoffs on its bench front panel|1|$0.00||
 |Plywood, 1/2 in (15/32 in) sanded, 4 x 8 ft sheet|2|$0.00||
 |Portable toilet hold-down brackets (pair), stainless, screwed to the floor|1|$0.00||
 |1-1/4 in closet rod with pair of rod sockets|1|$0.00||
@@ -35,9 +31,9 @@
 |Gable rake trim, galvanized steel, made in short sections to follow the roof curve (about 6.4 m per end)|2|$0.00||
 |2 in XPS rigid foam board (e.g. Foamular 250), 4 x 8 ft|3|$0.00||
 |Plywood, 3/4 in (23/32 in), 4 x 8 ft sheet (floor)|3|$0.00||
-|Stove hearth pad set flush in the floor: 60 mm concrete or stacked fiber cement board, 875 x 1040 mm|1|$0.00||
-|Sauna fresh-air intake for the wood stove: 100 mm duct through the wall, stainless grille behind the stove shield, exterior louvered hood|1|$0.00||
-|Sauna exhaust vent: 100 mm through the bow wall, cedar cover with sliding damper inside, louvered hood outside|1|$0.00||
+|Stove hearth pad set flush in the floor: 60 mm concrete or stacked fiber cement board, 1010 x 770 mm|1|$0.00||
+|Sauna fresh-air intake for the wood stove: 100 mm duct through the bow wall, stainless grille behind the stove shield, exterior louvered hood|1|$0.00||
+|Sauna exhaust vent: 100 mm through the port wall, cedar cover with sliding damper inside, louvered hood outside|1|$0.00||
 |Wooden sauna bucket (about 4 L) with ladle|1|$0.00||
 |Sauna thermometer and hygrometer, 130 mm dial|1|$0.00||
 |Brass ship passageway light: 90 degree elbow arm, caged glass globe, about 355 mm tall with 245 mm projection, weatherproof, LED bulb|1|$0.00||
@@ -49,6 +45,7 @@
 |35mm Bearing|2|$6.78|https://amzn.to/4n8PNkd|
 |Everbilt 3-1/2 in. stainless steel adjustable staple safety hasp (33777)|3|$24.81|https://homedepot.com/p/Everbilt-3-1-2-in-Stainless-Steel-Adjustable-Staple-Safety-Hasp-33777/327599555|
 |Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|3|$24.96|https://orangealuminum.com/c6305000500063/|
+|Harvia WL450 heat shield for the M3: black steel, wraps both sides and the back of the stove, 455 x 490 x 800 mm|1|$409.00|https://saunamarketplace.com/product/harvia-m3-protective-shield-wl450/|
 |Harvia M3 wood-burning sauna stove, 16.5 kW (WKM3)|1|$969.00|https://saunamarketplace.com/product/harvia-m3/|
 |Harvia AC3020 split-face olivine diabase sauna stones, 4-6 in, 44.1 lb box (the M3 holds 66 lb)|2|$124.00|https://saunamarketplace.com/product/harvia-sauna-rocks/?attribute_pa_model=ac3020|
 |Master Lock 1SSTRILFHC stainless marine padlock (keyed-alike 3-pack, $54.99)|3|$54.99|https://www.acehardware.com/departments/hardware/safety-and-security/padlocks/5006953|
@@ -68,6 +65,6 @@
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |344|$3924.99| |
+|Total: |341|$4333.99| |
 
 _Amazon links in this list are affiliate links to fund development_
