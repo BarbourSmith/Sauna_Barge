@@ -16,5 +16,31 @@
 
 The bow fenders carry the Sebnux side lights on their outboard faces, lens end forward. Each light is held by a 40 mm Thread_In_M3 bolt through the light's screw hole, threaded 12 mm into the fender, and its wire drops from the grommet down a groove in the fender face, hidden under the light, to the fender's bottom edge. The light outline and hole positions were measured from a photo of the light's back (102.5 mm long). Nav Light Mount places the bolt and groove with the light's big end 11 mm aft of the bow face and its centerline 31.75 mm below the frame top; the lights in Sebnux Bow Lights are placed to match, so move both together.
 
+### Side Railings
+
+Wooden railings for both sides of the aft deck, cut from 18 mm exterior or marine plywood on a CNC router. A clip-on chain closes the swim ladder opening (port) and the boarding opening (starboard).
+
+**Cut**
+- Cut Sheets lays out the 32 wooden parts: three 4 x 8 ft sheets plus a piece of about 500 x 1350 mm.
+- Cut everything from one side, pockets facing up, with a 1/4 in or smaller bit. The bolt head pockets are 10 mm deep and the tab pockets 12 mm.
+- The layout keeps the face grain along the posts and cap rails, which need it for strength. Keep it that way if you move parts.
+
+**Glue**
+- Each post has four layers: an outer plate (bolt head pockets outward), the leg of the panel, an inner plate and, below deck level, a spacer. Push the bolts through to line the layers up, and use waterproof glue.
+- Glue the cap rail onto the tabs, then seal all edges and holes.
+
+**Mount**
+- Hold each section against the frame and drill through the post holes into the side angles. The nuts go on the inside.
+- Brace the frame's lower side angle at both boarding posts and at the forward ladder post. They sit between frame joints, and by hand calculation a 200 lb push on the rail would bend the angle there. The railing has not been load tested.
+
+**Chains**
+- Buy 6 ft of chain and cut it to 25 links for the ladder opening and 37 for the boarding opening.
+- Screw the pad eyes to the deck side of the posts in a bed of sealant, centered 48 mm from the opening and 830 mm above the deck. Drill pilot holes first.
+- The chains only mark the openings. Don't lean on them.
+
+**Change**
+- Wood_Thickness and Rail_Height resize the railing. Rerun Cut Layout afterwards, and check the bolt length if the plywood is thicker.
+- Hook_Angle in each chain is a fixed number for that opening. If the opening or the number of links changes, copy the new angle from the log of the chain's Code atom.
+
 
 

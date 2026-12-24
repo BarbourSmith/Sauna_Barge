@@ -54,6 +54,7 @@
 |Harvia WL450 heat shield for the M3: black steel, wraps both sides and the back of the stove, 455 x 490 x 800 mm|1|$409.00|https://saunamarketplace.com/product/harvia-m3-protective-shield-wl450/|
 |Harvia M3 wood-burning sauna stove, 16.5 kW (WKM3)|1|$969.00|https://saunamarketplace.com/product/harvia-m3/|
 |Harvia AC3020 split-face olivine diabase sauna stones, 4-6 in, 44.1 lb box (the M3 holds 66 lb)|2|$124.00|https://saunamarketplace.com/product/harvia-sauna-rocks/?attribute_pa_model=ac3020|
+|3-1/4 in heavy duty diamond pad eye, 316 stainless (Suncor S3702-0000)|4|$0.00|https://suncorstainless.com/steel-product/heavy-duty-diamond-pad-eye/|
 |Master Lock 1SSTRILFHC stainless marine padlock (keyed-alike 3-pack, $54.99)|3|$54.99|https://www.acehardware.com/departments/hardware/safety-and-security/padlocks/5006953|
 |Sebnux LED bow navigation lights, red/green 2-pack, white (12V)|1|$12.79|[Amazon](https://www.amazon.com/dp/B087D6PH3N?tag=maslowcnc01-20)|
 |RED WOLF 60A waterproof circuit breaker, surface mount, manual reset|5|$79.95|[Amazon](https://www.amazon.com/dp/B08LYG7ZYF?tag=maslowcnc01-20)|
@@ -70,11 +71,10 @@
 |M8 x 80 mm hex bolt, 18-8 stainless|24|$33.36|https://www.boltdepot.com/Metric_hex_bolts_Stainless_steel_18-8_(A-2)_8mm_x_1.25mm.aspx|
 |5/16 x 1-1/4 in fender washer, 18-8 stainless|24|$6.48|https://www.boltdepot.com/Product-Details.aspx?product=7677|
 |Sea-Dog 205142-1 butt hinge, 316 stainless, 2 x 2 in|6|$115.32|https://www.fisheriessupply.com/sea-dog-line-butt-hinge-205140-2/205142-1|
-|3-1/4 in heavy duty diamond pad eye, 316 stainless (Suncor S3702-0000)|4|$0.00|https://www.suncorstainless.com/heavy-duty-diamond-pad-eye|
-|3/16 in proof coil chain, 316 stainless, by the foot|5|$32.45|https://www.uscargocontrol.com/products/stainless-steel-proof-coil-chain-by-the-foot-3-16-t316|
+|3/16 in proof coil chain, 316 stainless, by the foot|6|$38.94|https://www.uscargocontrol.com/products/stainless-steel-proof-coil-chain-by-the-foot-3-16-t316|
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |471|$4433.02| |
+|Total: |472|$4439.51| |
 
 _Amazon links in this list are affiliate links to fund development_
