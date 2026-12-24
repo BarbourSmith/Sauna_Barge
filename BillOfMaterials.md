@@ -10,6 +10,7 @@
 |1.25in screw|20|$0.00||
 |M3 nylon-insert locknut, stainless|24|$0.00||
 |40mm M3 Bolt|2|$0.00||
+|M8 x 40 mm carriage bolt, 18-8 stainless|18|$0.00||
 |8 AWG copper battery cable lug, 1/4 in hole|12|$0.00||
 |8 AWG copper battery cable lug, 5/16 in hole|10|$0.00||
 |Bus bar, 12 terminals, 1/4 in stud, with cover, red|1|$0.00||
@@ -46,14 +47,18 @@
 |1/4in by 4 in Low Profile Bolt |4|$4.00|https://amzn.to/4fCtj98|
 |35mm Bearing|2|$6.78|https://amzn.to/4n8PNkd|
 |M8 flat washer, 18-8 stainless|24|$1.92|https://boltdepot.com/Metric_flat_washers_Stainless_steel_18-8_(A-2)|
+|M8 x 30 mm hex tap bolt (full thread), 18-8 stainless|10|$5.70|https://boltdepot.com/Metric_tap_bolts_Stainless_steel_18-8_(A-2)_8mm_x_1.25mm|
 |#14 x 1-1/2 in flat head sheet metal screw, 316 stainless|16|$12.64|https://boltdepot.com/Product-Details?product=17068|
-|M8 nylon insert lock nut, 18-8 stainless|24|$4.08|https://boltdepot.com/Product-Details?product=4797|
+|M8 nylon insert lock nut, 18-8 stainless|52|$8.84|https://boltdepot.com/Product-Details?product=4797|
+|M8 x 40 mm hex bolt, 18-8 stainless|12|$8.16|https://boltdepot.com/Product-Details?product=5817|
 |Everbilt 3-1/2 in. stainless steel adjustable staple safety hasp (33777)|3|$24.81|https://homedepot.com/p/Everbilt-3-1-2-in-Stainless-Steel-Adjustable-Staple-Safety-Hasp-33777/327599555|
 |5/16 x 3-1/8 in spring clip, 316 stainless (Suncor S0120-0080)|4|$33.20|https://lifting.com/spring-snap-link-ss-516.html|
 |Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|3|$24.96|https://orangealuminum.com/c6305000500063/|
 |Harvia WL450 heat shield for the M3: black steel, wraps both sides and the back of the stove, 455 x 490 x 800 mm|1|$409.00|https://saunamarketplace.com/product/harvia-m3-protective-shield-wl450/|
 |Harvia M3 wood-burning sauna stove, 16.5 kW (WKM3)|1|$969.00|https://saunamarketplace.com/product/harvia-m3/|
 |Harvia AC3020 split-face olivine diabase sauna stones, 4-6 in, 44.1 lb box (the M3 holds 66 lb)|2|$124.00|https://saunamarketplace.com/product/harvia-sauna-rocks/?attribute_pa_model=ac3020|
+|2 x 2 x 1/4 in steel angle, 48 in long (one cross angle and one center clip)|6|$137.82|https://speedymetals.com/p-3947-2-x-2-x-14-angle-a-36-1020-hot-rolled-steel.aspx|
+|2 x 2 x 1/4 in steel angle, 9-1/2 in long (six from one 60 in length)|6|$26.10|https://speedymetals.com/p-3947-2-x-2-x-14-angle-a-36-1020-hot-rolled-steel.aspx|
 |3-1/4 in heavy duty diamond pad eye, 316 stainless (Suncor S3702-0000)|4|$0.00|https://suncorstainless.com/steel-product/heavy-duty-diamond-pad-eye/|
 |Master Lock 1SSTRILFHC stainless marine padlock (keyed-alike 3-pack, $54.99)|3|$54.99|https://www.acehardware.com/departments/hardware/safety-and-security/padlocks/5006953|
 |Sebnux LED bow navigation lights, red/green 2-pack, white (12V)|1|$12.79|[Amazon](https://www.amazon.com/dp/B087D6PH3N?tag=maslowcnc01-20)|
@@ -75,6 +80,6 @@
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |472|$4439.51| |
+|Total: |552|$4622.05| |
 
 _Amazon links in this list are affiliate links to fund development_
