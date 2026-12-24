@@ -9155,8 +9155,8 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.2154,
-              "y": 0.7529,
+              "x": 0.4687,
+              "y": 0.3853,
               "uniqueID": "id-126463",
               "name": "Clip-On Chains",
               "topLevel": false,
@@ -9176,7 +9176,7 @@
                 {
                   "atomType": "Molecule",
                   "x": 0.05,
-                  "y": 0.1333,
+                  "y": 0.3896,
                   "uniqueID": "id-126467",
                   "name": "Spring Clip",
                   "topLevel": false,
@@ -9428,7 +9428,7 @@
                 {
                   "atomType": "Molecule",
                   "x": 0.05,
-                  "y": 0.3333,
+                  "y": 0.5896,
                   "uniqueID": "id-126520",
                   "name": "Mounted Pad Eye",
                   "topLevel": false,
@@ -10673,16 +10673,2124 @@
                     }
                   ],
                   "fileTypeVersion": 1
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.236,
+                  "y": 0.3896,
+                  "uniqueID": "id-126746",
+                  "name": "Ladder Opening Chain",
+                  "ioValues": [
+                    {
+                      "name": "Opening",
+                      "ioValue": 614.4
+                    },
+                    {
+                      "name": "Links",
+                      "ioValue": 25
+                    },
+                    {
+                      "name": "Hook_Angle",
+                      "ioValue": 29.4438
+                    },
+                    {
+                      "name": "Pad Eye",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Clip",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-126748",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1136,
+                      "uniqueID": "id-126750",
+                      "name": "Opening",
+                      "type": "number",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1818,
+                      "uniqueID": "id-126753",
+                      "name": "Links",
+                      "type": "number",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.25,
+                      "uniqueID": "id-126756",
+                      "name": "Hook_Angle",
+                      "type": "number",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.3182,
+                      "uniqueID": "id-126759",
+                      "name": "Pad Eye",
+                      "type": "geometry",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.3863,
+                      "uniqueID": "id-126762",
+                      "name": "Clip",
+                      "type": "geometry",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Molecule",
+                      "x": 0.1415,
+                      "y": 0.7,
+                      "uniqueID": "id-126765",
+                      "name": "25-Link Chain",
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-126767",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Code",
+                          "x": 0.05,
+                          "y": 0.5,
+                          "uniqueID": "id-126769",
+                          "ioValues": [
+                            {
+                              "name": "links",
+                              "ioValue": 25,
+                              "currentEquation": "Links"
+                            },
+                            {
+                              "name": "span",
+                              "ioValue": 683.222,
+                              "currentEquation": "Opening + 68.822"
+                            },
+                            {
+                              "name": "hookReach",
+                              "ioValue": 60.275
+                            },
+                            {
+                              "name": "insideLength",
+                              "ioValue": 24.13
+                            },
+                            {
+                              "name": "insideWidth",
+                              "ioValue": 10.16
+                            },
+                            {
+                              "name": "rod",
+                              "ioValue": 5.3
+                            }
+                          ],
+                          "interpreterVersion": 1,
+                          "code": "/**\n * A chain hanging between two hooks. One link is a round rod swept along a\n * rounded loop; its copies follow the curve a hanging chain takes (a catenary),\n * every other link turned a quarter turn. Drawn in the XZ plane, centered on\n * the opening, with z = 0 at the bars the hooks hang on. The log gives the\n * angle the hooks hang at.\n */\nfunction run(\n  links: number = 25, // odd, so both end links lie flat in the hooks\n  span: number = 683.222, // between the two bars\n  hookReach: number = 60.275, // from a bar to the inside end of its hook\n  insideLength: number = 24.13, // of one link\n  insideWidth: number = 10.16,\n  rod: number = 5.3,\n): Assembly {\n  const r = (insideWidth + rod) / 2; // bend radius, to the middle of the rod\n  const h = (insideLength + rod) / 2 - r; // half the straight sides\n  const link = replicad\n    .draw([-h, -r])\n    .lineTo([h, -r])\n    .threePointsArcTo([h, r], [h + r, 0])\n    .lineTo([-h, r])\n    .threePointsArcTo([-h, -r], [-h - r, 0])\n    .close()\n    .sketchOnPlane(\"XY\")\n    .sweepSketch((plane, origin) =>\n      replicad.sketchCircle(rod / 2, { plane, origin }),\n    );\n\n  const pitch = insideLength - 0.05; // a hair of play keeps the links apart\n  const total = 2 * hookReach + links * pitch;\n  // Find the catenary whose length between the bars equals hooks plus chain.\n  let low = span / 50;\n  let high = span * 50;\n  for (let i = 0; i < 100; i++) {\n    const mid = (low + high) / 2;\n    if (2 * mid * Math.sinh(span / (2 * mid)) > total) low = mid;\n    else high = mid;\n  }\n  const a = (low + high) / 2;\n  const drop = a * Math.cosh(span / (2 * a));\n  // The point a distance s along the curve from its lowest point.\n  const at = (s: number) => [a * Math.asinh(s / a), Math.hypot(a, s) - drop];\n  const angle = (p: number[], q: number[]) =>\n    (Math.atan2(q[1] - p[1], q[0] - p[0]) * 180) / Math.PI;\n\n  const first = hookReach - total / 2;\n  console.log(`Hook angle: ${-angle(at(-total / 2), at(first))} degrees`);\n  const copies = [];\n  for (let k = 0; k < links; k++) {\n    const p = at(first + k * pitch);\n    const q = at(first + (k + 1) * pitch);\n    copies.push(\n      link\n        .clone()\n        .rotate(k % 2 ? 90 : 0, [0, 0, 0], [1, 0, 0])\n        .rotate(-angle(p, q), [0, 0, 0], [0, 1, 0])\n        .translate([(p[0] + q[0]) / 2, 0, (p[1] + q[1]) / 2]),\n    );\n  }\n  return new Assembly({ geometry: replicad.makeCompound(copies) });\n}\n",
+                          "compiledCode": "\"use strict\";\n/**\n * A chain hanging between two hooks. One link is a round rod swept along a\n * rounded loop; its copies follow the curve a hanging chain takes (a catenary),\n * every other link turned a quarter turn. Drawn in the XZ plane, centered on\n * the opening, with z = 0 at the bars the hooks hang on. The log gives the\n * angle the hooks hang at.\n */\nfunction run(links = 25, // odd, so both end links lie flat in the hooks\nspan = 683.222, // between the two bars\nhookReach = 60.275, // from a bar to the inside end of its hook\ninsideLength = 24.13, // of one link\ninsideWidth = 10.16, rod = 5.3) {\n    const r = (insideWidth + rod) / 2; // bend radius, to the middle of the rod\n    const h = (insideLength + rod) / 2 - r; // half the straight sides\n    const link = replicad\n        .draw([-h, -r])\n        .lineTo([h, -r])\n        .threePointsArcTo([h, r], [h + r, 0])\n        .lineTo([-h, r])\n        .threePointsArcTo([-h, -r], [-h - r, 0])\n        .close()\n        .sketchOnPlane(\"XY\")\n        .sweepSketch((plane, origin) => replicad.sketchCircle(rod / 2, { plane, origin }));\n    const pitch = insideLength - 0.05; // a hair of play keeps the links apart\n    const total = 2 * hookReach + links * pitch;\n    // Find the catenary whose length between the bars equals hooks plus chain.\n    let low = span / 50;\n    let high = span * 50;\n    for (let i = 0; i < 100; i++) {\n        const mid = (low + high) / 2;\n        if (2 * mid * Math.sinh(span / (2 * mid)) > total)\n            low = mid;\n        else\n            high = mid;\n    }\n    const a = (low + high) / 2;\n    const drop = a * Math.cosh(span / (2 * a));\n    // The point a distance s along the curve from its lowest point.\n    const at = (s) => [a * Math.asinh(s / a), Math.hypot(a, s) - drop];\n    const angle = (p, q) => (Math.atan2(q[1] - p[1], q[0] - p[0]) * 180) / Math.PI;\n    const first = hookReach - total / 2;\n    console.log(`Hook angle: ${-angle(at(-total / 2), at(first))} degrees`);\n    const copies = [];\n    for (let k = 0; k < links; k++) {\n        const p = at(first + k * pitch);\n        const q = at(first + (k + 1) * pitch);\n        copies.push(link\n            .clone()\n            .rotate(k % 2 ? 90 : 0, [0, 0, 0], [1, 0, 0])\n            .rotate(-angle(p, q), [0, 0, 0], [0, 1, 0])\n            .translate([(p[0] + q[0]) / 2, 0, (p[1] + q[1]) / 2]));\n    }\n    return new Assembly({ geometry: replicad.makeCompound(copies) });\n}\n"
+                        },
+                        {
+                          "atomType": "Color",
+                          "x": 0.36,
+                          "y": 0.5,
+                          "uniqueID": "id-126784",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ],
+                          "selectedColor": "Custom",
+                          "customColor": "#c3c7cb",
+                          "material": "metal"
+                        },
+                        {
+                          "atomType": "Add-BOM-Tag",
+                          "x": 0.67,
+                          "y": 0.5,
+                          "uniqueID": "id-126787",
+                          "name": "Add BOM Tag",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Item Name",
+                              "ioValue": "3/16 in proof coil chain, 316 stainless, by the foot",
+                              "currentEquation": "3/16 in proof coil chain, 316 stainless, by the foot"
+                            },
+                            {
+                              "name": "Number Needed",
+                              "ioValue": 2
+                            },
+                            {
+                              "name": "Cost (USD)",
+                              "ioValue": 12.98
+                            },
+                            {
+                              "name": "Source Link",
+                              "ioValue": "https://www.uscargocontrol.com/products/stainless-steel-proof-coil-chain-by-the-foot-3-16-t316",
+                              "currentEquation": "https://www.uscargocontrol.com/products/stainless-steel-proof-coil-chain-by-the-foot-3-16-t316"
+                            }
+                          ],
+                          "BOMitem": {
+                            "BOMitemName": "3/16 in proof coil chain, 316 stainless, by the foot",
+                            "numberNeeded": 2,
+                            "costUSD": 12.98,
+                            "source": "https://www.uscargocontrol.com/products/stainless-steel-proof-coil-chain-by-the-foot-3-16-t316"
+                          }
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-126769",
+                          "ap2ID": "id-126784"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-126784",
+                          "ap2ID": "id-126787"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-126787",
+                          "ap2ID": "id-126767"
+                        }
+                      ],
+                      "fileTypeVersion": 1
+                    },
+                    {
+                      "atomType": "Molecule",
+                      "x": 0.1415,
+                      "y": 0.3,
+                      "uniqueID": "id-126794",
+                      "name": "Two Pad Eyes",
+                      "ioValues": [
+                        {
+                          "name": "Pad Eye",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ],
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-126796",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1136,
+                          "uniqueID": "id-126798",
+                          "name": "Pad Eye",
+                          "type": "geometry",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.1275,
+                          "y": 0.4,
+                          "uniqueID": "id-126801",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": -355.2,
+                              "currentEquation": "-Opening / 2 - 48"
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": -11.684
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.1275,
+                          "y": 0.6,
+                          "uniqueID": "id-126807",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 355.2,
+                              "currentEquation": "Opening / 2 + 48"
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": -11.684
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Assembly",
+                          "x": 0.5537,
+                          "y": 0.5,
+                          "uniqueID": "id-126813",
+                          "ioValues": [
+                            {
+                              "name": "makeDisjoint",
+                              "ioValue": false
+                            },
+                            {
+                              "name": "Shape 1",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape2",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape3",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-126798",
+                          "ap2ID": "id-126801"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-126798",
+                          "ap2ID": "id-126807"
+                        },
+                        {
+                          "ap2Name": "Shape 1",
+                          "ap1ID": "id-126801",
+                          "ap2ID": "id-126813"
+                        },
+                        {
+                          "ap2Name": "Shape2",
+                          "ap1ID": "id-126807",
+                          "ap2ID": "id-126813"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-126813",
+                          "ap2ID": "id-126796"
+                        }
+                      ],
+                      "fileTypeVersion": 1
+                    },
+                    {
+                      "atomType": "Molecule",
+                      "x": 0.1415,
+                      "y": 0.5,
+                      "uniqueID": "id-126819",
+                      "name": "Two Clips",
+                      "ioValues": [
+                        {
+                          "name": "Clip",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ],
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-126821",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1136,
+                          "uniqueID": "id-126823",
+                          "name": "Clip",
+                          "type": "geometry",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Rotate",
+                          "x": 0.1275,
+                          "y": 0.4,
+                          "uniqueID": "id-126826",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "x-axis degrees",
+                              "ioValue": 90
+                            },
+                            {
+                              "name": "y-axis degrees",
+                              "ioValue": 29.4438,
+                              "currentEquation": "Hook_Angle"
+                            },
+                            {
+                              "name": "z-axis degrees",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Rotate",
+                          "x": 0.1275,
+                          "y": 0.6,
+                          "uniqueID": "id-126832",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "x-axis degrees",
+                              "ioValue": 90
+                            },
+                            {
+                              "name": "y-axis degrees",
+                              "ioValue": 29.4438,
+                              "currentEquation": "Hook_Angle"
+                            },
+                            {
+                              "name": "z-axis degrees",
+                              "ioValue": 180
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.4117,
+                          "y": 0.4,
+                          "uniqueID": "id-126838",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": -341.611,
+                              "currentEquation": "-Opening / 2 - 34.411"
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.4117,
+                          "y": 0.6,
+                          "uniqueID": "id-126844",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 341.611,
+                              "currentEquation": "Opening / 2 + 34.411"
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Assembly",
+                          "x": 0.6958,
+                          "y": 0.5,
+                          "uniqueID": "id-126850",
+                          "ioValues": [
+                            {
+                              "name": "makeDisjoint",
+                              "ioValue": false
+                            },
+                            {
+                              "name": "Shape 1",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape2",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape3",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-126823",
+                          "ap2ID": "id-126826"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-126823",
+                          "ap2ID": "id-126832"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-126826",
+                          "ap2ID": "id-126838"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-126832",
+                          "ap2ID": "id-126844"
+                        },
+                        {
+                          "ap2Name": "Shape 1",
+                          "ap1ID": "id-126838",
+                          "ap2ID": "id-126850"
+                        },
+                        {
+                          "ap2Name": "Shape2",
+                          "ap1ID": "id-126844",
+                          "ap2ID": "id-126850"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-126850",
+                          "ap2ID": "id-126821"
+                        }
+                      ],
+                      "fileTypeVersion": 1
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.5607,
+                      "y": 0.5,
+                      "uniqueID": "id-126856",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": false
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape4",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "Pad Eye",
+                      "ap1ID": "id-126759",
+                      "ap2ID": "id-126794"
+                    },
+                    {
+                      "ap2Name": "Clip",
+                      "ap1ID": "id-126762",
+                      "ap2ID": "id-126819"
+                    },
+                    {
+                      "ap2Name": "Shape3",
+                      "ap1ID": "id-126765",
+                      "ap2ID": "id-126856"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-126794",
+                      "ap2ID": "id-126856"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-126819",
+                      "ap2ID": "id-126856"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-126856",
+                      "ap2ID": "id-126748"
+                    }
+                  ],
+                  "fileTypeVersion": 1
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.236,
+                  "y": 0.5896,
+                  "uniqueID": "id-126863",
+                  "name": "Boarding Opening Chain",
+                  "ioValues": [
+                    {
+                      "name": "Opening",
+                      "ioValue": 914.4
+                    },
+                    {
+                      "name": "Links",
+                      "ioValue": 37
+                    },
+                    {
+                      "name": "Hook_Angle",
+                      "ioValue": 21.81
+                    },
+                    {
+                      "name": "Pad Eye",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Clip",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-126865",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1136,
+                      "uniqueID": "id-126867",
+                      "name": "Opening",
+                      "type": "number",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.1818,
+                      "uniqueID": "id-126870",
+                      "name": "Links",
+                      "type": "number",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.25,
+                      "uniqueID": "id-126873",
+                      "name": "Hook_Angle",
+                      "type": "number",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.3182,
+                      "uniqueID": "id-126876",
+                      "name": "Pad Eye",
+                      "type": "geometry",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0187,
+                      "y": 0.3863,
+                      "uniqueID": "id-126879",
+                      "name": "Clip",
+                      "type": "geometry",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Molecule",
+                      "x": 0.1415,
+                      "y": 0.7,
+                      "uniqueID": "id-126882",
+                      "name": "37-Link Chain",
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-126884",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Code",
+                          "x": 0.05,
+                          "y": 0.5,
+                          "uniqueID": "id-126886",
+                          "ioValues": [
+                            {
+                              "name": "links",
+                              "ioValue": 37,
+                              "currentEquation": "Links"
+                            },
+                            {
+                              "name": "span",
+                              "ioValue": 983.222,
+                              "currentEquation": "Opening + 68.822"
+                            },
+                            {
+                              "name": "hookReach",
+                              "ioValue": 60.275
+                            },
+                            {
+                              "name": "insideLength",
+                              "ioValue": 24.13
+                            },
+                            {
+                              "name": "insideWidth",
+                              "ioValue": 10.16
+                            },
+                            {
+                              "name": "rod",
+                              "ioValue": 5.3
+                            }
+                          ],
+                          "interpreterVersion": 1,
+                          "code": "/**\n * A chain hanging between two hooks. One link is a round rod swept along a\n * rounded loop; its copies follow the curve a hanging chain takes (a catenary),\n * every other link turned a quarter turn. Drawn in the XZ plane, centered on\n * the opening, with z = 0 at the bars the hooks hang on. The log gives the\n * angle the hooks hang at.\n */\nfunction run(\n  links: number = 37, // odd, so both end links lie flat in the hooks\n  span: number = 983.222, // between the two bars\n  hookReach: number = 60.275, // from a bar to the inside end of its hook\n  insideLength: number = 24.13, // of one link\n  insideWidth: number = 10.16,\n  rod: number = 5.3,\n): Assembly {\n  const r = (insideWidth + rod) / 2; // bend radius, to the middle of the rod\n  const h = (insideLength + rod) / 2 - r; // half the straight sides\n  const link = replicad\n    .draw([-h, -r])\n    .lineTo([h, -r])\n    .threePointsArcTo([h, r], [h + r, 0])\n    .lineTo([-h, r])\n    .threePointsArcTo([-h, -r], [-h - r, 0])\n    .close()\n    .sketchOnPlane(\"XY\")\n    .sweepSketch((plane, origin) =>\n      replicad.sketchCircle(rod / 2, { plane, origin }),\n    );\n\n  const pitch = insideLength - 0.05; // a hair of play keeps the links apart\n  const total = 2 * hookReach + links * pitch;\n  // Find the catenary whose length between the bars equals hooks plus chain.\n  let low = span / 50;\n  let high = span * 50;\n  for (let i = 0; i < 100; i++) {\n    const mid = (low + high) / 2;\n    if (2 * mid * Math.sinh(span / (2 * mid)) > total) low = mid;\n    else high = mid;\n  }\n  const a = (low + high) / 2;\n  const drop = a * Math.cosh(span / (2 * a));\n  // The point a distance s along the curve from its lowest point.\n  const at = (s: number) => [a * Math.asinh(s / a), Math.hypot(a, s) - drop];\n  const angle = (p: number[], q: number[]) =>\n    (Math.atan2(q[1] - p[1], q[0] - p[0]) * 180) / Math.PI;\n\n  const first = hookReach - total / 2;\n  console.log(`Hook angle: ${-angle(at(-total / 2), at(first))} degrees`);\n  const copies = [];\n  for (let k = 0; k < links; k++) {\n    const p = at(first + k * pitch);\n    const q = at(first + (k + 1) * pitch);\n    copies.push(\n      link\n        .clone()\n        .rotate(k % 2 ? 90 : 0, [0, 0, 0], [1, 0, 0])\n        .rotate(-angle(p, q), [0, 0, 0], [0, 1, 0])\n        .translate([(p[0] + q[0]) / 2, 0, (p[1] + q[1]) / 2]),\n    );\n  }\n  return new Assembly({ geometry: replicad.makeCompound(copies) });\n}\n",
+                          "compiledCode": "\"use strict\";\n/**\n * A chain hanging between two hooks. One link is a round rod swept along a\n * rounded loop; its copies follow the curve a hanging chain takes (a catenary),\n * every other link turned a quarter turn. Drawn in the XZ plane, centered on\n * the opening, with z = 0 at the bars the hooks hang on. The log gives the\n * angle the hooks hang at.\n */\nfunction run(links = 37, // odd, so both end links lie flat in the hooks\nspan = 983.222, // between the two bars\nhookReach = 60.275, // from a bar to the inside end of its hook\ninsideLength = 24.13, // of one link\ninsideWidth = 10.16, rod = 5.3) {\n    const r = (insideWidth + rod) / 2; // bend radius, to the middle of the rod\n    const h = (insideLength + rod) / 2 - r; // half the straight sides\n    const link = replicad\n        .draw([-h, -r])\n        .lineTo([h, -r])\n        .threePointsArcTo([h, r], [h + r, 0])\n        .lineTo([-h, r])\n        .threePointsArcTo([-h, -r], [-h - r, 0])\n        .close()\n        .sketchOnPlane(\"XY\")\n        .sweepSketch((plane, origin) => replicad.sketchCircle(rod / 2, { plane, origin }));\n    const pitch = insideLength - 0.05; // a hair of play keeps the links apart\n    const total = 2 * hookReach + links * pitch;\n    // Find the catenary whose length between the bars equals hooks plus chain.\n    let low = span / 50;\n    let high = span * 50;\n    for (let i = 0; i < 100; i++) {\n        const mid = (low + high) / 2;\n        if (2 * mid * Math.sinh(span / (2 * mid)) > total)\n            low = mid;\n        else\n            high = mid;\n    }\n    const a = (low + high) / 2;\n    const drop = a * Math.cosh(span / (2 * a));\n    // The point a distance s along the curve from its lowest point.\n    const at = (s) => [a * Math.asinh(s / a), Math.hypot(a, s) - drop];\n    const angle = (p, q) => (Math.atan2(q[1] - p[1], q[0] - p[0]) * 180) / Math.PI;\n    const first = hookReach - total / 2;\n    console.log(`Hook angle: ${-angle(at(-total / 2), at(first))} degrees`);\n    const copies = [];\n    for (let k = 0; k < links; k++) {\n        const p = at(first + k * pitch);\n        const q = at(first + (k + 1) * pitch);\n        copies.push(link\n            .clone()\n            .rotate(k % 2 ? 90 : 0, [0, 0, 0], [1, 0, 0])\n            .rotate(-angle(p, q), [0, 0, 0], [0, 1, 0])\n            .translate([(p[0] + q[0]) / 2, 0, (p[1] + q[1]) / 2]));\n    }\n    return new Assembly({ geometry: replicad.makeCompound(copies) });\n}\n"
+                        },
+                        {
+                          "atomType": "Color",
+                          "x": 0.36,
+                          "y": 0.5,
+                          "uniqueID": "id-126901",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ],
+                          "selectedColor": "Custom",
+                          "customColor": "#c3c7cb",
+                          "material": "metal"
+                        },
+                        {
+                          "atomType": "Add-BOM-Tag",
+                          "x": 0.67,
+                          "y": 0.5,
+                          "uniqueID": "id-126904",
+                          "name": "Add BOM Tag",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Item Name",
+                              "ioValue": "3/16 in proof coil chain, 316 stainless, by the foot",
+                              "currentEquation": "3/16 in proof coil chain, 316 stainless, by the foot"
+                            },
+                            {
+                              "name": "Number Needed",
+                              "ioValue": 3
+                            },
+                            {
+                              "name": "Cost (USD)",
+                              "ioValue": 19.47
+                            },
+                            {
+                              "name": "Source Link",
+                              "ioValue": "https://www.uscargocontrol.com/products/stainless-steel-proof-coil-chain-by-the-foot-3-16-t316",
+                              "currentEquation": "https://www.uscargocontrol.com/products/stainless-steel-proof-coil-chain-by-the-foot-3-16-t316"
+                            }
+                          ],
+                          "BOMitem": {
+                            "BOMitemName": "3/16 in proof coil chain, 316 stainless, by the foot",
+                            "numberNeeded": 3,
+                            "costUSD": 19.47,
+                            "source": "https://www.uscargocontrol.com/products/stainless-steel-proof-coil-chain-by-the-foot-3-16-t316"
+                          }
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-126886",
+                          "ap2ID": "id-126901"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-126901",
+                          "ap2ID": "id-126904"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-126904",
+                          "ap2ID": "id-126884"
+                        }
+                      ],
+                      "fileTypeVersion": 1
+                    },
+                    {
+                      "atomType": "Molecule",
+                      "x": 0.1415,
+                      "y": 0.3,
+                      "uniqueID": "id-126911",
+                      "name": "Two Pad Eyes",
+                      "ioValues": [
+                        {
+                          "name": "Pad Eye",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ],
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-126913",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1136,
+                          "uniqueID": "id-126915",
+                          "name": "Pad Eye",
+                          "type": "geometry",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.1275,
+                          "y": 0.4,
+                          "uniqueID": "id-126918",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": -505.2,
+                              "currentEquation": "-Opening / 2 - 48"
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": -11.684
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.1275,
+                          "y": 0.6,
+                          "uniqueID": "id-126924",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 505.2,
+                              "currentEquation": "Opening / 2 + 48"
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": -11.684
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Assembly",
+                          "x": 0.5537,
+                          "y": 0.5,
+                          "uniqueID": "id-126930",
+                          "ioValues": [
+                            {
+                              "name": "makeDisjoint",
+                              "ioValue": false
+                            },
+                            {
+                              "name": "Shape 1",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape2",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape3",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-126915",
+                          "ap2ID": "id-126918"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-126915",
+                          "ap2ID": "id-126924"
+                        },
+                        {
+                          "ap2Name": "Shape 1",
+                          "ap1ID": "id-126918",
+                          "ap2ID": "id-126930"
+                        },
+                        {
+                          "ap2Name": "Shape2",
+                          "ap1ID": "id-126924",
+                          "ap2ID": "id-126930"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-126930",
+                          "ap2ID": "id-126913"
+                        }
+                      ],
+                      "fileTypeVersion": 1
+                    },
+                    {
+                      "atomType": "Molecule",
+                      "x": 0.1415,
+                      "y": 0.5,
+                      "uniqueID": "id-126936",
+                      "name": "Two Clips",
+                      "ioValues": [
+                        {
+                          "name": "Clip",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ],
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-126938",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Input",
+                          "x": 0.0187,
+                          "y": 0.1136,
+                          "uniqueID": "id-126940",
+                          "name": "Clip",
+                          "type": "geometry",
+                          "options": []
+                        },
+                        {
+                          "atomType": "Rotate",
+                          "x": 0.1275,
+                          "y": 0.4,
+                          "uniqueID": "id-126943",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "x-axis degrees",
+                              "ioValue": 90
+                            },
+                            {
+                              "name": "y-axis degrees",
+                              "ioValue": 21.81,
+                              "currentEquation": "Hook_Angle"
+                            },
+                            {
+                              "name": "z-axis degrees",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Rotate",
+                          "x": 0.1275,
+                          "y": 0.6,
+                          "uniqueID": "id-126949",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "x-axis degrees",
+                              "ioValue": 90
+                            },
+                            {
+                              "name": "y-axis degrees",
+                              "ioValue": 21.81,
+                              "currentEquation": "Hook_Angle"
+                            },
+                            {
+                              "name": "z-axis degrees",
+                              "ioValue": 180
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.4117,
+                          "y": 0.4,
+                          "uniqueID": "id-126955",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": -491.611,
+                              "currentEquation": "-Opening / 2 - 34.411"
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.4117,
+                          "y": 0.6,
+                          "uniqueID": "id-126961",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 491.611,
+                              "currentEquation": "Opening / 2 + 34.411"
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Assembly",
+                          "x": 0.6958,
+                          "y": 0.5,
+                          "uniqueID": "id-126967",
+                          "ioValues": [
+                            {
+                              "name": "makeDisjoint",
+                              "ioValue": false
+                            },
+                            {
+                              "name": "Shape 1",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape2",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape3",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-126940",
+                          "ap2ID": "id-126943"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-126940",
+                          "ap2ID": "id-126949"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-126943",
+                          "ap2ID": "id-126955"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-126949",
+                          "ap2ID": "id-126961"
+                        },
+                        {
+                          "ap2Name": "Shape 1",
+                          "ap1ID": "id-126955",
+                          "ap2ID": "id-126967"
+                        },
+                        {
+                          "ap2Name": "Shape2",
+                          "ap1ID": "id-126961",
+                          "ap2ID": "id-126967"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-126967",
+                          "ap2ID": "id-126938"
+                        }
+                      ],
+                      "fileTypeVersion": 1
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.5607,
+                      "y": 0.5,
+                      "uniqueID": "id-126973",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": false
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape4",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "Pad Eye",
+                      "ap1ID": "id-126876",
+                      "ap2ID": "id-126911"
+                    },
+                    {
+                      "ap2Name": "Clip",
+                      "ap1ID": "id-126879",
+                      "ap2ID": "id-126936"
+                    },
+                    {
+                      "ap2Name": "Shape3",
+                      "ap1ID": "id-126882",
+                      "ap2ID": "id-126973"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-126911",
+                      "ap2ID": "id-126973"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-126936",
+                      "ap2ID": "id-126973"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-126973",
+                      "ap2ID": "id-126865"
+                    }
+                  ],
+                  "fileTypeVersion": 1
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.422,
+                  "y": 0.3896,
+                  "uniqueID": "id-126980",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 4047
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": -1215.016,
+                      "currentEquation": "12.184 - 1209.2 - Wood_Thickness"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 853.876,
+                      "currentEquation": "Rail_Height - 84.4 + 23.876"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.422,
+                  "y": 0.5896,
+                  "uniqueID": "id-126986",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 180
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.608,
+                  "y": 0.534,
+                  "uniqueID": "id-126992",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 4197
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 1215.016,
+                      "currentEquation": "1209.2 + Wood_Thickness - 12.184"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 853.876,
+                      "currentEquation": "Rail_Height - 84.4 + 23.876"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.794,
+                  "y": 0.5,
+                  "uniqueID": "id-126998",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": false
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
                 }
               ],
-              "allConnectors": [],
+              "allConnectors": [
+                {
+                  "ap2Name": "Clip",
+                  "ap1ID": "id-126467",
+                  "ap2ID": "id-126746"
+                },
+                {
+                  "ap2Name": "Clip",
+                  "ap1ID": "id-126467",
+                  "ap2ID": "id-126863"
+                },
+                {
+                  "ap2Name": "Pad Eye",
+                  "ap1ID": "id-126520",
+                  "ap2ID": "id-126746"
+                },
+                {
+                  "ap2Name": "Pad Eye",
+                  "ap1ID": "id-126520",
+                  "ap2ID": "id-126863"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-126746",
+                  "ap2ID": "id-126980"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-126863",
+                  "ap2ID": "id-126986"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-126980",
+                  "ap2ID": "id-126998"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-126986",
+                  "ap2ID": "id-126992"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-126992",
+                  "ap2ID": "id-126998"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-126998",
+                  "ap2ID": "id-126465"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Assembly",
+              "x": 0.5887,
+              "y": 0.4464,
+              "uniqueID": "id-127004",
+              "ioValues": [
+                {
+                  "name": "makeDisjoint",
+                  "ioValue": true
+                },
+                {
+                  "name": "Shape 1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape3",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.5887,
+              "y": 0.614,
+              "uniqueID": "id-127017",
+              "name": "Cut Sheets",
+              "ioValues": [
+                {
+                  "name": "Railing",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-127019",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0187,
+                  "y": 0.1136,
+                  "uniqueID": "id-127021",
+                  "name": "Railing",
+                  "type": "geometry",
+                  "options": []
+                },
+                {
+                  "atomType": "ExtractTag",
+                  "x": 0.1275,
+                  "y": 0.5,
+                  "uniqueID": "id-127024",
+                  "name": "Extract cnc 18mm plywood",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "tagIndex": 0,
+                  "selectedTags": [
+                    "cnc 18mm plywood"
+                  ],
+                  "includeUntagged": false,
+                  "notKeepOut": false
+                },
+                {
+                  "atomType": "CutOrient",
+                  "x": 0.4117,
+                  "y": 0.5,
+                  "uniqueID": "id-127027",
+                  "name": "Cut Orient",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "orientations": [
+                    {
+                      "downwardFaceIndex": 72,
+                      "faceCount": 74,
+                      "faceNormal": [
+                        0,
+                        1,
+                        -1.1102230246251565e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 4,
+                      "faceCount": 27,
+                      "faceNormal": [
+                        0,
+                        -1,
+                        1.1102230246251565e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 16,
+                      "faceCount": 18,
+                      "faceNormal": [
+                        0,
+                        1,
+                        -1.1102230246251565e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 12,
+                      "faceCount": 14,
+                      "faceNormal": [
+                        0,
+                        1,
+                        -1.1102230246251565e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 3,
+                      "faceCount": 27,
+                      "faceNormal": [
+                        -1.22464679914735e-16,
+                        -1,
+                        1.1102230246251565e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 16,
+                      "faceCount": 18,
+                      "faceNormal": [
+                        -8.659560562354934e-17,
+                        -1,
+                        2.220446049250313e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 12,
+                      "faceCount": 14,
+                      "faceNormal": [
+                        -8.659560562354934e-17,
+                        -1,
+                        2.220446049250313e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 3,
+                      "faceCount": 37,
+                      "faceNormal": [
+                        0,
+                        1.2246467991473532e-16,
+                        1
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 72,
+                      "faceCount": 74,
+                      "faceNormal": [
+                        0,
+                        1,
+                        -1.1102230246251565e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 4,
+                      "faceCount": 27,
+                      "faceNormal": [
+                        0,
+                        -1,
+                        1.1102230246251565e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 16,
+                      "faceCount": 18,
+                      "faceNormal": [
+                        0,
+                        1,
+                        -1.1102230246251565e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 12,
+                      "faceCount": 14,
+                      "faceNormal": [
+                        0,
+                        1,
+                        -1.1102230246251565e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 3,
+                      "faceCount": 27,
+                      "faceNormal": [
+                        -1.22464679914735e-16,
+                        -1,
+                        1.1102230246251565e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 16,
+                      "faceCount": 18,
+                      "faceNormal": [
+                        -8.659560562354934e-17,
+                        -1,
+                        2.220446049250313e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 12,
+                      "faceCount": 14,
+                      "faceNormal": [
+                        -8.659560562354934e-17,
+                        -1,
+                        2.220446049250313e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 3,
+                      "faceCount": 37,
+                      "faceNormal": [
+                        0,
+                        1.2246467991473532e-16,
+                        1
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 72,
+                      "faceCount": 74,
+                      "faceNormal": [
+                        -8.659560562354932e-17,
+                        -1,
+                        -2.220446049250313e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 4,
+                      "faceCount": 27,
+                      "faceNormal": [
+                        8.659560562354932e-17,
+                        1,
+                        2.220446049250313e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 16,
+                      "faceCount": 18,
+                      "faceNormal": [
+                        -8.659560562354932e-17,
+                        -1,
+                        -2.220446049250313e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 12,
+                      "faceCount": 14,
+                      "faceNormal": [
+                        -8.659560562354932e-17,
+                        -1,
+                        -2.220446049250313e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 3,
+                      "faceCount": 27,
+                      "faceNormal": [
+                        2.0906028553828433e-16,
+                        1,
+                        2.220446049250313e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 16,
+                      "faceCount": 18,
+                      "faceNormal": [
+                        0,
+                        1,
+                        2.220446049250313e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 12,
+                      "faceCount": 14,
+                      "faceNormal": [
+                        0,
+                        1,
+                        2.220446049250313e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 3,
+                      "faceCount": 37,
+                      "faceNormal": [
+                        -1.2246467991473532e-16,
+                        0,
+                        1
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 92,
+                      "faceCount": 94,
+                      "faceNormal": [
+                        -8.659560562354932e-17,
+                        -1,
+                        -2.220446049250313e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 4,
+                      "faceCount": 27,
+                      "faceNormal": [
+                        8.659560562354932e-17,
+                        1,
+                        2.220446049250313e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 16,
+                      "faceCount": 18,
+                      "faceNormal": [
+                        -8.659560562354932e-17,
+                        -1,
+                        -2.220446049250313e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 12,
+                      "faceCount": 14,
+                      "faceNormal": [
+                        -8.659560562354932e-17,
+                        -1,
+                        -2.220446049250313e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 3,
+                      "faceCount": 27,
+                      "faceNormal": [
+                        2.0906028553828433e-16,
+                        1,
+                        2.220446049250313e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 16,
+                      "faceCount": 18,
+                      "faceNormal": [
+                        0,
+                        1,
+                        2.220446049250313e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 12,
+                      "faceCount": 14,
+                      "faceNormal": [
+                        0,
+                        1,
+                        2.220446049250313e-16
+                      ]
+                    },
+                    {
+                      "downwardFaceIndex": 3,
+                      "faceCount": 46,
+                      "faceNormal": [
+                        -1.2246467991473532e-16,
+                        0,
+                        1
+                      ]
+                    }
+                  ],
+                  "orientationsForHashed": 32
+                },
+                {
+                  "atomType": "CutLayout",
+                  "x": 0.6958,
+                  "y": 0.5,
+                  "uniqueID": "id-127030",
+                  "name": "Cut Layout",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Sheet Width",
+                      "ioValue": 1219
+                    },
+                    {
+                      "name": "Sheet Height",
+                      "ioValue": 2438
+                    },
+                    {
+                      "name": "Part Padding",
+                      "ioValue": 8
+                    },
+                    {
+                      "name": "Orientations",
+                      "ioValue": 2
+                    },
+                    {
+                      "name": "Search Time (minutes)",
+                      "ioValue": 2,
+                      "currentEquation": "2"
+                    }
+                  ],
+                  "placements": [
+                    [
+                      {
+                        "id": 16,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 341.45001220703125,
+                          "y": 670.3800659179688
+                        }
+                      },
+                      {
+                        "id": 2,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 769.8399658203125,
+                          "y": 664.6300048828125
+                        }
+                      },
+                      {
+                        "id": 8,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 612.6300048828125,
+                          "y": 1547.27001953125
+                        }
+                      },
+                      {
+                        "id": 4,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 1041.02001953125,
+                          "y": 664.6300048828125
+                        }
+                      },
+                      {
+                        "id": 12,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 184.23001098632812,
+                          "y": 1553.080078125
+                        }
+                      },
+                      {
+                        "id": 13,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 1123.06005859375,
+                          "y": 1323.580078125
+                        }
+                      },
+                      {
+                        "id": 23,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 1003.580078125,
+                          "y": 1981.1900634765625
+                        }
+                      },
+                      {
+                        "id": 3,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 1129.7099609375,
+                          "y": 2192.360107421875
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "id": 0,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 341.45001220703125,
+                          "y": 670.3800659179688
+                        }
+                      },
+                      {
+                        "id": 5,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 769.8399658203125,
+                          "y": 664.6300048828125
+                        }
+                      },
+                      {
+                        "id": 24,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 662.22998046875,
+                          "y": 1547.27001953125
+                        }
+                      },
+                      {
+                        "id": 26,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 943.72998046875,
+                          "y": 676.1300048828125
+                        }
+                      },
+                      {
+                        "id": 31,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 49.48999786376953,
+                          "y": 1832.2100830078125
+                        }
+                      },
+                      {
+                        "id": 15,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 1080.1600341796875,
+                          "y": 535.4400024414062
+                        }
+                      },
+                      {
+                        "id": 6,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 412.04998779296875,
+                          "y": 1087.7900390625
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "id": 20,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 86.94999694824219,
+                          "y": 664.6300659179688
+                        }
+                      },
+                      {
+                        "id": 29,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 260.8299865722656,
+                          "y": 664.6300048828125
+                        }
+                      },
+                      {
+                        "id": 18,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 434.7099914550781,
+                          "y": 664.6300048828125
+                        }
+                      },
+                      {
+                        "id": 10,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 574.4500122070312,
+                          "y": 664.6299438476562
+                        }
+                      },
+                      {
+                        "id": 21,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 748.3300170898438,
+                          "y": 664.6300048828125
+                        }
+                      },
+                      {
+                        "id": 9,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 922.219970703125,
+                          "y": 664.6299438476562
+                        }
+                      },
+                      {
+                        "id": 28,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 1096.1199951171875,
+                          "y": 664.6299438476562
+                        }
+                      },
+                      {
+                        "id": 14,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 1029.949951171875,
+                          "y": 1524.7698974609375
+                        }
+                      },
+                      {
+                        "id": 19,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 478.2400207519531,
+                          "y": 1517.4000244140625
+                        }
+                      },
+                      {
+                        "id": 11,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 837.3999633789062,
+                          "y": 1528.8099365234375
+                        }
+                      },
+                      {
+                        "id": 27,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 349.67999267578125,
+                          "y": 1531.3399658203125
+                        }
+                      },
+                      {
+                        "id": 7,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 49.48999786376953,
+                          "y": 1670.4599609375
+                        }
+                      },
+                      {
+                        "id": 22,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 175.80999755859375,
+                          "y": 1797.2900390625
+                        }
+                      },
+                      {
+                        "id": 30,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 631.52001953125,
+                          "y": 1539.3900146484375
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "id": 1,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 86.94998931884766,
+                          "y": 664.6300048828125
+                        }
+                      },
+                      {
+                        "id": 25,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 260.8299865722656,
+                          "y": 664.6299438476562
+                        }
+                      },
+                      {
+                        "id": 17,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 400.5699768066406,
+                          "y": 664.6300048828125
+                        }
+                      }
+                    ]
+                  ],
+                  "placementsVersion": 2
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-127021",
+                  "ap2ID": "id-127024"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-127024",
+                  "ap2ID": "id-127027"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-127027",
+                  "ap2ID": "id-127030"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-127030",
+                  "ap2ID": "id-127019"
+                }
+              ],
               "fileTypeVersion": 1
             }
           ],
           "allConnectors": [
             {
-              "ap2Name": "number or geometry",
+              "ap2Name": "Shape 1",
               "ap1ID": "id-124797",
+              "ap2ID": "id-127004"
+            },
+            {
+              "ap2Name": "Railing",
+              "ap1ID": "id-124797",
+              "ap2ID": "id-127017"
+            },
+            {
+              "ap2Name": "Shape2",
+              "ap1ID": "id-126463",
+              "ap2ID": "id-127004"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-127004",
               "ap2ID": "id-122111"
             }
           ],
