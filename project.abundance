@@ -60,6 +60,10 @@
             {
               "name": "Aft_Starboard_Brace_X",
               "ioValue": 4729
+            },
+            {
+              "name": "Brace_Depth",
+              "ioValue": 150
             }
           ],
           "topLevel": false,
@@ -18688,6 +18692,15 @@
                 }
               ],
               "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0187,
+              "y": 0.5909,
+              "uniqueID": "id-128085",
+              "name": "Brace_Depth",
+              "type": "number",
+              "options": []
             }
           ],
           "allConnectors": [
