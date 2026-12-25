@@ -43,7 +43,7 @@
             },
             {
               "name": "Brace_Height",
-              "ioValue": 320
+              "ioValue": 150
             },
             {
               "name": "Forward_Brace_X",
@@ -51,15 +51,15 @@
             },
             {
               "name": "Opening_Brace_X",
-              "ioValue": 3665
+              "ioValue": 3666.8
             },
             {
               "name": "Aft_Port_Brace_X",
-              "ioValue": 4429
+              "ioValue": 4427
             },
             {
               "name": "Aft_Starboard_Brace_X",
-              "ioValue": 4729
+              "ioValue": 4731
             },
             {
               "name": "Brace_Depth",
@@ -9131,8 +9131,8 @@
                             },
                             {
                               "name": "Y_Length",
-                              "ioValue": 297,
-                              "currentEquation": "Brace_Height - 23"
+                              "ioValue": 243.5,
+                              "currentEquation": "Brace_Height + 93.5"
                             },
                             {
                               "name": "Radius",
@@ -9189,7 +9189,7 @@
                                 },
                                 {
                                   "name": "height",
-                                  "ioValue": 297
+                                  "ioValue": 243.5
                                 },
                                 {
                                   "name": "cornerRadius",
@@ -9296,8 +9296,8 @@
                             },
                             {
                               "name": "zDist",
-                              "ioValue": 182.376,
-                              "currentEquation": "23.876 + Brace_Height / 2 - 1.5"
+                              "ioValue": 155.626,
+                              "currentEquation": "23.876 + Brace_Height / 2 + 56.75"
                             }
                           ]
                         }
@@ -9362,8 +9362,8 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 3103.7,
-                          "currentEquation": "Forward_Brace_X - 28 - Wood_Thickness / 2"
+                          "ioValue": 3177.7,
+                          "currentEquation": "Forward_Brace_X + 28 + Wood_Thickness / 2"
                         },
                         {
                           "name": "yDist",
@@ -9387,7 +9387,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 3702,
+                          "ioValue": 3703.8,
                           "currentEquation": "Opening_Brace_X + 28 + Wood_Thickness / 2"
                         },
                         {
@@ -9412,8 +9412,8 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 4692,
-                          "currentEquation": "Aft_Starboard_Brace_X - 28 - Wood_Thickness / 2"
+                          "ioValue": 4768,
+                          "currentEquation": "Aft_Starboard_Brace_X + 28 + Wood_Thickness / 2"
                         },
                         {
                           "name": "yDist",
@@ -9462,8 +9462,8 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 3702,
-                          "currentEquation": "Opening_Brace_X + 28 + Wood_Thickness / 2"
+                          "ioValue": 3629.8,
+                          "currentEquation": "Opening_Brace_X - 28 - Wood_Thickness / 2"
                         },
                         {
                           "name": "yDist",
@@ -9487,7 +9487,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 4392,
+                          "ioValue": 4390,
                           "currentEquation": "Aft_Port_Brace_X - 28 - Wood_Thickness / 2"
                         },
                         {
@@ -12895,12 +12895,12 @@
                       ]
                     },
                     {
-                      "downwardFaceIndex": 4,
+                      "downwardFaceIndex": 3,
                       "faceCount": 90,
                       "faceNormal": [
-                        8.659560562354928e-17,
-                        1,
-                        2.22044604925031e-16
+                        -8.659560562354928e-17,
+                        -1,
+                        -2.22044604925031e-16
                       ]
                     },
                     {
@@ -12967,12 +12967,12 @@
                       ]
                     },
                     {
-                      "downwardFaceIndex": 4,
+                      "downwardFaceIndex": 3,
                       "faceCount": 102,
                       "faceNormal": [
-                        8.659560562354928e-17,
-                        1,
-                        2.22044604925031e-16
+                        -8.659560562354928e-17,
+                        -1,
+                        -2.22044604925031e-16
                       ]
                     },
                     {
@@ -13039,8 +13039,8 @@
                       ]
                     },
                     {
-                      "downwardFaceIndex": 19,
-                      "faceCount": 21,
+                      "downwardFaceIndex": 18,
+                      "faceCount": 20,
                       "faceNormal": [
                         1.0000000000000004,
                         -2.2204460492503136e-16,
@@ -13048,8 +13048,8 @@
                       ]
                     },
                     {
-                      "downwardFaceIndex": 19,
-                      "faceCount": 21,
+                      "downwardFaceIndex": 18,
+                      "faceCount": 20,
                       "faceNormal": [
                         1.0000000000000004,
                         -2.2204460492503136e-16,
@@ -13057,8 +13057,8 @@
                       ]
                     },
                     {
-                      "downwardFaceIndex": 19,
-                      "faceCount": 21,
+                      "downwardFaceIndex": 18,
+                      "faceCount": 20,
                       "faceNormal": [
                         1.0000000000000004,
                         -2.2204460492503136e-16,
@@ -13066,8 +13066,8 @@
                       ]
                     },
                     {
-                      "downwardFaceIndex": 19,
-                      "faceCount": 21,
+                      "downwardFaceIndex": 18,
+                      "faceCount": 20,
                       "faceNormal": [
                         -1.0000000000000004,
                         -2.2204460492503136e-16,
@@ -13075,8 +13075,8 @@
                       ]
                     },
                     {
-                      "downwardFaceIndex": 19,
-                      "faceCount": 21,
+                      "downwardFaceIndex": 18,
+                      "faceCount": 20,
                       "faceNormal": [
                         -1.0000000000000004,
                         -2.2204460492503136e-16,
@@ -13084,8 +13084,8 @@
                       ]
                     },
                     {
-                      "downwardFaceIndex": 19,
-                      "faceCount": 21,
+                      "downwardFaceIndex": 18,
+                      "faceCount": 20,
                       "faceNormal": [
                         -1.0000000000000004,
                         -2.2204460492503136e-16,
@@ -13131,6 +13131,160 @@
                   "placements": [
                     [
                       {
+                        "id": 8,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 342.45001220703125,
+                          "y": 671.3800048828125
+                        }
+                      },
+                      {
+                        "id": 2,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 772.8400268554688,
+                          "y": 665.6300048828125
+                        }
+                      },
+                      {
+                        "id": 1,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 948.3900146484375,
+                          "y": 671.530029296875
+                        }
+                      },
+                      {
+                        "id": 9,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 1120.0599365234375,
+                          "y": 1566.949951171875
+                        }
+                      },
+                      {
+                        "id": 10,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 822.8200073242188,
+                          "y": 1713.590087890625
+                        }
+                      },
+                      {
+                        "id": 7,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 50.5,
+                          "y": 1685.2099609375
+                        }
+                      },
+                      {
+                        "id": 31,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 151.49000549316406,
+                          "y": 1827.1199951171875
+                        }
+                      },
+                      {
+                        "id": 23,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 252.47999572753906,
+                          "y": 1673.7099609375
+                        }
+                      },
+                      {
+                        "id": 15,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 353.46002197265625,
+                          "y": 1685.2099609375
+                        }
+                      },
+                      {
+                        "id": 3,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 244.2799835205078,
+                          "y": 211.9499969482422
+                        }
+                      },
+                      {
+                        "id": 14,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 350.03997802734375,
+                          "y": 251.92001342773438
+                        }
+                      },
+                      {
+                        "id": 19,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 481.82000732421875,
+                          "y": 1811.8299560546875
+                        }
+                      },
+                      {
+                        "id": 6,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 637.3200073242188,
+                          "y": 1829.7999267578125
+                        }
+                      },
+                      {
+                        "id": 11,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 988.4299926757812,
+                          "y": 2166.3798828125
+                        }
+                      },
+                      {
+                        "id": 30,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 1113.969970703125,
+                          "y": 689.6799926757812
+                        }
+                      },
+                      {
+                        "id": 32,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 292.6700134277344,
+                          "y": 2177.41015625
+                        }
+                      },
+                      {
+                        "id": 35,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 424.5699768066406,
+                          "y": 2175.81005859375
+                        }
+                      },
+                      {
+                        "id": 27,
+                        "rotate": 0,
+                        "translate": {
+                          "x": 1113.969970703125,
+                          "y": 276.94000244140625
+                        }
+                      },
+                      {
+                        "id": 33,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 599.5399780273438,
+                          "y": 2183.2900390625
+                        }
+                      }
+                    ],
+                    [
+                      {
                         "id": 0,
                         "rotate": 180,
                         "translate": {
@@ -13139,197 +13293,75 @@
                         }
                       },
                       {
-                        "id": 2,
-                        "rotate": 180,
+                        "id": 5,
+                        "rotate": 0,
                         "translate": {
                           "x": 772.8499755859375,
-                          "y": 665.6299438476562
-                        }
-                      },
-                      {
-                        "id": 1,
-                        "rotate": 180,
-                        "translate": {
-                          "x": 948.719970703125,
-                          "y": 665.6299438476562
+                          "y": 665.6300048828125
                         }
                       },
                       {
                         "id": 4,
                         "rotate": 0,
                         "translate": {
-                          "x": 260.5,
-                          "y": 1544.52001953125
+                          "x": 948.72998046875,
+                          "y": 665.6300048828125
                         }
                       },
                       {
-                        "id": 5,
+                        "id": 17,
                         "rotate": 0,
                         "translate": {
-                          "x": 431.3900146484375,
-                          "y": 1603.5999755859375
-                        }
-                      },
-                      {
-                        "id": 10,
-                        "rotate": 180,
-                        "translate": {
-                          "x": 1049.3299560546875,
-                          "y": 1527.320068359375
-                        }
-                      },
-                      {
-                        "id": 31,
-                        "rotate": 0,
-                        "translate": {
-                          "x": 720.4200439453125,
-                          "y": 1820.3099365234375
-                        }
-                      },
-                      {
-                        "id": 23,
-                        "rotate": 180,
-                        "translate": {
-                          "x": 50.48999786376953,
-                          "y": 1685.2099609375
-                        }
-                      },
-                      {
-                        "id": 7,
-                        "rotate": 180,
-                        "translate": {
-                          "x": 569.8200073242188,
-                          "y": 1685.2099609375
-                        }
-                      },
-                      {
-                        "id": 15,
-                        "rotate": 0,
-                        "translate": {
-                          "x": 821.4100341796875,
-                          "y": 1673.7099609375
-                        }
-                      },
-                      {
-                        "id": 6,
-                        "rotate": 180,
-                        "translate": {
-                          "x": 910.6699829101562,
-                          "y": 2130.050048828125
-                        }
-                      },
-                      {
-                        "id": 14,
-                        "rotate": 0,
-                        "translate": {
-                          "x": 1073.1099853515625,
-                          "y": 211.9499969482422
-                        }
-                      },
-                      {
-                        "id": 3,
-                        "rotate": 180,
-                        "translate": {
-                          "x": 1111.4801025390625,
-                          "y": 635.1400146484375
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "id": 16,
-                        "rotate": 180,
-                        "translate": {
-                          "x": 342.45001220703125,
-                          "y": 671.3800659179688
-                        }
-                      },
-                      {
-                        "id": 8,
-                        "rotate": 0,
-                        "translate": {
-                          "x": 515,
-                          "y": 1550.27001953125
+                          "x": 1120.0599365234375,
+                          "y": 719.6099853515625
                         }
                       },
                       {
                         "id": 13,
                         "rotate": 180,
                         "translate": {
-                          "x": 940.6599731445312,
-                          "y": 665.6299438476562
+                          "x": 202.55999755859375,
+                          "y": 1544.52001953125
                         }
                       },
                       {
-                        "id": 9,
+                        "id": 20,
                         "rotate": 180,
                         "translate": {
-                          "x": 1116.5400390625,
-                          "y": 665.6299438476562
-                        }
-                      },
-                      {
-                        "id": 32,
-                        "rotate": 180,
-                        "translate": {
-                          "x": 993.7900390625,
-                          "y": 1562.6800537109375
+                          "x": 378.4499816894531,
+                          "y": 1544.52001953125
                         }
                       },
                       {
                         "id": 36,
-                        "rotate": 0,
-                        "translate": {
-                          "x": 993.77001953125,
-                          "y": 1880.3699951171875
-                        }
-                      },
-                      {
-                        "id": 33,
                         "rotate": 180,
                         "translate": {
-                          "x": 1071.6800537109375,
-                          "y": 2076.27001953125
-                        }
-                      },
-                      {
-                        "id": 19,
-                        "rotate": 0,
-                        "translate": {
-                          "x": 77.63999938964844,
-                          "y": 1552.1700439453125
-                        }
-                      },
-                      {
-                        "id": 30,
-                        "rotate": 180,
-                        "translate": {
-                          "x": 77.86000061035156,
-                          "y": 1971.31005859375
+                          "x": 557.0700073242188,
+                          "y": 1408.4300537109375
                         }
                       },
                       {
                         "id": 22,
                         "rotate": 0,
                         "translate": {
-                          "x": 416.83001708984375,
-                          "y": 1090.8399658203125
+                          "x": 544.02001953125,
+                          "y": 1777.6500244140625
                         }
                       },
                       {
-                        "id": 27,
+                        "id": 37,
                         "rotate": 0,
                         "translate": {
-                          "x": 762.5400390625,
-                          "y": 667.260009765625
+                          "x": 647.010009765625,
+                          "y": 2036.199951171875
                         }
                       },
                       {
-                        "id": 11,
+                        "id": 34,
                         "rotate": 0,
                         "translate": {
-                          "x": 762.5400390625,
-                          "y": 254.52000427246094
+                          "x": 671.760009765625,
+                          "y": 1564.719970703125
                         }
                       }
                     ],
@@ -13343,101 +13375,69 @@
                         }
                       },
                       {
-                        "id": 18,
-                        "rotate": 0,
+                        "id": 16,
+                        "rotate": 180,
                         "translate": {
-                          "x": 1072.8199462890625,
-                          "y": 665.6300048828125
+                          "x": 492.45001220703125,
+                          "y": 1749.650146484375
+                        }
+                      },
+                      {
+                        "id": 25,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 1072.8299560546875,
+                          "y": 665.6299438476562
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "id": 18,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 87.94999694824219,
+                          "y": 665.6300659179688
                         }
                       },
                       {
                         "id": 12,
+                        "rotate": 180,
+                        "translate": {
+                          "x": 263.8399963378906,
+                          "y": 665.6299438476562
+                        }
+                      },
+                      {
+                        "id": 28,
                         "rotate": 0,
                         "translate": {
-                          "x": 260.5,
-                          "y": 1544.52001953125
+                          "x": 439.7200012207031,
+                          "y": 665.6300048828125
                         }
                       },
                       {
-                        "id": 17,
+                        "id": 29,
                         "rotate": 180,
                         "translate": {
-                          "x": 436.3899841308594,
-                          "y": 1544.52001953125
-                        }
-                      },
-                      {
-                        "id": 20,
-                        "rotate": 180,
-                        "translate": {
-                          "x": 612.2899780273438,
-                          "y": 1544.52001953125
-                        }
-                      },
-                      {
-                        "id": 26,
-                        "rotate": 180,
-                        "translate": {
-                          "x": 1120.0599365234375,
-                          "y": 1744.860107421875
+                          "x": 615.6099853515625,
+                          "y": 665.6299438476562
                         }
                       },
                       {
                         "id": 21,
                         "rotate": 180,
                         "translate": {
-                          "x": 788.1700439453125,
-                          "y": 1545.47998046875
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "id": 25,
-                        "rotate": 0,
-                        "translate": {
-                          "x": 87.94999694824219,
-                          "y": 665.6300048828125
-                        }
-                      },
-                      {
-                        "id": 29,
-                        "rotate": 0,
-                        "translate": {
-                          "x": 263.8399963378906,
-                          "y": 665.6300048828125
-                        }
-                      },
-                      {
-                        "id": 28,
-                        "rotate": 180,
-                        "translate": {
-                          "x": 439.72998046875,
+                          "x": 791.5,
                           "y": 665.6299438476562
                         }
                       },
                       {
-                        "id": 35,
+                        "id": 26,
                         "rotate": 180,
                         "translate": {
-                          "x": 289.25,
-                          "y": 1529.489990234375
-                        }
-                      },
-                      {
-                        "id": 37,
-                        "rotate": 0,
-                        "translate": {
-                          "x": 136.32000732421875,
-                          "y": 1697.239990234375
-                        }
-                      },
-                      {
-                        "id": 34,
-                        "rotate": 180,
-                        "translate": {
-                          "x": 190.42999267578125,
-                          "y": 1917.4200439453125
+                          "x": 967.4000244140625,
+                          "y": 665.6299438476562
                         }
                       }
                     ]
@@ -13685,7 +13685,7 @@
                                     },
                                     {
                                       "name": "y length",
-                                      "ioValue": 320,
+                                      "ioValue": 150,
                                       "currentEquation": "Brace_Height"
                                     }
                                   ]
@@ -13702,12 +13702,12 @@
                                     },
                                     {
                                       "name": "xDist",
-                                      "ioValue": -13,
-                                      "currentEquation": "5 - Wood_Thickness"
+                                      "ioValue": -30,
+                                      "currentEquation": "6 - 2 * Wood_Thickness"
                                     },
                                     {
                                       "name": "yDist",
-                                      "ioValue": 160,
+                                      "ioValue": 75,
                                       "currentEquation": "Brace_Height / 2"
                                     },
                                     {
@@ -13745,7 +13745,7 @@
                                     },
                                     {
                                       "name": "yDist",
-                                      "ioValue": 305,
+                                      "ioValue": 135,
                                       "currentEquation": "Brace_Height - 15"
                                     },
                                     {
@@ -13766,7 +13766,8 @@
                                     },
                                     {
                                       "name": "xDist",
-                                      "ioValue": 267.2
+                                      "ioValue": 117,
+                                      "currentEquation": "Brace_Depth - Wood_Thickness - 15"
                                     },
                                     {
                                       "name": "yDist",
@@ -13808,7 +13809,8 @@
                                     },
                                     {
                                       "name": "xDist",
-                                      "ioValue": 277.2
+                                      "ioValue": 127,
+                                      "currentEquation": "Brace_Depth - Wood_Thickness - 5"
                                     },
                                     {
                                       "name": "yDist",
@@ -13920,50 +13922,6 @@
                               "fileTypeVersion": 1
                             },
                             {
-                              "atomType": "Rectangle",
-                              "x": 0.05,
-                              "y": 0.5722,
-                              "uniqueID": "id-127117",
-                              "ioValues": [
-                                {
-                                  "name": "x length",
-                                  "ioValue": 40,
-                                  "currentEquation": "2 * Wood_Thickness + 4"
-                                },
-                                {
-                                  "name": "y length",
-                                  "ioValue": 290,
-                                  "currentEquation": "Brace_Height - 30"
-                                }
-                              ]
-                            },
-                            {
-                              "atomType": "Move",
-                              "x": 0.2825,
-                              "y": 0.5722,
-                              "uniqueID": "id-127121",
-                              "ioValues": [
-                                {
-                                  "name": "geometry",
-                                  "ioValue": "__GEOMETRY_INPUT__"
-                                },
-                                {
-                                  "name": "xDist",
-                                  "ioValue": -33,
-                                  "currentEquation": "3 - 2 * Wood_Thickness"
-                                },
-                                {
-                                  "name": "yDist",
-                                  "ioValue": 158.5,
-                                  "currentEquation": "Brace_Height / 2 - 1.5"
-                                },
-                                {
-                                  "name": "zDist",
-                                  "ioValue": 0
-                                }
-                              ]
-                            },
-                            {
                               "atomType": "Fusion",
                               "x": 0.515,
                               "y": 0.4722,
@@ -13985,7 +13943,7 @@
                               "x": 0.515,
                               "y": 0.6722,
                               "uniqueID": "id-127133",
-                              "name": "Bolt Holes",
+                              "name": "Bolt Holes and Heel Notch",
                               "topLevel": false,
                               "allAtoms": [
                                 {
@@ -14003,7 +13961,7 @@
                                 {
                                   "atomType": "Circle",
                                   "x": 0.05,
-                                  "y": 0.5,
+                                  "y": 0.4,
                                   "uniqueID": "id-127137",
                                   "ioValues": [
                                     {
@@ -14015,7 +13973,7 @@
                                 {
                                   "atomType": "Move",
                                   "x": 0.36,
-                                  "y": 0.3,
+                                  "y": 0.2,
                                   "uniqueID": "id-127140",
                                   "ioValues": [
                                     {
@@ -14024,7 +13982,8 @@
                                     },
                                     {
                                       "name": "xDist",
-                                      "ioValue": 94.2
+                                      "ioValue": 12.2,
+                                      "currentEquation": "0.2 * (Brace_Depth - 10) - 15.8"
                                     },
                                     {
                                       "name": "yDist",
@@ -14039,7 +13998,7 @@
                                 {
                                   "atomType": "Move",
                                   "x": 0.36,
-                                  "y": 0.5,
+                                  "y": 0.4,
                                   "uniqueID": "id-127146",
                                   "ioValues": [
                                     {
@@ -14048,7 +14007,8 @@
                                     },
                                     {
                                       "name": "xDist",
-                                      "ioValue": 154.2
+                                      "ioValue": 54.2,
+                                      "currentEquation": "0.5 * (Brace_Depth - 10) - 15.8"
                                     },
                                     {
                                       "name": "yDist",
@@ -14063,7 +14023,7 @@
                                 {
                                   "atomType": "Move",
                                   "x": 0.36,
-                                  "y": 0.7,
+                                  "y": 0.6,
                                   "uniqueID": "id-127152",
                                   "ioValues": [
                                     {
@@ -14072,7 +14032,8 @@
                                     },
                                     {
                                       "name": "xDist",
-                                      "ioValue": 214.2
+                                      "ioValue": 96.2,
+                                      "currentEquation": "0.8 * (Brace_Depth - 10) - 15.8"
                                     },
                                     {
                                       "name": "yDist",
@@ -14109,6 +14070,51 @@
                                     {
                                       "name": "Shape4",
                                       "ioValue": "__GEOMETRY_INPUT__"
+                                    },
+                                    {
+                                      "name": "Shape5",
+                                      "ioValue": "__GEOMETRY_INPUT__"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "atomType": "Rectangle",
+                                  "x": 0.05,
+                                  "y": 0.8,
+                                  "uniqueID": "id-128128",
+                                  "ioValues": [
+                                    {
+                                      "name": "x length",
+                                      "ioValue": 60
+                                    },
+                                    {
+                                      "name": "y length",
+                                      "ioValue": 40
+                                    }
+                                  ]
+                                },
+                                {
+                                  "atomType": "Move",
+                                  "x": 0.36,
+                                  "y": 0.8,
+                                  "uniqueID": "id-128132",
+                                  "ioValues": [
+                                    {
+                                      "name": "geometry",
+                                      "ioValue": "__GEOMETRY_INPUT__"
+                                    },
+                                    {
+                                      "name": "xDist",
+                                      "ioValue": -48,
+                                      "currentEquation": "-30 - Wood_Thickness"
+                                    },
+                                    {
+                                      "name": "yDist",
+                                      "ioValue": -6.5
+                                    },
+                                    {
+                                      "name": "zDist",
+                                      "ioValue": 0
                                     }
                                   ]
                                 }
@@ -14148,6 +14154,16 @@
                                   "ap2Name": "number or geometry",
                                   "ap1ID": "id-127158",
                                   "ap2ID": "id-127135"
+                                },
+                                {
+                                  "ap2Name": "geometry",
+                                  "ap1ID": "id-128128",
+                                  "ap2ID": "id-128132"
+                                },
+                                {
+                                  "ap2Name": "Shape4",
+                                  "ap1ID": "id-128132",
+                                  "ap2ID": "id-127158"
                                 }
                               ],
                               "fileTypeVersion": 1
@@ -14167,22 +14183,56 @@
                                   "ioValue": "__GEOMETRY_INPUT__"
                                 }
                               ]
+                            },
+                            {
+                              "atomType": "Rectangle",
+                              "x": 0.05,
+                              "y": 0.5722,
+                              "uniqueID": "id-128118",
+                              "ioValues": [
+                                {
+                                  "name": "x length",
+                                  "ioValue": 35,
+                                  "currentEquation": "2 * Wood_Thickness - 1"
+                                },
+                                {
+                                  "name": "y length",
+                                  "ioValue": 245,
+                                  "currentEquation": "Brace_Height + 95"
+                                }
+                              ]
+                            },
+                            {
+                              "atomType": "Move",
+                              "x": 0.2825,
+                              "y": 0.5722,
+                              "uniqueID": "id-128122",
+                              "ioValues": [
+                                {
+                                  "name": "geometry",
+                                  "ioValue": "__GEOMETRY_INPUT__"
+                                },
+                                {
+                                  "name": "xDist",
+                                  "ioValue": -35.5,
+                                  "currentEquation": "0.5 - 2 * Wood_Thickness"
+                                },
+                                {
+                                  "name": "yDist",
+                                  "ioValue": 127.5,
+                                  "currentEquation": "Brace_Height / 2 + 52.5"
+                                },
+                                {
+                                  "name": "zDist",
+                                  "ioValue": 0
+                                }
+                              ]
                             }
                           ],
                           "allConnectors": [
                             {
                               "ap2Name": "Shape 1",
                               "ap1ID": "id-127071",
-                              "ap2ID": "id-127127"
-                            },
-                            {
-                              "ap2Name": "geometry",
-                              "ap1ID": "id-127117",
-                              "ap2ID": "id-127121"
-                            },
-                            {
-                              "ap2Name": "Shape2",
-                              "ap1ID": "id-127121",
                               "ap2ID": "id-127127"
                             },
                             {
@@ -14199,6 +14249,16 @@
                               "ap2Name": "number or geometry",
                               "ap1ID": "id-127165",
                               "ap2ID": "id-127069"
+                            },
+                            {
+                              "ap2Name": "geometry",
+                              "ap1ID": "id-128118",
+                              "ap2ID": "id-128122"
+                            },
+                            {
+                              "ap2Name": "Shape2",
+                              "ap1ID": "id-128122",
+                              "ap2ID": "id-127127"
                             }
                           ],
                           "fileTypeVersion": 1
@@ -14257,7 +14317,8 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": -28
+                              "ioValue": 46,
+                              "currentEquation": "28 + Wood_Thickness"
                             },
                             {
                               "name": "yDist",
@@ -14383,7 +14444,8 @@
                               "ioValues": [
                                 {
                                   "name": "Length",
-                                  "ioValue": 240
+                                  "ioValue": 140,
+                                  "currentEquation": "Brace_Depth - 10"
                                 }
                               ],
                               "topLevel": false,
@@ -14433,11 +14495,11 @@
                                   "ioValues": [
                                     {
                                       "name": "x length",
-                                      "ioValue": 44.45
+                                      "ioValue": 41.275
                                     },
                                     {
                                       "name": "y length",
-                                      "ioValue": 44.45
+                                      "ioValue": 41.275
                                     }
                                   ]
                                 },
@@ -14453,11 +14515,11 @@
                                     },
                                     {
                                       "name": "xDist",
-                                      "ioValue": 3.175
+                                      "ioValue": 4.7625
                                     },
                                     {
                                       "name": "yDist",
-                                      "ioValue": 3.175
+                                      "ioValue": 4.7625
                                     },
                                     {
                                       "name": "zDist",
@@ -14493,7 +14555,7 @@
                                     },
                                     {
                                       "name": "height",
-                                      "ioValue": 240,
+                                      "ioValue": 140,
                                       "currentEquation": "Length"
                                     }
                                   ]
@@ -14588,7 +14650,8 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": 120
+                                  "ioValue": 70,
+                                  "currentEquation": "Brace_Depth / 2 - 5"
                                 },
                                 {
                                   "name": "zDist",
@@ -14609,8 +14672,8 @@
                                 },
                                 {
                                   "name": "Item Name",
-                                  "ioValue": "2 x 2 x 1/4 in steel angle, 9-1/2 in long (six from one 60 in length)",
-                                  "currentEquation": "2 x 2 x 1/4 in steel angle, 9-1/2 in long (six from one 60 in length)"
+                                  "ioValue": "2 x 2 x 3/8 in steel angle, 5-1/2 in long (six from one 36 in length)",
+                                  "currentEquation": "2 x 2 x 3/8 in steel angle, 5-1/2 in long (six from one 36 in length)"
                                 },
                                 {
                                   "name": "Number Needed",
@@ -14618,19 +14681,19 @@
                                 },
                                 {
                                   "name": "Cost (USD)",
-                                  "ioValue": 4.35
+                                  "ioValue": 4.7
                                 },
                                 {
                                   "name": "Source Link",
-                                  "ioValue": "https://speedymetals.com/p-3947-2-x-2-x-14-angle-a-36-1020-hot-rolled-steel.aspx",
-                                  "currentEquation": "https://speedymetals.com/p-3947-2-x-2-x-14-angle-a-36-1020-hot-rolled-steel.aspx"
+                                  "ioValue": "https://speedymetals.com/p-3958-2-x-2-x-38-angle-a-36-1020-hot-rolled-steel.aspx",
+                                  "currentEquation": "https://speedymetals.com/p-3958-2-x-2-x-38-angle-a-36-1020-hot-rolled-steel.aspx"
                                 }
                               ],
                               "BOMitem": {
-                                "BOMitemName": "2 x 2 x 1/4 in steel angle, 9-1/2 in long (six from one 60 in length)",
+                                "BOMitemName": "2 x 2 x 3/8 in steel angle, 5-1/2 in long (six from one 36 in length)",
                                 "numberNeeded": 1,
-                                "costUSD": 4.35,
-                                "source": "https://speedymetals.com/p-3947-2-x-2-x-14-angle-a-36-1020-hot-rolled-steel.aspx"
+                                "costUSD": 4.7,
+                                "source": "https://speedymetals.com/p-3958-2-x-2-x-38-angle-a-36-1020-hot-rolled-steel.aspx"
                               }
                             }
                           ],
@@ -15143,8 +15206,8 @@
                                     },
                                     {
                                       "name": "zDist",
-                                      "ioValue": 24.35,
-                                      "currentEquation": "Wood_Thickness + 6.35"
+                                      "ioValue": 27.525,
+                                      "currentEquation": "Wood_Thickness + 9.525"
                                     }
                                   ]
                                 },
@@ -15244,7 +15307,8 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": -60
+                                  "ioValue": -42,
+                                  "currentEquation": "-0.3 * (Brace_Depth - 10)"
                                 },
                                 {
                                   "name": "zDist",
@@ -15295,7 +15359,8 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": 60
+                                  "ioValue": 42,
+                                  "currentEquation": "0.3 * (Brace_Depth - 10)"
                                 },
                                 {
                                   "name": "zDist",
@@ -15396,7 +15461,7 @@
                               "x": 0.05,
                               "y": 0.5,
                               "uniqueID": "id-127379",
-                              "name": "M8 x 40 Hex Bolt",
+                              "name": "M10 x 45 Hex Bolt",
                               "topLevel": false,
                               "allAtoms": [
                                 {
@@ -15424,7 +15489,7 @@
                                     },
                                     {
                                       "name": "diameter",
-                                      "ioValue": 15.01
+                                      "ioValue": 19.63
                                     }
                                   ]
                                 },
@@ -15440,7 +15505,7 @@
                                     },
                                     {
                                       "name": "height",
-                                      "ioValue": -5.3
+                                      "ioValue": -6.4
                                     }
                                   ]
                                 },
@@ -15452,7 +15517,7 @@
                                   "ioValues": [
                                     {
                                       "name": "diameter",
-                                      "ioValue": 8
+                                      "ioValue": 10
                                     }
                                   ]
                                 },
@@ -15468,7 +15533,7 @@
                                     },
                                     {
                                       "name": "height",
-                                      "ioValue": 40
+                                      "ioValue": 45
                                     }
                                   ]
                                 },
@@ -15517,8 +15582,8 @@
                                     },
                                     {
                                       "name": "Item Name",
-                                      "ioValue": "M8 x 40 mm hex bolt, 18-8 stainless",
-                                      "currentEquation": "M8 x 40 mm hex bolt, 18-8 stainless"
+                                      "ioValue": "M10 x 45 mm hex bolt (full thread), 18-8 stainless",
+                                      "currentEquation": "M10 x 45 mm hex bolt (full thread), 18-8 stainless"
                                     },
                                     {
                                       "name": "Number Needed",
@@ -15526,19 +15591,19 @@
                                     },
                                     {
                                       "name": "Cost (USD)",
-                                      "ioValue": 0.68
+                                      "ioValue": 1.05
                                     },
                                     {
                                       "name": "Source Link",
-                                      "ioValue": "https://boltdepot.com/Product-Details?product=5817",
-                                      "currentEquation": "https://boltdepot.com/Product-Details?product=5817"
+                                      "ioValue": "https://www.nutty.com/m10-x-1-5-x-45-hex-head-cap-screw-a2-stainless-steel-din-933-full-thread/",
+                                      "currentEquation": "https://www.nutty.com/m10-x-1-5-x-45-hex-head-cap-screw-a2-stainless-steel-din-933-full-thread/"
                                     }
                                   ],
                                   "BOMitem": {
-                                    "BOMitemName": "M8 x 40 mm hex bolt, 18-8 stainless",
+                                    "BOMitemName": "M10 x 45 mm hex bolt (full thread), 18-8 stainless",
                                     "numberNeeded": 1,
-                                    "costUSD": 0.68,
-                                    "source": "https://boltdepot.com/Product-Details?product=5817"
+                                    "costUSD": 1.05,
+                                    "source": "https://www.nutty.com/m10-x-1-5-x-45-hex-head-cap-screw-a2-stainless-steel-din-933-full-thread/"
                                   }
                                 }
                               ],
@@ -15621,11 +15686,12 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": -105
+                                  "ioValue": -5,
+                                  "currentEquation": "70 - Brace_Depth / 2"
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 6.35
+                                  "ioValue": 9.525
                                 }
                               ]
                             },
@@ -15645,11 +15711,12 @@
                                 },
                                 {
                                   "name": "yDist",
-                                  "ioValue": 105
+                                  "ioValue": 56,
+                                  "currentEquation": "Brace_Depth / 2 - 19"
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 6.35
+                                  "ioValue": 9.525
                                 }
                               ]
                             },
@@ -15768,130 +15835,9 @@
                     {
                       "atomType": "Molecule",
                       "x": 0.36,
-                      "y": 0.4,
-                      "uniqueID": "id-127445",
-                      "name": "Left Brace",
-                      "ioValues": [
-                        {
-                          "name": "Gusset",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "Foot",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        }
-                      ],
-                      "topLevel": false,
-                      "allAtoms": [
-                        {
-                          "atomType": "Output",
-                          "x": 0.98,
-                          "y": 0.5,
-                          "uniqueID": "id-127447",
-                          "ioValues": [
-                            {
-                              "name": "number or geometry",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            }
-                          ]
-                        },
-                        {
-                          "atomType": "Input",
-                          "x": 0.0187,
-                          "y": 0.1136,
-                          "uniqueID": "id-127449",
-                          "name": "Gusset",
-                          "type": "geometry",
-                          "options": []
-                        },
-                        {
-                          "atomType": "Input",
-                          "x": 0.0187,
-                          "y": 0.1818,
-                          "uniqueID": "id-127452",
-                          "name": "Foot",
-                          "type": "geometry",
-                          "options": []
-                        },
-                        {
-                          "atomType": "Move",
-                          "x": 0.1275,
-                          "y": 0.5,
-                          "uniqueID": "id-127455",
-                          "ioValues": [
-                            {
-                              "name": "geometry",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "xDist",
-                              "ioValue": 0
-                            },
-                            {
-                              "name": "yDist",
-                              "ioValue": 1055
-                            },
-                            {
-                              "name": "zDist",
-                              "ioValue": 23.876
-                            }
-                          ]
-                        },
-                        {
-                          "atomType": "Assembly",
-                          "x": 0.5537,
-                          "y": 0.5,
-                          "uniqueID": "id-127461",
-                          "ioValues": [
-                            {
-                              "name": "makeDisjoint",
-                              "ioValue": false
-                            },
-                            {
-                              "name": "Shape 1",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "Shape2",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "Shape3",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            }
-                          ]
-                        }
-                      ],
-                      "allConnectors": [
-                        {
-                          "ap2Name": "Shape 1",
-                          "ap1ID": "id-127449",
-                          "ap2ID": "id-127461"
-                        },
-                        {
-                          "ap2Name": "geometry",
-                          "ap1ID": "id-127452",
-                          "ap2ID": "id-127455"
-                        },
-                        {
-                          "ap2Name": "Shape2",
-                          "ap1ID": "id-127455",
-                          "ap2ID": "id-127461"
-                        },
-                        {
-                          "ap2Name": "number or geometry",
-                          "ap1ID": "id-127461",
-                          "ap2ID": "id-127447"
-                        }
-                      ],
-                      "fileTypeVersion": 1
-                    },
-                    {
-                      "atomType": "Molecule",
-                      "x": 0.36,
-                      "y": 0.6,
+                      "y": 0.5,
                       "uniqueID": "id-127467",
-                      "name": "Right Brace",
+                      "name": "Deck Brace",
                       "ioValues": [
                         {
                           "name": "Gusset",
@@ -15935,34 +15881,9 @@
                           "options": []
                         },
                         {
-                          "atomType": "Move",
-                          "x": 0.4117,
-                          "y": 0.4,
-                          "uniqueID": "id-127477",
-                          "ioValues": [
-                            {
-                              "name": "geometry",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "xDist",
-                              "ioValue": 74,
-                              "currentEquation": "56 + Wood_Thickness"
-                            },
-                            {
-                              "name": "yDist",
-                              "ioValue": 0
-                            },
-                            {
-                              "name": "zDist",
-                              "ioValue": 0
-                            }
-                          ]
-                        },
-                        {
                           "atomType": "Rotate",
                           "x": 0.1275,
-                          "y": 0.6,
+                          "y": 0.5,
                           "uniqueID": "id-127483",
                           "ioValues": [
                             {
@@ -15986,7 +15907,7 @@
                         {
                           "atomType": "Move",
                           "x": 0.4117,
-                          "y": 0.6,
+                          "y": 0.5,
                           "uniqueID": "id-127489",
                           "ioValues": [
                             {
@@ -15999,7 +15920,8 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 1055
+                              "ioValue": 1155,
+                              "currentEquation": "1230 - Brace_Depth / 2"
                             },
                             {
                               "name": "zDist",
@@ -16034,19 +15956,14 @@
                       ],
                       "allConnectors": [
                         {
-                          "ap2Name": "geometry",
+                          "ap2Name": "Shape 1",
                           "ap1ID": "id-127471",
-                          "ap2ID": "id-127477"
+                          "ap2ID": "id-127495"
                         },
                         {
                           "ap2Name": "geometry",
                           "ap1ID": "id-127474",
                           "ap2ID": "id-127483"
-                        },
-                        {
-                          "ap2Name": "Shape 1",
-                          "ap1ID": "id-127477",
-                          "ap2ID": "id-127495"
                         },
                         {
                           "ap2Name": "geometry",
@@ -16074,11 +15991,7 @@
                       "name": "Placed Braces",
                       "ioValues": [
                         {
-                          "name": "Left",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "Right",
+                          "name": "Brace",
                           "ioValue": "__GEOMETRY_INPUT__"
                         }
                       ],
@@ -16099,49 +16012,16 @@
                         {
                           "atomType": "Input",
                           "x": 0.0187,
-                          "y": 0.1136,
-                          "uniqueID": "id-127505",
-                          "name": "Left",
-                          "type": "geometry",
-                          "options": []
-                        },
-                        {
-                          "atomType": "Input",
-                          "x": 0.0187,
                           "y": 0.1818,
                           "uniqueID": "id-127508",
-                          "name": "Right",
+                          "name": "Brace",
                           "type": "geometry",
                           "options": []
                         },
                         {
                           "atomType": "Rotate",
                           "x": 0.1275,
-                          "y": 0.4444,
-                          "uniqueID": "id-127511",
-                          "ioValues": [
-                            {
-                              "name": "geometry",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "x-axis degrees",
-                              "ioValue": 0
-                            },
-                            {
-                              "name": "y-axis degrees",
-                              "ioValue": 0
-                            },
-                            {
-                              "name": "z-axis degrees",
-                              "ioValue": 180
-                            }
-                          ]
-                        },
-                        {
-                          "atomType": "Rotate",
-                          "x": 0.1275,
-                          "y": 0.8333,
+                          "y": 0.7556,
                           "uniqueID": "id-127517",
                           "ioValues": [
                             {
@@ -16165,7 +16045,7 @@
                         {
                           "atomType": "Move",
                           "x": 0.4117,
-                          "y": 0.1333,
+                          "y": 0.2889,
                           "uniqueID": "id-127523",
                           "ioValues": [
                             {
@@ -16190,7 +16070,7 @@
                         {
                           "atomType": "Move",
                           "x": 0.4117,
-                          "y": 0.6,
+                          "y": 0.1333,
                           "uniqueID": "id-127529",
                           "ioValues": [
                             {
@@ -16199,7 +16079,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 3665,
+                              "ioValue": 3666.8,
                               "currentEquation": "Opening_Brace_X"
                             },
                             {
@@ -16215,7 +16095,7 @@
                         {
                           "atomType": "Move",
                           "x": 0.4117,
-                          "y": 0.2889,
+                          "y": 0.4444,
                           "uniqueID": "id-127535",
                           "ioValues": [
                             {
@@ -16224,7 +16104,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 4729,
+                              "ioValue": 4731,
                               "currentEquation": "Aft_Starboard_Brace_X"
                             },
                             {
@@ -16240,7 +16120,7 @@
                         {
                           "atomType": "Move",
                           "x": 0.4117,
-                          "y": 0.7556,
+                          "y": 0.6,
                           "uniqueID": "id-127541",
                           "ioValues": [
                             {
@@ -16265,7 +16145,7 @@
                         {
                           "atomType": "Move",
                           "x": 0.4117,
-                          "y": 0.4444,
+                          "y": 0.9111,
                           "uniqueID": "id-127547",
                           "ioValues": [
                             {
@@ -16274,7 +16154,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 3665,
+                              "ioValue": 3666.8,
                               "currentEquation": "Opening_Brace_X"
                             },
                             {
@@ -16290,7 +16170,7 @@
                         {
                           "atomType": "Move",
                           "x": 0.4117,
-                          "y": 0.9111,
+                          "y": 0.7556,
                           "uniqueID": "id-127553",
                           "ioValues": [
                             {
@@ -16299,7 +16179,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 4429,
+                              "ioValue": 4427,
                               "currentEquation": "Aft_Port_Brace_X"
                             },
                             {
@@ -16356,23 +16236,13 @@
                       "allConnectors": [
                         {
                           "ap2Name": "geometry",
-                          "ap1ID": "id-127505",
-                          "ap2ID": "id-127511"
-                        },
-                        {
-                          "ap2Name": "geometry",
-                          "ap1ID": "id-127505",
-                          "ap2ID": "id-127523"
-                        },
-                        {
-                          "ap2Name": "geometry",
-                          "ap1ID": "id-127505",
-                          "ap2ID": "id-127535"
+                          "ap1ID": "id-127508",
+                          "ap2ID": "id-127517"
                         },
                         {
                           "ap2Name": "geometry",
                           "ap1ID": "id-127508",
-                          "ap2ID": "id-127517"
+                          "ap2ID": "id-127523"
                         },
                         {
                           "ap2Name": "geometry",
@@ -16381,13 +16251,18 @@
                         },
                         {
                           "ap2Name": "geometry",
-                          "ap1ID": "id-127511",
-                          "ap2ID": "id-127547"
+                          "ap1ID": "id-127508",
+                          "ap2ID": "id-127535"
                         },
                         {
                           "ap2Name": "geometry",
                           "ap1ID": "id-127517",
                           "ap2ID": "id-127541"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-127517",
+                          "ap2ID": "id-127547"
                         },
                         {
                           "ap2Name": "geometry",
@@ -16437,17 +16312,7 @@
                     {
                       "ap2Name": "Gusset",
                       "ap1ID": "id-127063",
-                      "ap2ID": "id-127445"
-                    },
-                    {
-                      "ap2Name": "Gusset",
-                      "ap1ID": "id-127063",
                       "ap2ID": "id-127467"
-                    },
-                    {
-                      "ap2Name": "Foot",
-                      "ap1ID": "id-127191",
-                      "ap2ID": "id-127445"
                     },
                     {
                       "ap2Name": "Foot",
@@ -16455,12 +16320,7 @@
                       "ap2ID": "id-127467"
                     },
                     {
-                      "ap2Name": "Left",
-                      "ap1ID": "id-127445",
-                      "ap2ID": "id-127501"
-                    },
-                    {
-                      "ap2Name": "Right",
+                      "ap2Name": "Brace",
                       "ap1ID": "id-127467",
                       "ap2ID": "id-127501"
                     },
@@ -17802,7 +17662,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 3665,
+                              "ioValue": 3666.8,
                               "currentEquation": "Opening_Brace_X"
                             },
                             {
@@ -17827,7 +17687,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 4729,
+                              "ioValue": 4731,
                               "currentEquation": "Aft_Starboard_Brace_X"
                             },
                             {
@@ -17877,7 +17737,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 3665,
+                              "ioValue": 3666.8,
                               "currentEquation": "Opening_Brace_X"
                             },
                             {
@@ -17902,7 +17762,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 4429,
+                              "ioValue": 4427,
                               "currentEquation": "Aft_Port_Brace_X"
                             },
                             {
@@ -18415,7 +18275,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 3665,
+                              "ioValue": 3666.8,
                               "currentEquation": "Opening_Brace_X"
                             },
                             {
@@ -18440,7 +18300,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 4729,
+                              "ioValue": 4731,
                               "currentEquation": "Aft_Starboard_Brace_X"
                             },
                             {
@@ -18465,7 +18325,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 4429,
+                              "ioValue": 4427,
                               "currentEquation": "Aft_Port_Brace_X"
                             },
                             {

@@ -50,7 +50,6 @@
 |M8 x 30 mm hex tap bolt (full thread), 18-8 stainless|10|$5.70|https://boltdepot.com/Metric_tap_bolts_Stainless_steel_18-8_(A-2)_8mm_x_1.25mm|
 |#14 x 1-1/2 in flat head sheet metal screw, 316 stainless|16|$12.64|https://boltdepot.com/Product-Details?product=17068|
 |M8 nylon insert lock nut, 18-8 stainless|52|$8.84|https://boltdepot.com/Product-Details?product=4797|
-|M8 x 40 mm hex bolt, 18-8 stainless|12|$8.16|https://boltdepot.com/Product-Details?product=5817|
 |Everbilt 3-1/2 in. stainless steel adjustable staple safety hasp (33777)|3|$24.81|https://homedepot.com/p/Everbilt-3-1-2-in-Stainless-Steel-Adjustable-Staple-Safety-Hasp-33777/327599555|
 |5/16 x 3-1/8 in spring clip, 316 stainless (Suncor S0120-0080)|4|$33.20|https://lifting.com/spring-snap-link-ss-516.html|
 |Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|3|$24.96|https://orangealuminum.com/c6305000500063/|
@@ -58,7 +57,7 @@
 |Harvia M3 wood-burning sauna stove, 16.5 kW (WKM3)|1|$969.00|https://saunamarketplace.com/product/harvia-m3/|
 |Harvia AC3020 split-face olivine diabase sauna stones, 4-6 in, 44.1 lb box (the M3 holds 66 lb)|2|$124.00|https://saunamarketplace.com/product/harvia-sauna-rocks/?attribute_pa_model=ac3020|
 |2 x 2 x 1/4 in steel angle, 48 in long (one cross angle and one center clip)|6|$137.82|https://speedymetals.com/p-3947-2-x-2-x-14-angle-a-36-1020-hot-rolled-steel.aspx|
-|2 x 2 x 1/4 in steel angle, 9-1/2 in long (six from one 60 in length)|6|$26.10|https://speedymetals.com/p-3947-2-x-2-x-14-angle-a-36-1020-hot-rolled-steel.aspx|
+|2 x 2 x 3/8 in steel angle, 5-1/2 in long (six from one 36 in length)|6|$28.20|https://speedymetals.com/p-3958-2-x-2-x-38-angle-a-36-1020-hot-rolled-steel.aspx|
 |3-1/4 in heavy duty diamond pad eye, 316 stainless (Suncor S3702-0000)|4|$0.00|https://suncorstainless.com/steel-product/heavy-duty-diamond-pad-eye/|
 |Master Lock 1SSTRILFHC stainless marine padlock (keyed-alike 3-pack, $54.99)|3|$54.99|https://www.acehardware.com/departments/hardware/safety-and-security/padlocks/5006953|
 |Sebnux LED bow navigation lights, red/green 2-pack, white (12V)|1|$12.79|[Amazon](https://www.amazon.com/dp/B087D6PH3N?tag=maslowcnc01-20)|
@@ -76,10 +75,11 @@
 |M8 x 80 mm hex bolt, 18-8 stainless|24|$33.36|https://www.boltdepot.com/Metric_hex_bolts_Stainless_steel_18-8_(A-2)_8mm_x_1.25mm.aspx|
 |5/16 x 1-1/4 in fender washer, 18-8 stainless|24|$6.48|https://www.boltdepot.com/Product-Details.aspx?product=7677|
 |Sea-Dog 205142-1 butt hinge, 316 stainless, 2 x 2 in|6|$115.32|https://www.fisheriessupply.com/sea-dog-line-butt-hinge-205140-2/205142-1|
+|M10 x 45 mm hex bolt (full thread), 18-8 stainless|12|$12.60|https://www.nutty.com/m10-x-1-5-x-45-hex-head-cap-screw-a2-stainless-steel-din-933-full-thread/|
 |3/16 in proof coil chain, 316 stainless, by the foot|6|$38.94|https://www.uscargocontrol.com/products/stainless-steel-proof-coil-chain-by-the-foot-3-16-t316|
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |552|$4642.57| |
+|Total: |552|$4649.11| |
 
 _Amazon links in this list are affiliate links to fund development_
