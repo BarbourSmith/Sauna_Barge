@@ -13201,30 +13201,6 @@
                           "x": 513.1799926757812,
                           "y": 2168.7900390625
                         }
-                      },
-                      {
-                        "id": 33,
-                        "rotate": 180,
-                        "translate": {
-                          "x": 918.8900146484375,
-                          "y": 2169.25
-                        }
-                      },
-                      {
-                        "id": 36,
-                        "rotate": 180,
-                        "translate": {
-                          "x": 1056.2900390625,
-                          "y": 2240.81005859375
-                        }
-                      },
-                      {
-                        "id": 32,
-                        "rotate": 0,
-                        "translate": {
-                          "x": 1118.7099609375,
-                          "y": 2121.919921875
-                        }
                       }
                     ],
                     [
@@ -13325,14 +13301,6 @@
                         }
                       },
                       {
-                        "id": 34,
-                        "rotate": 0,
-                        "translate": {
-                          "x": 602.8500366210938,
-                          "y": 1484.35009765625
-                        }
-                      },
-                      {
                         "id": 27,
                         "rotate": 0,
                         "translate": {
@@ -13362,16 +13330,16 @@
                         "id": 20,
                         "rotate": 180,
                         "translate": {
-                          "x": 914.5899658203125,
-                          "y": 665.6299438476562
+                          "x": 822.82,
+                          "y": 1713.59
                         }
                       },
                       {
                         "id": 21,
                         "rotate": 0,
                         "translate": {
-                          "x": 1090.47998046875,
-                          "y": 665.6300048828125
+                          "x": 948.39,
+                          "y": 671.53
                         }
                       },
                       {
@@ -13391,19 +13359,11 @@
                         }
                       },
                       {
-                        "id": 37,
+                        "id": 18,
                         "rotate": 180,
                         "translate": {
-                          "x": 527.6199951171875,
-                          "y": 1384.5098876953125
-                        }
-                      },
-                      {
-                        "id": 35,
-                        "rotate": 0,
-                        "translate": {
-                          "x": 536.9000244140625,
-                          "y": 1577.9200439453125
+                          "x": 1069.78,
+                          "y": 1761.37
                         }
                       }
                     ],
@@ -13433,11 +13393,51 @@
                         }
                       },
                       {
-                        "id": 18,
-                        "rotate": 0,
+                        "id": 35,
+                        "rotate": 45.22,
                         "translate": {
-                          "x": 615.6099853515625,
-                          "y": 665.6300048828125
+                          "x": 64.19,
+                          "y": 1402.92
+                        }
+                      },
+                      {
+                        "id": 37,
+                        "rotate": 45.22,
+                        "translate": {
+                          "x": 260.19,
+                          "y": 1402.92
+                        }
+                      },
+                      {
+                        "id": 34,
+                        "rotate": 45.22,
+                        "translate": {
+                          "x": 456.19,
+                          "y": 1402.92
+                        }
+                      },
+                      {
+                        "id": 32,
+                        "rotate": 45.22,
+                        "translate": {
+                          "x": 64.19,
+                          "y": 1613.92
+                        }
+                      },
+                      {
+                        "id": 36,
+                        "rotate": 45.22,
+                        "translate": {
+                          "x": 260.19,
+                          "y": 1613.92
+                        }
+                      },
+                      {
+                        "id": 33,
+                        "rotate": 45.22,
+                        "translate": {
+                          "x": 456.19,
+                          "y": 1613.92
                         }
                       }
                     ]
@@ -13524,7 +13524,7 @@
                   "ioValue": "__GEOMETRY_INPUT__"
                 }
               ],
-              "readMeText": "Wooden railings for both sides of the aft deck, cut from 18 mm exterior or marine plywood on a CNC router. Plywood braces tie six of the eight posts to the deck and the frame. A clip-on chain closes the swim ladder opening (port) and the boarding opening (starboard).\n\n**Cut**\n- Cut Sheets lays out the 38 wooden parts: three 4 x 8 ft sheets plus a 2 x 8 ft half sheet.\n- Cut everything from one side, pockets facing up, with a 1/4 in or smaller bit. The bolt head pockets are 10 mm deep and the tab pockets 12 mm.\n- The layout keeps the face grain along the posts and cap rails, which need it for strength. Keep it that way if you move parts.\n- Break the sharp edges of the slots and pockets so the braces and tabs seat fully.\n\n**Glue**\n- Each post has four layers: an outer plate (bolt head pockets outward), the leg of the panel, an inner plate and, below deck level, a spacer. Push the bolts through to line the layers up, and use waterproof glue.\n- Glue each brace into the slot in its post, square to the railing.\n- Glue the cap rail onto the tabs, then seal all edges and holes.\n\n**Steel for the braces**\n- Cut 2 x 2 x 1/4 in angle into six cross angles (1154 mm), six center clips (38 mm) and six foot angles (240 mm).\n- Tap the two deck bolt holes in each cross angle M8. Drill all other holes 9 mm. Paint or galvanize the steel.\n\n**Mount**\n- Lift the deck boards over each cross angle, bolt its clip to the frame's center angle, then screw the boards back down.\n- Hold each railing section against the frame and drill through the post holes into the side angles. The nuts go on the inside.\n- Bolt a foot angle to each brace, then bolt it down through the deck into the cross angle. Screwing the braces to the deck boards alone adds little strength.\n\n**Strength**\n- By hand calculation, a 200 lb push on the rail would bend the frame's lower side angle at a post without a brace. At the six braced posts, the frame and the new steel stay below the yield strength of mild steel.\n- The two aft posts stand beside the storage bench, where a brace does not fit. They are not strong enough for a 200 lb push.\n- The calculation assumes a mild steel frame, and the railing has not been load tested.\n\n**Chains**\n- Buy 6 ft of chain and cut it to 25 links for the ladder opening and 37 for the boarding opening.\n- Screw the pad eyes to the deck side of the posts in a bed of sealant, centered 48 mm from the opening and 830 mm above the deck. Drill pilot holes first.\n- The chains only mark the openings. Don't lean on them.\n\n**Change**\n- Wood_Thickness, Rail_Height and Brace_Height resize the parts. Rerun Cut Layout afterwards, and check the bolt lengths if the plywood is thicker.\n- Each Brace_X input moves a brace together with its slot, steel and bolts. Keep the slot inside the post.\n- Hook_Angle in each chain is a fixed number for that opening. If the opening or the number of links changes, copy the new angle from the log of the chain's Code atom.",
+              "readMeText": "Wooden railings for both sides of the aft deck, cut from 18 mm exterior or marine plywood on a CNC router. Small plywood braces tie six of the eight posts to the deck and the frame. A clip-on chain closes the swim ladder opening (port) and the boarding opening (starboard).\n\n**Cut**\n- Cut Sheets lays out the 38 wooden parts: three 4 x 8 ft sheets plus a 2 x 8 ft half sheet.\n- Cut everything from one side, pockets facing up, with a 1/4 in or smaller bit. The bolt head pockets are 10 mm deep and the tab pockets 12 mm.\n- The layout keeps the face grain along the posts, the cap rails and the tongues of the braces, which need it for strength. Keep it that way if you move parts.\n- Break the sharp edges of the slots and pockets so the braces and tabs seat fully.\n\n**Glue**\n- Each post has four layers: an outer plate (bolt head pockets outward), the leg of the panel, an inner plate and, below deck level, a spacer. Push the bolts through to line the layers up, and use waterproof glue.\n- Glue each brace into the slot in its post, square to the railing. Its tongue runs on 50 mm above the brace, flush with the post.\n- Glue the cap rail onto the tabs, then seal all edges and holes.\n\n**Steel for the braces**\n- Cut 2 x 2 x 1/4 in angle into six cross angles (1154 mm) and six center clips (38 mm), and 2 x 2 x 3/8 in angle into six foot angles (140 mm).\n- Tap the two deck bolt holes in each cross angle M10. Drill the matching holes in the feet, and in the deck boards at the two forward braces, 11 mm. Drill all other holes 9 mm. Paint or galvanize the steel.\n\n**Mount**\n- Lift the deck boards over each cross angle, bolt its clip to the frame's center angle, then screw the boards back down.\n- Hold each railing section against the frame and drill through the post holes into the side angles. The nuts go on the inside.\n- Set a foot angle against each brace and bolt it down through the deck into the cross angle, with thread locker on the M10 bolts. Bolt the brace to the foot last, because its middle bolt covers one of the deck bolts.\n- Screwing the braces to the deck boards alone adds little strength.\n\n**Strength**\n- By hand calculation, a 200 lb push on the rail would bend the frame's lower side angle at a post without a brace. The braces bring the frame down to about the yield strength of mild steel at the two posts just aft of the openings, and below it at the other four.\n- That leaves little margin, and the rail top still moves about 30 mm, so don't make the braces smaller.\n- The two rearmost posts stand beside the storage bench, where a brace does not fit. They are not strong enough for a 200 lb push.\n- The calculation assumes a mild steel frame, and the railing has not been load tested.\n\n**Chains**\n- Buy 6 ft of chain and cut it to 25 links for the ladder opening and 37 for the boarding opening.\n- Screw the pad eyes to the deck side of the posts in a bed of sealant, centered 48 mm from the opening and 830 mm above the deck. Drill pilot holes first.\n- The chains only mark the openings. Don't lean on them.\n\n**Change**\n- Wood_Thickness, Rail_Height, Brace_Height and Brace_Depth resize the parts. Check the bolt lengths if the plywood is thicker.\n- Rerun Cut Layout after a change. It sets the braces at an angle, so turn them by hand until their tongues run along the sheet.\n- Each Brace_X input moves a brace together with its slot, steel and bolts. Keep the slot inside the post. The opening and aft values line the deck bolts up with the gaps between the deck boards.\n- Hook_Angle in each chain is a fixed number for that opening. If the opening or the number of links changes, copy the new angle from the log of the chain's Code atom.",
               "global": true
             },
             {
