@@ -9,7 +9,7 @@
     {
       "atomType": "Output",
       "x": 0.98,
-      "y": 0.5,
+      "y": 0.5496,
       "uniqueID": "id-2",
       "ioValues": [
         {
@@ -20,8 +20,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.5344,
-      "y": 0.119,
+      "x": 0.2381,
+      "y": 0.2102,
       "uniqueID": "id-2067",
       "name": "raft",
       "topLevel": false,
@@ -66489,8 +66489,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.2712,
-      "y": 0.7761,
+      "x": 0.05,
+      "y": 0.7222,
       "uniqueID": "id-37457",
       "name": "Barge Sauna",
       "topLevel": false,
@@ -110378,8 +110378,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.4471,
-      "y": 0.8159,
+      "x": 0.2447,
+      "y": 0.8084,
       "uniqueID": "id-37538",
       "ioValues": [
         {
@@ -110402,8 +110402,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.6634,
-      "y": 0.8187,
+      "x": 0.5853,
+      "y": 0.5562,
       "uniqueID": "id-37544",
       "ioValues": [
         {
@@ -110426,8 +110426,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.2526,
-      "y": 0.2691,
+      "x": 0.05,
+      "y": 0.5222,
       "uniqueID": "id-4113",
       "name": "Acessories",
       "topLevel": false,
@@ -225704,8 +225704,8 @@
     },
     {
       "atomType": "GitHubMolecule",
-      "x": 0.8274,
-      "y": 0.2943,
+      "x": 0.7493,
+      "y": 0.2846,
       "uniqueID": "id-41579",
       "name": "Cross-Section",
       "ioValues": [
@@ -225967,8 +225967,8 @@
     },
     {
       "atomType": "GitHubMolecule",
-      "x": 0.8294,
-      "y": 0.7793,
+      "x": 0.794,
+      "y": 0.8137,
       "uniqueID": "id-42598",
       "name": "Cross-Section",
       "ioValues": [
@@ -226230,8 +226230,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.5589,
-      "y": 0.4391,
+      "x": 0.418,
+      "y": 0.3137,
       "uniqueID": "id-5",
       "ioValues": [
         {
@@ -226254,8 +226254,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.4034,
-      "y": 0.2663,
+      "x": 0.2388,
+      "y": 0.4559,
       "uniqueID": "id-7",
       "ioValues": [
         {
