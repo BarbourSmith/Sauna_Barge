@@ -18,7 +18,7 @@
 |Sauna glass door: 8 mm bronze-tinted tempered glass, 646 x 1796 mm, with 2 clamp hinges and a wooden handle|1|$0.00||
 |Stainless steel sauna door hinge (pair)|2|$0.00||
 |Insulated glass unit (double-pane), bow window: two 6 mm clear tempered panes with a 12 mm gap, for a 1842 x 492 mm opening with 131 mm corner radius, edge seal rated for sauna heat|1|$0.00||
-|Insulated glass unit (double-pane), hot room side window: two 6 mm clear tempered panes with a 12 mm gap, for a 442 x 492 mm opening with 131 mm corner radius, edge seal rated for sauna heat|4|$0.00||
+|Insulated glass unit (double-pane), hot room side window: two 6 mm clear tempered panes with a 12 mm gap, for a 442 x 492 mm opening with 131 mm corner radius, edge seal rated for sauna heat|6|$0.00||
 |Insulated stainless chimney through the roof (115 mm flue, 225 mm outer, 2.0 m insulated, starting below the top of the stove's heat shield) with ceiling support, ceiling flange, 100 mm of lead-through insulation around it and a rain cap, for Harvia M3|1|$0.00||
 |Roof flashing boot (EPDM or silicone) for 225 mm chimney on corrugated roofing|1|$0.00||
 |Plywood, 1/2 in (15/32 in) sanded, 4 x 8 ft sheet|2|$0.00||
@@ -28,7 +28,7 @@
 |Cedar coat-hook rail, 600 x 90 x 19 mm, with 4 pegs|1|$0.00||
 |Cubby unit under the clothes rail: 18 mm plywood, 860 x 450 x 300 mm, 8 cubbies|1|$0.00||
 |Base flashing (drip edge), galvanized steel bent to profile, 12 ft|2|$0.00||
-|Window flashing (head, sill and jamb trim), bent aluminum|7|$0.00||
+|Window flashing (head, sill and jamb trim), bent aluminum|9|$0.00||
 |End skirt flashing, galvanized steel, 87 x 2458 mm|2|$0.00||
 |Gable rake trim, galvanized steel, made in short sections to follow the roof curve (about 6.4 m per end)|2|$0.00||
 |2 in XPS rigid foam board (e.g. Foamular 250), 4 x 8 ft|3|$0.00||
@@ -80,6 +80,6 @@
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |552|$4649.11| |
+|Total: |556|$4649.11| |
 
 _Amazon links in this list are affiliate links to fund development_
