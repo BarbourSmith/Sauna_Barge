@@ -66498,7 +66498,7 @@
         {
           "atomType": "Constant",
           "x": 0.11,
-          "y": 0.9111,
+          "y": 0.1778,
           "uniqueID": "id-128181",
           "name": "Stove_X",
           "value": 460
@@ -66506,7 +66506,7 @@
         {
           "atomType": "Constant",
           "x": 0.11,
-          "y": 0.7278,
+          "y": 0.3611,
           "uniqueID": "id-128183",
           "name": "Flue_Z",
           "value": 1311
@@ -66514,7 +66514,7 @@
         {
           "atomType": "Constant",
           "x": 0.11,
-          "y": 0.1778,
+          "y": 0.9111,
           "uniqueID": "id-128185",
           "name": "Bow_Window_Y",
           "value": 700
@@ -66522,78 +66522,10 @@
         {
           "atomType": "Constant",
           "x": 0.11,
-          "y": 0.3611,
+          "y": 0.7278,
           "uniqueID": "id-129412",
           "name": "Siding_Bottom",
           "value": -58.8
-        },
-        {
-          "atomType": "Assembly",
-          "x": 0.8911,
-          "y": 0.1411,
-          "uniqueID": "id-129704",
-          "ioValues": [
-            {
-              "name": "makeDisjoint",
-              "ioValue": false
-            },
-            {
-              "name": "Shape 1",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape2",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape3",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape4",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape5",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ]
-        },
-        {
-          "atomType": "Assembly",
-          "x": 0.8911,
-          "y": 0.2662,
-          "uniqueID": "id-129712",
-          "ioValues": [
-            {
-              "name": "makeDisjoint",
-              "ioValue": false
-            },
-            {
-              "name": "Shape 1",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape2",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape3",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape4",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape5",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape6",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ]
         },
         {
           "atomType": "Output",
@@ -76555,7 +76487,7 @@
                 {
                   "atomType": "Molecule",
                   "x": 0.7,
-                  "y": 0.4,
+                  "y": 0.5222,
                   "uniqueID": "id-128187",
                   "name": "HUUM Through-Wall Kit",
                   "topLevel": false,
@@ -79667,7 +79599,7 @@
                 {
                   "atomType": "Molecule",
                   "x": 0.7,
-                  "y": 0.5222,
+                  "y": 0.2167,
                   "uniqueID": "id-128846",
                   "name": "Wall Packing",
                   "topLevel": false,
@@ -79892,7 +79824,7 @@
                 {
                   "atomType": "Molecule",
                   "x": 0.7,
-                  "y": 0.2167,
+                  "y": 0.4,
                   "uniqueID": "id-128887",
                   "name": "Outside Seal",
                   "topLevel": false,
@@ -81506,6 +81438,21 @@
                     }
                   ],
                   "fileTypeVersion": 1
+                },
+                {
+                  "atomType": "Readme",
+                  "x": 0.11,
+                  "y": 0.9111,
+                  "uniqueID": "id-129721",
+                  "name": "README",
+                  "ioValues": [
+                    {
+                      "name": "value",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "readMeText": "## Chimney through the bow wall\n\nThe flue leaves through the bow wall, so the corrugated roof has no hole in it. It is the chimney from Sauna-Trailer (Huum_Chimney with Height 500 and Length 230): HUUM's through-wall kit with the bare pipe cut to 500 mm and the insulated pipe cut to 230 mm. Its 115 mm flue matches the Harvia M3's outlet.\n\n### Building it\n\n1. Measure the elbows and dry-fit the pipes before cutting anything. The elbow sizes come from the Sauna-Trailer model; HUUM's drawing suggests a shorter insulated elbow (about 160 mm from its end to its centerline, not 300 mm). If yours is shorter, leave the insulated pipe longer by the same amount, so the stack still stands 220 mm off the wall. The top of the chimney then drops by that amount too.\n2. Frame a 330 x 400 mm opening centered 1311 mm above the finished floor. It keeps wood at least 55 mm from the insulated pipe. Pack it with stone wool.\n3. Bed the outer plate, the sealing ring (two halves) and the head flashing in high-temperature sealant.\n4. Hang the stainless shield on 30 mm spacers, open at the top and bottom.\n5. Screw the wall bracket through the cedar into the bow rib, just under the roof edge.\n6. Fit a guard around the bare pipe and elbow: they are at head height for someone on the lower bench.\n\n### Before the first fire\n\n- Have a chimney specialist check it. Harvia asks for the insulation to start no higher than the top of the stove's shield. Here the first pipe and elbow are bare, which is why the wall shield is there.\n- The outlet is about 41 cm above the roof. If the stove draws poorly, add a 0.5 m insulated length on top.\n- Clean through the hatch in the lower elbow, and sweep at least once a year.\n\n### Settings\n\n`Stove_X` and `Flue_Z` in Barge Sauna place the stove and the wall opening. The cut lengths follow: the bare pipe is Flue_Z - 811 and the insulated pipe is Stove_X - 230.",
+                  "global": true
                 },
                 {
                   "atomType": "Output",
@@ -115522,11 +115469,6 @@
         {
           "ap2Name": "Shape 1",
           "ap1ID": "id-37461",
-          "ap2ID": "id-129704"
-        },
-        {
-          "ap2Name": "Shape 1",
-          "ap1ID": "id-37461",
           "ap2ID": "id-38187"
         },
         {
@@ -115555,19 +115497,9 @@
           "ap2ID": "id-38096"
         },
         {
-          "ap2Name": "Shape 1",
-          "ap1ID": "id-37942",
-          "ap2ID": "id-129712"
-        },
-        {
           "ap2Name": "Shape3",
           "ap1ID": "id-37942",
           "ap2ID": "id-38187"
-        },
-        {
-          "ap2Name": "Shape2",
-          "ap1ID": "id-38096",
-          "ap2ID": "id-129712"
         },
         {
           "ap2Name": "Shape4",
@@ -115578,16 +115510,6 @@
           "ap2Name": "number or geometry",
           "ap1ID": "id-38187",
           "ap2ID": "id-37459"
-        },
-        {
-          "ap2Name": "Shape2",
-          "ap1ID": "id-38195",
-          "ap2ID": "id-129704"
-        },
-        {
-          "ap2Name": "Shape3",
-          "ap1ID": "id-38195",
-          "ap2ID": "id-129712"
         },
         {
           "ap2Name": "Shape8",
@@ -115603,16 +115525,6 @@
           "ap2Name": "Shape6",
           "ap1ID": "id-39819",
           "ap2ID": "id-38187"
-        },
-        {
-          "ap2Name": "Shape3",
-          "ap1ID": "id-39957",
-          "ap2ID": "id-129704"
-        },
-        {
-          "ap2Name": "Shape4",
-          "ap1ID": "id-39957",
-          "ap2ID": "id-129712"
         },
         {
           "ap2Name": "Shape7",
@@ -115643,16 +115555,6 @@
           "ap2Name": "Shape13",
           "ap1ID": "id-42427",
           "ap2ID": "id-38187"
-        },
-        {
-          "ap2Name": "Shape4",
-          "ap1ID": "id-43455",
-          "ap2ID": "id-129704"
-        },
-        {
-          "ap2Name": "Shape5",
-          "ap1ID": "id-43455",
-          "ap2ID": "id-129712"
         },
         {
           "ap2Name": "Shape14",

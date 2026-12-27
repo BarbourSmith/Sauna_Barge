@@ -58,5 +58,34 @@ Wooden railings for both sides of the aft deck, cut from 18 mm exterior or marin
 - Each Brace_X input moves a brace together with its slot, steel and bolts. Keep the slot inside the post. The opening and aft values line the deck bolts up with the gaps between the deck boards.
 - Hook_Angle in each chain is a fixed number for that opening. If the opening or the number of links changes, copy the new angle from the log of the chain's Code atom.
 
+### Barge Sauna
+
+### Sauna Stove
+
+### Chimney
+
+## Chimney through the bow wall
+
+The flue leaves through the bow wall, so the corrugated roof has no hole in it. It is the chimney from Sauna-Trailer (Huum_Chimney with Height 500 and Length 230): HUUM's through-wall kit with the bare pipe cut to 500 mm and the insulated pipe cut to 230 mm. Its 115 mm flue matches the Harvia M3's outlet.
+
+### Building it
+
+1. Measure the elbows and dry-fit the pipes before cutting anything. The elbow sizes come from the Sauna-Trailer model; HUUM's drawing suggests a shorter insulated elbow (about 160 mm from its end to its centerline, not 300 mm). If yours is shorter, leave the insulated pipe longer by the same amount, so the stack still stands 220 mm off the wall. The top of the chimney then drops by that amount too.
+2. Frame a 330 x 400 mm opening centered 1311 mm above the finished floor. It keeps wood at least 55 mm from the insulated pipe. Pack it with stone wool.
+3. Bed the outer plate, the sealing ring (two halves) and the head flashing in high-temperature sealant.
+4. Hang the stainless shield on 30 mm spacers, open at the top and bottom.
+5. Screw the wall bracket through the cedar into the bow rib, just under the roof edge.
+6. Fit a guard around the bare pipe and elbow: they are at head height for someone on the lower bench.
+
+### Before the first fire
+
+- Have a chimney specialist check it. Harvia asks for the insulation to start no higher than the top of the stove's shield. Here the first pipe and elbow are bare, which is why the wall shield is there.
+- The outlet is about 41 cm above the roof. If the stove draws poorly, add a 0.5 m insulated length on top.
+- Clean through the hatch in the lower elbow, and sweep at least once a year.
+
+### Settings
+
+`Stove_X` and `Flue_Z` in Barge Sauna place the stove and the wall opening. The cut lengths follow: the bare pipe is Flue_Z - 811 and the insulated pipe is Stove_X - 230.
+
 
 
