@@ -17,10 +17,9 @@
 |Ring terminal, #8 screw, 22-16 AWG|2|$0.00||
 |Sauna glass door: 8 mm bronze-tinted tempered glass, 646 x 1796 mm, with 2 clamp hinges and a wooden handle|1|$0.00||
 |Stainless steel sauna door hinge (pair)|2|$0.00||
-|Insulated glass unit (double-pane), bow window: two 6 mm clear tempered panes with a 12 mm gap, for a 1842 x 492 mm opening with 131 mm corner radius, edge seal rated for sauna heat|1|$0.00||
-|Insulated glass unit (double-pane), hot room side window: two 6 mm clear tempered panes with a 12 mm gap, for a 442 x 492 mm opening with 131 mm corner radius, edge seal rated for sauna heat|6|$0.00||
-|Insulated stainless chimney through the roof (115 mm flue, 225 mm outer, 2.0 m insulated, starting below the top of the stove's heat shield) with ceiling support, ceiling flange, 100 mm of lead-through insulation around it and a rain cap, for Harvia M3|1|$0.00||
-|Roof flashing boot (EPDM or silicone) for 225 mm chimney on corrugated roofing|1|$0.00||
+|Insulated glass unit (double-pane), hot room window: two 6 mm clear tempered panes with a 12 mm gap, for a 442 x 492 mm opening with 131 mm corner radius, edge seal rated for sauna heat|8|$0.00||
+|Head flashing over the chimney's outer wall plate: 1 mm aluminum, 459 mm long, bent 50 mm up the wall and 25 mm out|1|$0.00||
+|Stainless or ceramic spacer, 30 mm long, 20 mm diameter, with a screw through it, to hold the wall heat shield off the cedar|8|$0.00||
 |Plywood, 1/2 in (15/32 in) sanded, 4 x 8 ft sheet|2|$0.00||
 |Portable toilet hold-down brackets (pair), stainless, screwed to the floor|1|$0.00||
 |1-1/4 in closet rod with pair of rod sockets|1|$0.00||
@@ -28,12 +27,12 @@
 |Cedar coat-hook rail, 600 x 90 x 19 mm, with 4 pegs|1|$0.00||
 |Cubby unit under the clothes rail: 18 mm plywood, 860 x 450 x 300 mm, 8 cubbies|1|$0.00||
 |Base flashing (drip edge), galvanized steel bent to profile, 12 ft|2|$0.00||
-|Window flashing (head, sill and jamb trim), bent aluminum|9|$0.00||
+|Window flashing (head, sill and jamb trim), bent aluminum|10|$0.00||
 |End skirt flashing, galvanized steel, 87 x 2458 mm|2|$0.00||
 |Gable rake trim, galvanized steel, made in short sections to follow the roof curve (about 6.4 m per end)|2|$0.00||
 |2 in XPS rigid foam board (e.g. Foamular 250), 4 x 8 ft|3|$0.00||
 |Plywood, 3/4 in (23/32 in), 4 x 8 ft sheet (floor)|3|$0.00||
-|Stove hearth pad set flush in the floor: 60 mm concrete or stacked fiber cement board, 1010 x 770 mm|1|$0.00||
+|Stove hearth pad set flush in the floor: 60 mm concrete or stacked fiber cement board, 1148 x 770 mm|1|$0.00||
 |Sauna fresh-air intake for the wood stove: 100 mm duct through the bow wall, stainless grille behind the stove shield, exterior louvered hood|1|$0.00||
 |Sauna exhaust vent: 100 mm through the port wall, cedar cover with sliding damper inside, louvered hood outside|1|$0.00||
 |Wooden sauna bucket (about 4 L) with ladle|1|$0.00||
@@ -52,6 +51,7 @@
 |M8 nylon insert lock nut, 18-8 stainless|52|$8.84|https://boltdepot.com/Product-Details?product=4797|
 |Everbilt 3-1/2 in. stainless steel adjustable staple safety hasp (33777)|3|$24.81|https://homedepot.com/p/Everbilt-3-1-2-in-Stainless-Steel-Adjustable-Staple-Safety-Hasp-33777/327599555|
 |5/16 x 3-1/8 in spring clip, 316 stainless (Suncor S0120-0080)|4|$33.20|https://lifting.com/spring-snap-link-ss-516.html|
+|HUUM thru-wall chimney kit (H3102), stainless, 115 mm flue: bare and insulated pipes and elbows, adapter, wall bracket, two wall plates and rain cap (its 1 m bare pipe is left over)|1|$1396.00|https://mysaunaworld.com/products/huum-thru-wall-chimney-kit|
 |Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|3|$24.96|https://orangealuminum.com/c6305000500063/|
 |Harvia WL450 heat shield for the M3: black steel, wraps both sides and the back of the stove, 455 x 490 x 800 mm|1|$409.00|https://saunamarketplace.com/product/harvia-m3-protective-shield-wl450/|
 |Harvia M3 wood-burning sauna stove, 16.5 kW (WKM3)|1|$969.00|https://saunamarketplace.com/product/harvia-m3/|
@@ -59,6 +59,7 @@
 |2 x 2 x 1/4 in steel angle, 48 in long (one cross angle and one center clip)|6|$137.82|https://speedymetals.com/p-3947-2-x-2-x-14-angle-a-36-1020-hot-rolled-steel.aspx|
 |2 x 2 x 3/8 in steel angle, 5-1/2 in long (six from one 36 in length)|6|$28.20|https://speedymetals.com/p-3958-2-x-2-x-38-angle-a-36-1020-hot-rolled-steel.aspx|
 |3-1/4 in heavy duty diamond pad eye, 316 stainless (Suncor S3702-0000)|4|$0.00|https://suncorstainless.com/steel-product/heavy-duty-diamond-pad-eye/|
+|HUUM adjustable chimney wall bracket, 50-150 mm (HK011), for the upper support; the lower one comes in the kit|1|$165.00|https://wcsaunas.com/products/huum-hk011-adjustable-wall-bracket-50-150mm|
 |Master Lock 1SSTRILFHC stainless marine padlock (keyed-alike 3-pack, $54.99)|3|$54.99|https://www.acehardware.com/departments/hardware/safety-and-security/padlocks/5006953|
 |Sebnux LED bow navigation lights, red/green 2-pack, white (12V)|1|$12.79|[Amazon](https://www.amazon.com/dp/B087D6PH3N?tag=maslowcnc01-20)|
 |RED WOLF 60A waterproof circuit breaker, surface mount, manual reset|5|$79.95|[Amazon](https://www.amazon.com/dp/B08LYG7ZYF?tag=maslowcnc01-20)|
@@ -75,11 +76,14 @@
 |M8 x 80 mm hex bolt, 18-8 stainless|24|$33.36|https://www.boltdepot.com/Metric_hex_bolts_Stainless_steel_18-8_(A-2)_8mm_x_1.25mm.aspx|
 |5/16 x 1-1/4 in fender washer, 18-8 stainless|24|$6.48|https://www.boltdepot.com/Product-Details.aspx?product=7677|
 |Sea-Dog 205142-1 butt hinge, 316 stainless, 2 x 2 in|6|$115.32|https://www.fisheriessupply.com/sea-dog-line-butt-hinge-205140-2/205142-1|
+|Rockwool Safe'n'Sound stone wool batts, 3 in thick (one pack; the 330 x 400 mm opening around the flue needs only a short piece)|1|$80.00|https://www.homedepot.com/p/202531875|
 |M10 x 45 mm hex bolt (full thread), 18-8 stainless|12|$12.60|https://www.nutty.com/m10-x-1-5-x-45-hex-head-cap-screw-a2-stainless-steel-din-933-full-thread/|
+|HUUM double-wall insulated pipe, 0.25 m (HK004-01), for the run through the bow wall|1|$119.00|https://www.saunaplace.com/product/huum-double-wall-straight-pipe-0-25m/|
 |3/16 in proof coil chain, 316 stainless, by the foot|6|$38.94|https://www.uscargocontrol.com/products/stainless-steel-proof-coil-chain-by-the-foot-3-16-t316|
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |556|$4649.11| |
+|304 stainless sheet, 20 ga, 36 x 48 in: cut to 914 x 1030 mm for the bow wall heat shield; the chimney's sealing ring comes from the offcut|1|$296.99|https://www.zoro.com/zoro-select-stainless-sheet-ssh3040384-36x48/i/G615771026/|
+|Total: |570|$6706.10| |
 
 _Amazon links in this list are affiliate links to fund development_
