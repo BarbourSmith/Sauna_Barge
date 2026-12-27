@@ -28,7 +28,7 @@
 |Cubby unit under the clothes rail: 18 mm plywood, 860 x 450 x 300 mm, 8 cubbies|1|$0.00||
 |Base flashing (drip edge), galvanized steel bent to profile, 12 ft|2|$0.00||
 |Window flashing (head, sill and jamb trim), bent aluminum|10|$0.00||
-|End skirt flashing, galvanized steel, 87 x 2458 mm|2|$0.00||
+|End flashing, galvanized steel bent to profile, 113 x 2458 mm|2|$0.00||
 |Gable rake trim, galvanized steel, made in short sections to follow the roof curve (about 6.4 m per end)|2|$0.00||
 |2 in XPS rigid foam board (e.g. Foamular 250), 4 x 8 ft|3|$0.00||
 |Plywood, 3/4 in (23/32 in), 4 x 8 ft sheet (floor)|3|$0.00||
