@@ -66498,23 +66498,23 @@
         {
           "atomType": "Constant",
           "x": 0.11,
-          "y": 0.1778,
+          "y": 0.9111,
           "uniqueID": "id-128181",
           "name": "Stove_X",
-          "value": 427.5
+          "value": 460
         },
         {
           "atomType": "Constant",
           "x": 0.11,
-          "y": 0.3611,
+          "y": 0.7278,
           "uniqueID": "id-128183",
           "name": "Flue_Z",
-          "value": 1065
+          "value": 1311
         },
         {
           "atomType": "Constant",
           "x": 0.11,
-          "y": 0.9111,
+          "y": 0.1778,
           "uniqueID": "id-128185",
           "name": "Bow_Window_Y",
           "value": 700
@@ -66522,10 +66522,78 @@
         {
           "atomType": "Constant",
           "x": 0.11,
-          "y": 0.7278,
+          "y": 0.3611,
           "uniqueID": "id-129412",
           "name": "Siding_Bottom",
           "value": -58.8
+        },
+        {
+          "atomType": "Assembly",
+          "x": 0.8911,
+          "y": 0.1411,
+          "uniqueID": "id-129704",
+          "ioValues": [
+            {
+              "name": "makeDisjoint",
+              "ioValue": false
+            },
+            {
+              "name": "Shape 1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape2",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape3",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape4",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape5",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
+        },
+        {
+          "atomType": "Assembly",
+          "x": 0.8911,
+          "y": 0.2662,
+          "uniqueID": "id-129712",
+          "ioValues": [
+            {
+              "name": "makeDisjoint",
+              "ioValue": false
+            },
+            {
+              "name": "Shape 1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape2",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape3",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape4",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape5",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape6",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ]
         },
         {
           "atomType": "Output",
@@ -76463,7 +76531,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 427.5,
+                  "ioValue": 460,
                   "currentEquation": "Stove_X"
                 },
                 {
@@ -76487,7 +76555,7 @@
                 {
                   "atomType": "Molecule",
                   "x": 0.7,
-                  "y": 0.2167,
+                  "y": 0.4,
                   "uniqueID": "id-128187",
                   "name": "HUUM Through-Wall Kit",
                   "topLevel": false,
@@ -76529,7 +76597,14 @@
                           "x": 0.05,
                           "y": 0.3,
                           "uniqueID": "id-128195",
-                          "name": "Bare Pipe 0.25 m",
+                          "name": "Bare Pipe 1 m (cut)",
+                          "ioValues": [
+                            {
+                              "name": "Height",
+                              "ioValue": 500,
+                              "currentEquation": "Flue_Z - 811"
+                            }
+                          ],
                           "topLevel": false,
                           "allAtoms": [
                             {
@@ -76546,7 +76621,7 @@
                             },
                             {
                               "atomType": "GitHubMolecule",
-                              "x": 0.05,
+                              "x": 0.1275,
                               "y": 0.5,
                               "uniqueID": "id-128206",
                               "name": "Concentric_Circles",
@@ -76673,7 +76748,7 @@
                             },
                             {
                               "atomType": "Extrude",
-                              "x": 0.36,
+                              "x": 0.4117,
                               "y": 0.5,
                               "uniqueID": "id-128222",
                               "ioValues": [
@@ -76683,13 +76758,13 @@
                                 },
                                 {
                                   "name": "height",
-                                  "ioValue": 250
+                                  "ioValue": 500
                                 }
                               ]
                             },
                             {
                               "atomType": "Move",
-                              "x": 0.67,
+                              "x": 0.6958,
                               "y": 0.5,
                               "uniqueID": "id-128226",
                               "ioValues": [
@@ -76699,7 +76774,7 @@
                                 },
                                 {
                                   "name": "xDist",
-                                  "ioValue": 427.5,
+                                  "ioValue": 460,
                                   "currentEquation": "Stove_X"
                                 },
                                 {
@@ -76712,6 +76787,15 @@
                                   "ioValue": 641
                                 }
                               ]
+                            },
+                            {
+                              "atomType": "Input",
+                              "x": 0.0187,
+                              "y": 0.1136,
+                              "uniqueID": "id-129575",
+                              "name": "Height",
+                              "type": "number",
+                              "options": []
                             }
                           ],
                           "allConnectors": [
@@ -76729,6 +76813,11 @@
                               "ap2Name": "number or geometry",
                               "ap1ID": "id-128226",
                               "ap2ID": "id-128197"
+                            },
+                            {
+                              "ap2Name": "height",
+                              "ap1ID": "id-129575",
+                              "ap2ID": "id-128222"
                             }
                           ],
                           "fileTypeVersion": 1
@@ -76739,18 +76828,6 @@
                           "y": 0.5,
                           "uniqueID": "id-128232",
                           "name": "Bare Elbow",
-                          "ioValues": [
-                            {
-                              "name": "Rise",
-                              "ioValue": 174,
-                              "currentEquation": "Flue_Z - 891"
-                            },
-                            {
-                              "name": "Reach",
-                              "ioValue": 206,
-                              "currentEquation": "Stove_X - 221.5"
-                            }
-                          ],
                           "topLevel": false,
                           "allAtoms": [
                             {
@@ -76766,26 +76843,8 @@
                               ]
                             },
                             {
-                              "atomType": "Input",
-                              "x": 0.0187,
-                              "y": 0.1136,
-                              "uniqueID": "id-128236",
-                              "name": "Rise",
-                              "type": "number",
-                              "options": []
-                            },
-                            {
-                              "atomType": "Input",
-                              "x": 0.0187,
-                              "y": 0.1818,
-                              "uniqueID": "id-128239",
-                              "name": "Reach",
-                              "type": "number",
-                              "options": []
-                            },
-                            {
                               "atomType": "Code",
-                              "x": 0.1275,
+                              "x": 0.05,
                               "y": 0.5,
                               "uniqueID": "id-128242",
                               "ioValues": [
@@ -76799,28 +76858,36 @@
                                 },
                                 {
                                   "name": "rise",
-                                  "ioValue": 174
+                                  "ioValue": 220
                                 },
                                 {
                                   "name": "reach",
-                                  "ioValue": 206
+                                  "ioValue": 220
                                 },
                                 {
-                                  "name": "segments",
-                                  "ioValue": 4
+                                  "name": "inletLength",
+                                  "ioValue": 100
                                 },
                                 {
-                                  "name": "segmentLength",
-                                  "ioValue": 91.5
+                                  "name": "outletLength",
+                                  "ioValue": 90.2
+                                },
+                                {
+                                  "name": "firstAngle",
+                                  "ioValue": 33
+                                },
+                                {
+                                  "name": "secondAngle",
+                                  "ioValue": 66
                                 }
                               ],
                               "interpreterVersion": 1,
-                              "code": "/**\n * A segmented stovepipe elbow: a round tube bent 90 degrees through straight\n * lengths with mitred joints. It starts at the origin heading up (+Z) and\n * ends heading +X at x = reach, z = rise.\n */\nfunction run(\n  outerDiameter: number = 115, // mm\n  innerDiameter: number = 111, // mm\n  rise: number = 174, // inlet to the outlet's centre line, mm\n  reach: number = 206, // inlet's centre line to the outlet, mm\n  segments: number = 4, // straight lengths, counting both ends\n  segmentLength: number = 91.5, // centre-line length of each middle one, mm\n): Assembly {\n  const turn = 90 / (segments - 1); // degrees at each joint\n  const trace = () => {\n    let pen = replicad.draw([0, 0]);\n    let x = 0;\n    let z = 0;\n    const legs: number[][] = [];\n    for (let i = 1; i < segments - 1; i++) {\n      const a = (i * turn * Math.PI) / 180;\n      legs.push([segmentLength * Math.sin(a), segmentLength * Math.cos(a)]);\n      x += legs[i - 1][0];\n      z += legs[i - 1][1];\n    }\n    pen = pen.vLine(rise - z); // what is left over goes into the two ends\n    for (const [dx, dz] of legs) pen = pen.line(dx, dz);\n    pen = pen.hLine(reach - x);\n    return pen.done().sketchOnPlane(\"XZ\");\n  };\n  const rod = (diameter: number) =>\n    trace().sweepSketch(\n      (plane, origin) => replicad.sketchCircle(diameter / 2, { plane, origin }),\n      { transitionMode: \"right\" },\n    );\n  const elbow = rod(outerDiameter).cut(rod(innerDiameter));\n  return new Assembly({ geometry: elbow, tags: [\"elbow\"] });\n}\n",
-                              "compiledCode": "\"use strict\";\n/**\n * A segmented stovepipe elbow: a round tube bent 90 degrees through straight\n * lengths with mitred joints. It starts at the origin heading up (+Z) and\n * ends heading +X at x = reach, z = rise.\n */\nfunction run(outerDiameter = 115, // mm\ninnerDiameter = 111, // mm\nrise = 174, // inlet to the outlet's centre line, mm\nreach = 206, // inlet's centre line to the outlet, mm\nsegments = 4, // straight lengths, counting both ends\nsegmentLength = 91.5) {\n    const turn = 90 / (segments - 1); // degrees at each joint\n    const trace = () => {\n        let pen = replicad.draw([0, 0]);\n        let x = 0;\n        let z = 0;\n        const legs = [];\n        for (let i = 1; i < segments - 1; i++) {\n            const a = (i * turn * Math.PI) / 180;\n            legs.push([segmentLength * Math.sin(a), segmentLength * Math.cos(a)]);\n            x += legs[i - 1][0];\n            z += legs[i - 1][1];\n        }\n        pen = pen.vLine(rise - z); // what is left over goes into the two ends\n        for (const [dx, dz] of legs)\n            pen = pen.line(dx, dz);\n        pen = pen.hLine(reach - x);\n        return pen.done().sketchOnPlane(\"XZ\");\n    };\n    const rod = (diameter) => trace().sweepSketch((plane, origin) => replicad.sketchCircle(diameter / 2, { plane, origin }), { transitionMode: \"right\" });\n    const elbow = rod(outerDiameter).cut(rod(innerDiameter));\n    return new Assembly({ geometry: elbow, tags: [\"elbow\"] });\n}\n"
+                              "code": "/**\n * A segmented stovepipe elbow: a round tube turned 90 degrees through four\n * straight lengths with mitred joints. It starts at the origin heading up (+Z)\n * and ends heading +X at x = reach, z = rise. The defaults are the bare elbow\n * of BarbourSmith/Huum_Chimney, as used in Sauna-Trailer.\n */\nfunction run(\n  outerDiameter: number = 115, // mm\n  innerDiameter: number = 111, // mm\n  rise: number = 220, // inlet to the outlet's centre line, mm\n  reach: number = 220, // inlet's centre line to the outlet, mm\n  inletLength: number = 100, // straight before the first joint, mm\n  outletLength: number = 90.2, // straight after the last joint, mm\n  firstAngle: number = 33, // direction of the second length, degrees from +Z\n  secondAngle: number = 66, // direction of the third length, degrees from +Z\n): Assembly {\n  const along = (degrees: number) => {\n    const a = (degrees * Math.PI) / 180;\n    return [Math.sin(a), Math.cos(a)];\n  };\n  const [x1, z1] = along(firstAngle);\n  const [x2, z2] = along(secondAngle);\n  // The two middle lengths span what the two ends leave.\n  const dx = reach - outletLength;\n  const dz = rise - inletLength;\n  const spread = z1 * x2 - x1 * z2;\n  const second = (dz * x2 - dx * z2) / spread;\n  const third = (dx * z1 - dz * x1) / spread;\n  const rod = (diameter: number) =>\n    replicad\n      .draw([0, 0])\n      .vLine(inletLength)\n      .line(second * x1, second * z1)\n      .line(third * x2, third * z2)\n      .hLine(outletLength)\n      .done()\n      .sketchOnPlane(\"XZ\")\n      .sweepSketch(\n        (plane, origin) => replicad.sketchCircle(diameter / 2, { plane, origin }),\n        { transitionMode: \"right\" },\n      );\n  const elbow = rod(outerDiameter).cut(rod(innerDiameter));\n  return new Assembly({ geometry: elbow, tags: [\"elbow\"] });\n}\n",
+                              "compiledCode": "\"use strict\";\n/**\n * A segmented stovepipe elbow: a round tube turned 90 degrees through four\n * straight lengths with mitred joints. It starts at the origin heading up (+Z)\n * and ends heading +X at x = reach, z = rise. The defaults are the bare elbow\n * of BarbourSmith/Huum_Chimney, as used in Sauna-Trailer.\n */\nfunction run(outerDiameter = 115, // mm\ninnerDiameter = 111, // mm\nrise = 220, // inlet to the outlet's centre line, mm\nreach = 220, // inlet's centre line to the outlet, mm\ninletLength = 100, // straight before the first joint, mm\noutletLength = 90.2, // straight after the last joint, mm\nfirstAngle = 33, // direction of the second length, degrees from +Z\nsecondAngle = 66) {\n    const along = (degrees) => {\n        const a = (degrees * Math.PI) / 180;\n        return [Math.sin(a), Math.cos(a)];\n    };\n    const [x1, z1] = along(firstAngle);\n    const [x2, z2] = along(secondAngle);\n    // The two middle lengths span what the two ends leave.\n    const dx = reach - outletLength;\n    const dz = rise - inletLength;\n    const spread = z1 * x2 - x1 * z2;\n    const second = (dz * x2 - dx * z2) / spread;\n    const third = (dx * z1 - dz * x1) / spread;\n    const rod = (diameter) => replicad\n        .draw([0, 0])\n        .vLine(inletLength)\n        .line(second * x1, second * z1)\n        .line(third * x2, third * z2)\n        .hLine(outletLength)\n        .done()\n        .sketchOnPlane(\"XZ\")\n        .sweepSketch((plane, origin) => replicad.sketchCircle(diameter / 2, { plane, origin }), { transitionMode: \"right\" });\n    const elbow = rod(outerDiameter).cut(rod(innerDiameter));\n    return new Assembly({ geometry: elbow, tags: [\"elbow\"] });\n}\n"
                             },
                             {
                               "atomType": "Rotate",
-                              "x": 0.4117,
+                              "x": 0.36,
                               "y": 0.5,
                               "uniqueID": "id-128257",
                               "ioValues": [
@@ -76846,7 +76913,7 @@
                             },
                             {
                               "atomType": "Move",
-                              "x": 0.6958,
+                              "x": 0.67,
                               "y": 0.5,
                               "uniqueID": "id-128263",
                               "ioValues": [
@@ -76856,7 +76923,7 @@
                                 },
                                 {
                                   "name": "xDist",
-                                  "ioValue": 427.5,
+                                  "ioValue": 460,
                                   "currentEquation": "Stove_X"
                                 },
                                 {
@@ -76866,22 +76933,13 @@
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 891
+                                  "ioValue": 1091,
+                                  "currentEquation": "Flue_Z - 220"
                                 }
                               ]
                             }
                           ],
                           "allConnectors": [
-                            {
-                              "ap2Name": "rise",
-                              "ap1ID": "id-128236",
-                              "ap2ID": "id-128242"
-                            },
-                            {
-                              "ap2Name": "reach",
-                              "ap1ID": "id-128239",
-                              "ap2ID": "id-128242"
-                            },
                             {
                               "ap2Name": "geometry",
                               "ap1ID": "id-128242",
@@ -76923,17 +76981,17 @@
                             {
                               "atomType": "GitHubMolecule",
                               "x": 0.05,
-                              "y": 0.5,
+                              "y": 0.4,
                               "uniqueID": "id-128280",
                               "name": "Concentric_Circles",
                               "ioValues": [
                                 {
                                   "name": "OD",
-                                  "ioValue": 220
+                                  "ioValue": 115
                                 },
                                 {
                                   "name": "ID",
-                                  "ioValue": 115
+                                  "ioValue": 111
                                 }
                               ],
                               "topLevel": false,
@@ -76976,7 +77034,7 @@
                                   "ioValues": [
                                     {
                                       "name": "diameter",
-                                      "ioValue": 220
+                                      "ioValue": 115
                                     }
                                   ]
                                 },
@@ -76988,7 +77046,7 @@
                                   "ioValues": [
                                     {
                                       "name": "diameter",
-                                      "ioValue": 115
+                                      "ioValue": 111
                                     }
                                   ]
                                 },
@@ -77049,8 +77107,8 @@
                             },
                             {
                               "atomType": "Extrude",
-                              "x": 0.2825,
-                              "y": 0.5,
+                              "x": 0.236,
+                              "y": 0.4,
                               "uniqueID": "id-128296",
                               "ioValues": [
                                 {
@@ -77059,13 +77117,13 @@
                                 },
                                 {
                                   "name": "height",
-                                  "ioValue": 53
+                                  "ioValue": 73
                                 }
                               ]
                             },
                             {
                               "atomType": "Rotate",
-                              "x": 0.515,
+                              "x": 0.608,
                               "y": 0.5,
                               "uniqueID": "id-128300",
                               "ioValues": [
@@ -77091,7 +77149,7 @@
                             },
                             {
                               "atomType": "Move",
-                              "x": 0.7475,
+                              "x": 0.794,
                               "y": 0.5,
                               "uniqueID": "id-128306",
                               "ioValues": [
@@ -77101,7 +77159,8 @@
                                 },
                                 {
                                   "name": "xDist",
-                                  "ioValue": 221.5
+                                  "ioValue": 310,
+                                  "currentEquation": "Stove_X - 150"
                                 },
                                 {
                                   "name": "yDist",
@@ -77110,10 +77169,437 @@
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 1065,
+                                  "ioValue": 1311,
                                   "currentEquation": "Flue_Z"
                                 }
                               ]
+                            },
+                            {
+                              "atomType": "Molecule",
+                              "x": 0.05,
+                              "y": 0.6,
+                              "uniqueID": "id-129582",
+                              "name": "Cup",
+                              "topLevel": false,
+                              "allAtoms": [
+                                {
+                                  "atomType": "Output",
+                                  "x": 0.98,
+                                  "y": 0.5,
+                                  "uniqueID": "id-129584",
+                                  "ioValues": [
+                                    {
+                                      "name": "number or geometry",
+                                      "ioValue": "__GEOMETRY_INPUT__"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "atomType": "GitHubMolecule",
+                                  "x": 0.05,
+                                  "y": 0.3896,
+                                  "uniqueID": "id-129593",
+                                  "name": "Concentric_Circles",
+                                  "ioValues": [
+                                    {
+                                      "name": "OD",
+                                      "ioValue": 225
+                                    },
+                                    {
+                                      "name": "ID",
+                                      "ioValue": 111
+                                    }
+                                  ],
+                                  "topLevel": false,
+                                  "allAtoms": [
+                                    {
+                                      "atomType": "Output",
+                                      "x": 0.98,
+                                      "y": 0.5,
+                                      "uniqueID": "id-129587",
+                                      "ioValues": [
+                                        {
+                                          "name": "number or geometry",
+                                          "ioValue": "__GEOMETRY_INPUT__"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "atomType": "Input",
+                                      "x": 0.0187,
+                                      "y": 0.1136,
+                                      "uniqueID": "id-129588",
+                                      "name": "OD",
+                                      "type": "number",
+                                      "options": []
+                                    },
+                                    {
+                                      "atomType": "Input",
+                                      "x": 0.0187,
+                                      "y": 0.1818,
+                                      "uniqueID": "id-129589",
+                                      "name": "ID",
+                                      "type": "number",
+                                      "options": []
+                                    },
+                                    {
+                                      "atomType": "Circle",
+                                      "x": 0.4606,
+                                      "y": 0.4257,
+                                      "uniqueID": "id-129590",
+                                      "ioValues": [
+                                        {
+                                          "name": "diameter",
+                                          "ioValue": 225
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "atomType": "Circle",
+                                      "x": 0.4453,
+                                      "y": 0.7264,
+                                      "uniqueID": "id-129591",
+                                      "ioValues": [
+                                        {
+                                          "name": "diameter",
+                                          "ioValue": 111
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "atomType": "Difference",
+                                      "x": 0.6616,
+                                      "y": 0.5507,
+                                      "uniqueID": "id-129592",
+                                      "ioValues": [
+                                        {
+                                          "name": "retain",
+                                          "ioValue": "__GEOMETRY_INPUT__"
+                                        },
+                                        {
+                                          "name": "remove",
+                                          "ioValue": "__GEOMETRY_INPUT__"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "allConnectors": [
+                                    {
+                                      "ap2Name": "diameter",
+                                      "ap1ID": "id-129588",
+                                      "ap2ID": "id-129590"
+                                    },
+                                    {
+                                      "ap2Name": "diameter",
+                                      "ap1ID": "id-129589",
+                                      "ap2ID": "id-129591"
+                                    },
+                                    {
+                                      "ap2Name": "retain",
+                                      "ap1ID": "id-129590",
+                                      "ap2ID": "id-129592"
+                                    },
+                                    {
+                                      "ap2Name": "remove",
+                                      "ap1ID": "id-129591",
+                                      "ap2ID": "id-129592"
+                                    },
+                                    {
+                                      "ap2Name": "number or geometry",
+                                      "ap1ID": "id-129592",
+                                      "ap2ID": "id-129587"
+                                    }
+                                  ],
+                                  "parentRepo": {
+                                    "owner": "BarbourSmith",
+                                    "repoName": "Concentric_Circles",
+                                    "privateRepo": false,
+                                    "dateModified": "2026-09-11T21:25:46Z"
+                                  },
+                                  "lastReloadedFromGithubAt": 1798355609847,
+                                  "unitsKey": "Unitless",
+                                  "fileTypeVersion": 1,
+                                  "scaleToProjectUnits": true
+                                },
+                                {
+                                  "atomType": "Extrude",
+                                  "x": 0.2825,
+                                  "y": 0.3896,
+                                  "uniqueID": "id-129609",
+                                  "ioValues": [
+                                    {
+                                      "name": "geometry",
+                                      "ioValue": "__GEOMETRY_INPUT__"
+                                    },
+                                    {
+                                      "name": "height",
+                                      "ioValue": 2
+                                    }
+                                  ]
+                                },
+                                {
+                                  "atomType": "GitHubMolecule",
+                                  "x": 0.05,
+                                  "y": 0.5896,
+                                  "uniqueID": "id-129620",
+                                  "name": "Concentric_Circles",
+                                  "ioValues": [
+                                    {
+                                      "name": "OD",
+                                      "ioValue": 225
+                                    },
+                                    {
+                                      "name": "ID",
+                                      "ioValue": 220
+                                    }
+                                  ],
+                                  "topLevel": false,
+                                  "allAtoms": [
+                                    {
+                                      "atomType": "Output",
+                                      "x": 0.98,
+                                      "y": 0.5,
+                                      "uniqueID": "id-129614",
+                                      "ioValues": [
+                                        {
+                                          "name": "number or geometry",
+                                          "ioValue": "__GEOMETRY_INPUT__"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "atomType": "Input",
+                                      "x": 0.0187,
+                                      "y": 0.1136,
+                                      "uniqueID": "id-129615",
+                                      "name": "OD",
+                                      "type": "number",
+                                      "options": []
+                                    },
+                                    {
+                                      "atomType": "Input",
+                                      "x": 0.0187,
+                                      "y": 0.1818,
+                                      "uniqueID": "id-129616",
+                                      "name": "ID",
+                                      "type": "number",
+                                      "options": []
+                                    },
+                                    {
+                                      "atomType": "Circle",
+                                      "x": 0.4606,
+                                      "y": 0.4257,
+                                      "uniqueID": "id-129617",
+                                      "ioValues": [
+                                        {
+                                          "name": "diameter",
+                                          "ioValue": 225
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "atomType": "Circle",
+                                      "x": 0.4453,
+                                      "y": 0.7264,
+                                      "uniqueID": "id-129618",
+                                      "ioValues": [
+                                        {
+                                          "name": "diameter",
+                                          "ioValue": 220
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "atomType": "Difference",
+                                      "x": 0.6616,
+                                      "y": 0.5507,
+                                      "uniqueID": "id-129619",
+                                      "ioValues": [
+                                        {
+                                          "name": "retain",
+                                          "ioValue": "__GEOMETRY_INPUT__"
+                                        },
+                                        {
+                                          "name": "remove",
+                                          "ioValue": "__GEOMETRY_INPUT__"
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "allConnectors": [
+                                    {
+                                      "ap2Name": "diameter",
+                                      "ap1ID": "id-129615",
+                                      "ap2ID": "id-129617"
+                                    },
+                                    {
+                                      "ap2Name": "diameter",
+                                      "ap1ID": "id-129616",
+                                      "ap2ID": "id-129618"
+                                    },
+                                    {
+                                      "ap2Name": "retain",
+                                      "ap1ID": "id-129617",
+                                      "ap2ID": "id-129619"
+                                    },
+                                    {
+                                      "ap2Name": "remove",
+                                      "ap1ID": "id-129618",
+                                      "ap2ID": "id-129619"
+                                    },
+                                    {
+                                      "ap2Name": "number or geometry",
+                                      "ap1ID": "id-129619",
+                                      "ap2ID": "id-129614"
+                                    }
+                                  ],
+                                  "parentRepo": {
+                                    "owner": "BarbourSmith",
+                                    "repoName": "Concentric_Circles",
+                                    "privateRepo": false,
+                                    "dateModified": "2026-09-11T21:25:46Z"
+                                  },
+                                  "lastReloadedFromGithubAt": 1798355609860,
+                                  "unitsKey": "Unitless",
+                                  "fileTypeVersion": 1,
+                                  "scaleToProjectUnits": true
+                                },
+                                {
+                                  "atomType": "Extrude",
+                                  "x": 0.2825,
+                                  "y": 0.5896,
+                                  "uniqueID": "id-129636",
+                                  "ioValues": [
+                                    {
+                                      "name": "geometry",
+                                      "ioValue": "__GEOMETRY_INPUT__"
+                                    },
+                                    {
+                                      "name": "height",
+                                      "ioValue": 65
+                                    }
+                                  ]
+                                },
+                                {
+                                  "atomType": "Move",
+                                  "x": 0.515,
+                                  "y": 0.534,
+                                  "uniqueID": "id-129640",
+                                  "ioValues": [
+                                    {
+                                      "name": "geometry",
+                                      "ioValue": "__GEOMETRY_INPUT__"
+                                    },
+                                    {
+                                      "name": "xDist",
+                                      "ioValue": 0,
+                                      "currentEquation": "0"
+                                    },
+                                    {
+                                      "name": "yDist",
+                                      "ioValue": 0,
+                                      "currentEquation": "0"
+                                    },
+                                    {
+                                      "name": "zDist",
+                                      "ioValue": 2
+                                    }
+                                  ]
+                                },
+                                {
+                                  "atomType": "Fusion",
+                                  "x": 0.7475,
+                                  "y": 0.5,
+                                  "uniqueID": "id-129646",
+                                  "ioValues": [
+                                    {
+                                      "name": "Shape 1",
+                                      "ioValue": "__GEOMETRY_INPUT__"
+                                    },
+                                    {
+                                      "name": "Shape2",
+                                      "ioValue": "__GEOMETRY_INPUT__"
+                                    }
+                                  ],
+                                  "unionType": "Fusion"
+                                }
+                              ],
+                              "allConnectors": [
+                                {
+                                  "ap2Name": "geometry",
+                                  "ap1ID": "id-129593",
+                                  "ap2ID": "id-129609"
+                                },
+                                {
+                                  "ap2Name": "Shape 1",
+                                  "ap1ID": "id-129609",
+                                  "ap2ID": "id-129646"
+                                },
+                                {
+                                  "ap2Name": "geometry",
+                                  "ap1ID": "id-129620",
+                                  "ap2ID": "id-129636"
+                                },
+                                {
+                                  "ap2Name": "geometry",
+                                  "ap1ID": "id-129636",
+                                  "ap2ID": "id-129640"
+                                },
+                                {
+                                  "ap2Name": "Shape2",
+                                  "ap1ID": "id-129640",
+                                  "ap2ID": "id-129646"
+                                },
+                                {
+                                  "ap2Name": "number or geometry",
+                                  "ap1ID": "id-129646",
+                                  "ap2ID": "id-129584"
+                                }
+                              ],
+                              "fileTypeVersion": 1
+                            },
+                            {
+                              "atomType": "Move",
+                              "x": 0.236,
+                              "y": 0.6,
+                              "uniqueID": "id-129652",
+                              "ioValues": [
+                                {
+                                  "name": "geometry",
+                                  "ioValue": "__GEOMETRY_INPUT__"
+                                },
+                                {
+                                  "name": "xDist",
+                                  "ioValue": 0,
+                                  "currentEquation": "0"
+                                },
+                                {
+                                  "name": "yDist",
+                                  "ioValue": 0,
+                                  "currentEquation": "0"
+                                },
+                                {
+                                  "name": "zDist",
+                                  "ioValue": 73
+                                }
+                              ]
+                            },
+                            {
+                              "atomType": "Fusion",
+                              "x": 0.422,
+                              "y": 0.5,
+                              "uniqueID": "id-129658",
+                              "ioValues": [
+                                {
+                                  "name": "Shape 1",
+                                  "ioValue": "__GEOMETRY_INPUT__"
+                                },
+                                {
+                                  "name": "Shape2",
+                                  "ioValue": "__GEOMETRY_INPUT__"
+                                }
+                              ],
+                              "unionType": "Fusion"
                             }
                           ],
                           "allConnectors": [
@@ -77123,9 +77609,9 @@
                               "ap2ID": "id-128296"
                             },
                             {
-                              "ap2Name": "geometry",
+                              "ap2Name": "Shape 1",
                               "ap1ID": "id-128296",
-                              "ap2ID": "id-128300"
+                              "ap2ID": "id-129658"
                             },
                             {
                               "ap2Name": "geometry",
@@ -77136,6 +77622,21 @@
                               "ap2Name": "number or geometry",
                               "ap1ID": "id-128306",
                               "ap2ID": "id-128271"
+                            },
+                            {
+                              "ap2Name": "geometry",
+                              "ap1ID": "id-129582",
+                              "ap2ID": "id-129652"
+                            },
+                            {
+                              "ap2Name": "Shape2",
+                              "ap1ID": "id-129652",
+                              "ap2ID": "id-129658"
+                            },
+                            {
+                              "ap2Name": "geometry",
+                              "ap1ID": "id-129658",
+                              "ap2ID": "id-128300"
                             }
                           ],
                           "fileTypeVersion": 1
@@ -77148,7 +77649,7 @@
                           "ioValues": [
                             {
                               "name": "makeDisjoint",
-                              "ioValue": false
+                              "ioValue": true
                             },
                             {
                               "name": "Shape 1",
@@ -77249,24 +77750,32 @@
                                 },
                                 {
                                   "name": "rise",
-                                  "ioValue": 157
+                                  "ioValue": 300
                                 },
                                 {
                                   "name": "reach",
-                                  "ioValue": 157
+                                  "ioValue": 300
                                 },
                                 {
-                                  "name": "segments",
-                                  "ioValue": 3
+                                  "name": "inletLength",
+                                  "ioValue": 119.2
                                 },
                                 {
-                                  "name": "segmentLength",
-                                  "ioValue": 111.7
+                                  "name": "outletLength",
+                                  "ioValue": 127.7
+                                },
+                                {
+                                  "name": "firstAngle",
+                                  "ioValue": 33
+                                },
+                                {
+                                  "name": "secondAngle",
+                                  "ioValue": 66
                                 }
                               ],
                               "interpreterVersion": 1,
-                              "code": "/**\n * A segmented stovepipe elbow: a round tube bent 90 degrees through straight\n * lengths with mitred joints. It starts at the origin heading up (+Z) and\n * ends heading +X at x = reach, z = rise.\n */\nfunction run(\n  outerDiameter: number = 220, // mm\n  innerDiameter: number = 115, // mm\n  rise: number = 157, // inlet to the outlet's centre line, mm\n  reach: number = 157, // inlet's centre line to the outlet, mm\n  segments: number = 3, // straight lengths, counting both ends\n  segmentLength: number = 111.7, // centre-line length of each middle one, mm\n): Assembly {\n  const turn = 90 / (segments - 1); // degrees at each joint\n  const trace = () => {\n    let pen = replicad.draw([0, 0]);\n    let x = 0;\n    let z = 0;\n    const legs: number[][] = [];\n    for (let i = 1; i < segments - 1; i++) {\n      const a = (i * turn * Math.PI) / 180;\n      legs.push([segmentLength * Math.sin(a), segmentLength * Math.cos(a)]);\n      x += legs[i - 1][0];\n      z += legs[i - 1][1];\n    }\n    pen = pen.vLine(rise - z); // what is left over goes into the two ends\n    for (const [dx, dz] of legs) pen = pen.line(dx, dz);\n    pen = pen.hLine(reach - x);\n    return pen.done().sketchOnPlane(\"XZ\");\n  };\n  const rod = (diameter: number) =>\n    trace().sweepSketch(\n      (plane, origin) => replicad.sketchCircle(diameter / 2, { plane, origin }),\n      { transitionMode: \"right\" },\n    );\n  const elbow = rod(outerDiameter).cut(rod(innerDiameter));\n  return new Assembly({ geometry: elbow, tags: [\"elbow\"] });\n}\n",
-                              "compiledCode": "\"use strict\";\n/**\n * A segmented stovepipe elbow: a round tube bent 90 degrees through straight\n * lengths with mitred joints. It starts at the origin heading up (+Z) and\n * ends heading +X at x = reach, z = rise.\n */\nfunction run(outerDiameter = 220, // mm\ninnerDiameter = 115, // mm\nrise = 157, // inlet to the outlet's centre line, mm\nreach = 157, // inlet's centre line to the outlet, mm\nsegments = 3, // straight lengths, counting both ends\nsegmentLength = 111.7) {\n    const turn = 90 / (segments - 1); // degrees at each joint\n    const trace = () => {\n        let pen = replicad.draw([0, 0]);\n        let x = 0;\n        let z = 0;\n        const legs = [];\n        for (let i = 1; i < segments - 1; i++) {\n            const a = (i * turn * Math.PI) / 180;\n            legs.push([segmentLength * Math.sin(a), segmentLength * Math.cos(a)]);\n            x += legs[i - 1][0];\n            z += legs[i - 1][1];\n        }\n        pen = pen.vLine(rise - z); // what is left over goes into the two ends\n        for (const [dx, dz] of legs)\n            pen = pen.line(dx, dz);\n        pen = pen.hLine(reach - x);\n        return pen.done().sketchOnPlane(\"XZ\");\n    };\n    const rod = (diameter) => trace().sweepSketch((plane, origin) => replicad.sketchCircle(diameter / 2, { plane, origin }), { transitionMode: \"right\" });\n    const elbow = rod(outerDiameter).cut(rod(innerDiameter));\n    return new Assembly({ geometry: elbow, tags: [\"elbow\"] });\n}\n"
+                              "code": "/**\n * A segmented stovepipe elbow: a round tube turned 90 degrees through four\n * straight lengths with mitred joints. It starts at the origin heading up (+Z)\n * and ends heading +X at x = reach, z = rise. The defaults are the bare elbow\n * of BarbourSmith/Huum_Chimney, as used in Sauna-Trailer.\n */\nfunction run(\n  outerDiameter: number = 115, // mm\n  innerDiameter: number = 111, // mm\n  rise: number = 220, // inlet to the outlet's centre line, mm\n  reach: number = 220, // inlet's centre line to the outlet, mm\n  inletLength: number = 100, // straight before the first joint, mm\n  outletLength: number = 90.2, // straight after the last joint, mm\n  firstAngle: number = 33, // direction of the second length, degrees from +Z\n  secondAngle: number = 66, // direction of the third length, degrees from +Z\n): Assembly {\n  const along = (degrees: number) => {\n    const a = (degrees * Math.PI) / 180;\n    return [Math.sin(a), Math.cos(a)];\n  };\n  const [x1, z1] = along(firstAngle);\n  const [x2, z2] = along(secondAngle);\n  // The two middle lengths span what the two ends leave.\n  const dx = reach - outletLength;\n  const dz = rise - inletLength;\n  const spread = z1 * x2 - x1 * z2;\n  const second = (dz * x2 - dx * z2) / spread;\n  const third = (dx * z1 - dz * x1) / spread;\n  const rod = (diameter: number) =>\n    replicad\n      .draw([0, 0])\n      .vLine(inletLength)\n      .line(second * x1, second * z1)\n      .line(third * x2, third * z2)\n      .hLine(outletLength)\n      .done()\n      .sketchOnPlane(\"XZ\")\n      .sweepSketch(\n        (plane, origin) => replicad.sketchCircle(diameter / 2, { plane, origin }),\n        { transitionMode: \"right\" },\n      );\n  const elbow = rod(outerDiameter).cut(rod(innerDiameter));\n  return new Assembly({ geometry: elbow, tags: [\"elbow\"] });\n}\n",
+                              "compiledCode": "\"use strict\";\n/**\n * A segmented stovepipe elbow: a round tube turned 90 degrees through four\n * straight lengths with mitred joints. It starts at the origin heading up (+Z)\n * and ends heading +X at x = reach, z = rise. The defaults are the bare elbow\n * of BarbourSmith/Huum_Chimney, as used in Sauna-Trailer.\n */\nfunction run(outerDiameter = 115, // mm\ninnerDiameter = 111, // mm\nrise = 220, // inlet to the outlet's centre line, mm\nreach = 220, // inlet's centre line to the outlet, mm\ninletLength = 100, // straight before the first joint, mm\noutletLength = 90.2, // straight after the last joint, mm\nfirstAngle = 33, // direction of the second length, degrees from +Z\nsecondAngle = 66) {\n    const along = (degrees) => {\n        const a = (degrees * Math.PI) / 180;\n        return [Math.sin(a), Math.cos(a)];\n    };\n    const [x1, z1] = along(firstAngle);\n    const [x2, z2] = along(secondAngle);\n    // The two middle lengths span what the two ends leave.\n    const dx = reach - outletLength;\n    const dz = rise - inletLength;\n    const spread = z1 * x2 - x1 * z2;\n    const second = (dz * x2 - dx * z2) / spread;\n    const third = (dx * z1 - dz * x1) / spread;\n    const rod = (diameter) => replicad\n        .draw([0, 0])\n        .vLine(inletLength)\n        .line(second * x1, second * z1)\n        .line(third * x2, third * z2)\n        .hLine(outletLength)\n        .done()\n        .sketchOnPlane(\"XZ\")\n        .sweepSketch((plane, origin) => replicad.sketchCircle(diameter / 2, { plane, origin }), { transitionMode: \"right\" });\n    const elbow = rod(outerDiameter).cut(rod(innerDiameter));\n    return new Assembly({ geometry: elbow, tags: [\"elbow\"] });\n}\n"
                             },
                             {
                               "atomType": "Rotate",
@@ -77280,11 +77789,11 @@
                                 },
                                 {
                                   "name": "x-axis degrees",
-                                  "ioValue": 180
+                                  "ioValue": 0
                                 },
                                 {
                                   "name": "y-axis degrees",
-                                  "ioValue": 0
+                                  "ioValue": -90
                                 },
                                 {
                                   "name": "z-axis degrees",
@@ -77304,7 +77813,7 @@
                                 },
                                 {
                                   "name": "xDist",
-                                  "ioValue": -197.5
+                                  "ioValue": 80
                                 },
                                 {
                                   "name": "yDist",
@@ -77312,8 +77821,8 @@
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 1222,
-                                  "currentEquation": "Flue_Z + 157"
+                                  "ioValue": 1311,
+                                  "currentEquation": "Flue_Z"
                                 }
                               ]
                             }
@@ -77366,7 +77875,7 @@
                               "ioValues": [
                                 {
                                   "name": "OD",
-                                  "ioValue": 220
+                                  "ioValue": 225
                                 },
                                 {
                                   "name": "ID",
@@ -77413,7 +77922,7 @@
                                   "ioValues": [
                                     {
                                       "name": "diameter",
-                                      "ioValue": 220
+                                      "ioValue": 225
                                     }
                                   ]
                                 },
@@ -77496,7 +78005,7 @@
                                 },
                                 {
                                   "name": "height",
-                                  "ioValue": 977
+                                  "ioValue": 1000
                                 }
                               ]
                             },
@@ -77512,7 +78021,7 @@
                                 },
                                 {
                                   "name": "xDist",
-                                  "ioValue": -197.5
+                                  "ioValue": -220
                                 },
                                 {
                                   "name": "yDist",
@@ -77520,8 +78029,8 @@
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 1222,
-                                  "currentEquation": "Flue_Z + 157"
+                                  "ioValue": 1486,
+                                  "currentEquation": "Flue_Z + 175"
                                 }
                               ]
                             }
@@ -77550,7 +78059,14 @@
                           "x": 0.05,
                           "y": 0.6,
                           "uniqueID": "id-128391",
-                          "name": "Insulated Pipe 0.5 m",
+                          "name": "Insulated Pipe 0.5 m (cut)",
+                          "ioValues": [
+                            {
+                              "name": "Length",
+                              "ioValue": 230,
+                              "currentEquation": "Stove_X - 230"
+                            }
+                          ],
                           "topLevel": false,
                           "allAtoms": [
                             {
@@ -77567,7 +78083,7 @@
                             },
                             {
                               "atomType": "GitHubMolecule",
-                              "x": 0.05,
+                              "x": 0.1275,
                               "y": 0.5,
                               "uniqueID": "id-128402",
                               "name": "Concentric_Circles",
@@ -77694,7 +78210,7 @@
                             },
                             {
                               "atomType": "Extrude",
-                              "x": 0.36,
+                              "x": 0.3406,
                               "y": 0.5,
                               "uniqueID": "id-128418",
                               "ioValues": [
@@ -77704,13 +78220,13 @@
                                 },
                                 {
                                   "name": "height",
-                                  "ioValue": 459
+                                  "ioValue": 230
                                 }
                               ]
                             },
                             {
                               "atomType": "Move",
-                              "x": 0.67,
+                              "x": 0.7669,
                               "y": 0.5,
                               "uniqueID": "id-128422",
                               "ioValues": [
@@ -77720,7 +78236,8 @@
                                 },
                                 {
                                   "name": "xDist",
-                                  "ioValue": -197.5
+                                  "ioValue": 235,
+                                  "currentEquation": "Stove_X - 225"
                                 },
                                 {
                                   "name": "yDist",
@@ -77728,8 +78245,43 @@
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 2199,
-                                  "currentEquation": "Flue_Z + 1134"
+                                  "ioValue": 1311,
+                                  "currentEquation": "Flue_Z"
+                                }
+                              ]
+                            },
+                            {
+                              "atomType": "Input",
+                              "x": 0.0187,
+                              "y": 0.1136,
+                              "uniqueID": "id-129668",
+                              "name": "Length",
+                              "type": "number",
+                              "options": []
+                            },
+                            {
+                              "atomType": "Rotate",
+                              "x": 0.5537,
+                              "y": 0.5,
+                              "uniqueID": "id-129671",
+                              "ioValues": [
+                                {
+                                  "name": "geometry",
+                                  "ioValue": "__GEOMETRY_INPUT__"
+                                },
+                                {
+                                  "name": "x-axis degrees",
+                                  "ioValue": 0,
+                                  "currentEquation": "0"
+                                },
+                                {
+                                  "name": "y-axis degrees",
+                                  "ioValue": -90
+                                },
+                                {
+                                  "name": "z-axis degrees",
+                                  "ioValue": 0,
+                                  "currentEquation": "0"
                                 }
                               ]
                             }
@@ -77743,12 +78295,22 @@
                             {
                               "ap2Name": "geometry",
                               "ap1ID": "id-128418",
-                              "ap2ID": "id-128422"
+                              "ap2ID": "id-129671"
                             },
                             {
                               "ap2Name": "number or geometry",
                               "ap1ID": "id-128422",
                               "ap2ID": "id-128393"
+                            },
+                            {
+                              "ap2Name": "height",
+                              "ap1ID": "id-129668",
+                              "ap2ID": "id-128418"
+                            },
+                            {
+                              "ap2Name": "geometry",
+                              "ap1ID": "id-129671",
+                              "ap2ID": "id-128422"
                             }
                           ],
                           "fileTypeVersion": 1
@@ -77781,11 +78343,11 @@
                               "ioValues": [
                                 {
                                   "name": "sleeveDiameter",
-                                  "ioValue": 221
+                                  "ioValue": 220
                                 },
                                 {
                                   "name": "neckDiameter",
-                                  "ioValue": 118
+                                  "ioValue": 120
                                 },
                                 {
                                   "name": "flueDiameter",
@@ -77793,28 +78355,32 @@
                                 },
                                 {
                                   "name": "sleeveHeight",
-                                  "ioValue": 61
+                                  "ioValue": 70
                                 },
                                 {
                                   "name": "coneHeight",
-                                  "ioValue": 51
+                                  "ioValue": 55
                                 },
                                 {
                                   "name": "neckHeight",
-                                  "ioValue": 96
+                                  "ioValue": 111
                                 },
                                 {
                                   "name": "gap",
-                                  "ioValue": 73
+                                  "ioValue": 80
                                 },
                                 {
                                   "name": "hatHeight",
-                                  "ioValue": 34
+                                  "ioValue": 10
+                                },
+                                {
+                                  "name": "hatDiameter",
+                                  "ioValue": 225
                                 }
                               ],
                               "interpreterVersion": 1,
-                              "code": "/**\n * HUUM's rain cap, turned about its axis: a sleeve over the insulated pipe, a\n * cone down to the bare flue, a short neck, and a thin domed hat over the\n * opening. The hat stands clear of the neck; the Hat Straps join the two.\n */\nfunction run(\n  sleeveDiameter: number = 221, // over the insulated pipe, mm\n  neckDiameter: number = 118, // outside of the neck, mm\n  flueDiameter: number = 115, // the open flue, mm\n  sleeveHeight: number = 61,\n  coneHeight: number = 51,\n  neckHeight: number = 96,\n  gap: number = 73, // open height between the neck and the hat's rim, mm\n  hatHeight: number = 34, // how far the dome rises above its rim, mm\n): Assembly {\n  const sheet = 1.5; // thickness of the hat, mm\n  const outer = sleeveDiameter / 2;\n  const neck = neckDiameter / 2;\n  const flue = flueDiameter / 2;\n  const cone = sleeveHeight + coneHeight;\n  const top = cone + neckHeight;\n  const body = replicad\n    .draw([flue, 0])\n    .lineTo([outer, 0])\n    .lineTo([outer, sleeveHeight])\n    .lineTo([neck, cone])\n    .lineTo([neck, top])\n    .lineTo([flue, top])\n    .close();\n\n  // The dome is a slice of a sphere, so its section is one arc.\n  const rim = top + gap;\n  const radius = (outer * outer + hatHeight * hatHeight) / (2 * hatHeight);\n  const rise = (r: number) =>\n    rim + hatHeight - radius + Math.sqrt(radius * radius - r * r);\n  const mid = outer / 2;\n  const hat = replicad\n    .draw([outer, rim])\n    .threePointsArcTo([0, rim + hatHeight], [mid, rise(mid)])\n    .lineTo([0, rim + hatHeight - sheet])\n    .threePointsArcTo([outer - 2 * sheet, rim], [mid, rise(mid) - sheet])\n    .close();\n\n  const turned = [body, hat].map(\n    (section) =>\n      new Assembly({ geometry: section.sketchOnPlane(\"XZ\").revolve() }),\n  );\n  return new Assembly({ geometry: turned, tags: [\"rain cap\"] });\n}\n",
-                              "compiledCode": "\"use strict\";\n/**\n * HUUM's rain cap, turned about its axis: a sleeve over the insulated pipe, a\n * cone down to the bare flue, a short neck, and a thin domed hat over the\n * opening. The hat stands clear of the neck; the Hat Straps join the two.\n */\nfunction run(sleeveDiameter = 221, // over the insulated pipe, mm\nneckDiameter = 118, // outside of the neck, mm\nflueDiameter = 115, // the open flue, mm\nsleeveHeight = 61, coneHeight = 51, neckHeight = 96, gap = 73, // open height between the neck and the hat's rim, mm\nhatHeight = 34) {\n    const sheet = 1.5; // thickness of the hat, mm\n    const outer = sleeveDiameter / 2;\n    const neck = neckDiameter / 2;\n    const flue = flueDiameter / 2;\n    const cone = sleeveHeight + coneHeight;\n    const top = cone + neckHeight;\n    const body = replicad\n        .draw([flue, 0])\n        .lineTo([outer, 0])\n        .lineTo([outer, sleeveHeight])\n        .lineTo([neck, cone])\n        .lineTo([neck, top])\n        .lineTo([flue, top])\n        .close();\n    // The dome is a slice of a sphere, so its section is one arc.\n    const rim = top + gap;\n    const radius = (outer * outer + hatHeight * hatHeight) / (2 * hatHeight);\n    const rise = (r) => rim + hatHeight - radius + Math.sqrt(radius * radius - r * r);\n    const mid = outer / 2;\n    const hat = replicad\n        .draw([outer, rim])\n        .threePointsArcTo([0, rim + hatHeight], [mid, rise(mid)])\n        .lineTo([0, rim + hatHeight - sheet])\n        .threePointsArcTo([outer - 2 * sheet, rim], [mid, rise(mid) - sheet])\n        .close();\n    const turned = [body, hat].map((section) => new Assembly({ geometry: section.sketchOnPlane(\"XZ\").revolve() }));\n    return new Assembly({ geometry: turned, tags: [\"rain cap\"] });\n}\n"
+                              "code": "/**\n * The rain cap of BarbourSmith/Huum_Chimney, turned about its axis: a sleeve\n * in the top of the insulated pipe, a cone down to the bare flue, a short\n * neck, and a thin domed hat over the opening. The hat stands clear of the\n * neck; the Hat Straps join the two.\n */\nfunction run(\n  sleeveDiameter: number = 220, // mm\n  neckDiameter: number = 120, // outside of the neck, mm\n  flueDiameter: number = 115, // the open flue, mm\n  sleeveHeight: number = 70,\n  coneHeight: number = 55,\n  neckHeight: number = 111,\n  gap: number = 80, // open height between the neck and the hat's rim, mm\n  hatDiameter: number = 225, // mm\n  hatHeight: number = 10, // how far the dome rises above its rim, mm\n): Assembly {\n  const sheet = 1.5; // thickness of the hat, mm\n  const outer = sleeveDiameter / 2;\n  const neck = neckDiameter / 2;\n  const flue = flueDiameter / 2;\n  const cone = sleeveHeight + coneHeight;\n  const top = cone + neckHeight;\n  const body = replicad\n    .draw([flue, 0])\n    .lineTo([outer, 0])\n    .lineTo([outer, sleeveHeight])\n    .lineTo([neck, cone])\n    .lineTo([neck, top])\n    .lineTo([flue, top])\n    .close();\n\n  // The dome is a slice of a sphere, so its section is one arc.\n  const edge = hatDiameter / 2;\n  const rim = top + gap;\n  const radius = (edge * edge + hatHeight * hatHeight) / (2 * hatHeight);\n  const rise = (r: number) =>\n    rim + hatHeight - radius + Math.sqrt(radius * radius - r * r);\n  // The underside is a sphere about the same centre, one sheet smaller.\n  const inner = Math.sqrt((radius - sheet) ** 2 - (radius - hatHeight) ** 2);\n  const under = (r: number) =>\n    rim + hatHeight - radius + Math.sqrt((radius - sheet) ** 2 - r * r);\n  const hat = replicad\n    .draw([edge, rim])\n    .threePointsArcTo([0, rim + hatHeight], [edge / 2, rise(edge / 2)])\n    .lineTo([0, rim + hatHeight - sheet])\n    .threePointsArcTo([inner, rim], [inner / 2, under(inner / 2)])\n    .close();\n\n  const turned = [body, hat].map(\n    (section) =>\n      new Assembly({ geometry: section.sketchOnPlane(\"XZ\").revolve() }),\n  );\n  return new Assembly({ geometry: turned, tags: [\"rain cap\"] });\n}\n",
+                              "compiledCode": "\"use strict\";\n/**\n * The rain cap of BarbourSmith/Huum_Chimney, turned about its axis: a sleeve\n * in the top of the insulated pipe, a cone down to the bare flue, a short\n * neck, and a thin domed hat over the opening. The hat stands clear of the\n * neck; the Hat Straps join the two.\n */\nfunction run(sleeveDiameter = 220, // mm\nneckDiameter = 120, // outside of the neck, mm\nflueDiameter = 115, // the open flue, mm\nsleeveHeight = 70, coneHeight = 55, neckHeight = 111, gap = 80, // open height between the neck and the hat's rim, mm\nhatDiameter = 225, // mm\nhatHeight = 10) {\n    const sheet = 1.5; // thickness of the hat, mm\n    const outer = sleeveDiameter / 2;\n    const neck = neckDiameter / 2;\n    const flue = flueDiameter / 2;\n    const cone = sleeveHeight + coneHeight;\n    const top = cone + neckHeight;\n    const body = replicad\n        .draw([flue, 0])\n        .lineTo([outer, 0])\n        .lineTo([outer, sleeveHeight])\n        .lineTo([neck, cone])\n        .lineTo([neck, top])\n        .lineTo([flue, top])\n        .close();\n    // The dome is a slice of a sphere, so its section is one arc.\n    const edge = hatDiameter / 2;\n    const rim = top + gap;\n    const radius = (edge * edge + hatHeight * hatHeight) / (2 * hatHeight);\n    const rise = (r) => rim + hatHeight - radius + Math.sqrt(radius * radius - r * r);\n    // The underside is a sphere about the same centre, one sheet smaller.\n    const inner = Math.sqrt((radius - sheet) ** 2 - (radius - hatHeight) ** 2);\n    const under = (r) => rim + hatHeight - radius + Math.sqrt((radius - sheet) ** 2 - r * r);\n    const hat = replicad\n        .draw([edge, rim])\n        .threePointsArcTo([0, rim + hatHeight], [edge / 2, rise(edge / 2)])\n        .lineTo([0, rim + hatHeight - sheet])\n        .threePointsArcTo([inner, rim], [inner / 2, under(inner / 2)])\n        .close();\n    const turned = [body, hat].map((section) => new Assembly({ geometry: section.sketchOnPlane(\"XZ\").revolve() }));\n    return new Assembly({ geometry: turned, tags: [\"rain cap\"] });\n}\n"
                             },
                             {
                               "atomType": "Molecule",
@@ -77864,7 +78430,7 @@
                                     },
                                     {
                                       "name": "height",
-                                      "ioValue": 98.4
+                                      "ioValue": 99.1
                                     }
                                   ]
                                 },
@@ -77884,7 +78450,7 @@
                                     },
                                     {
                                       "name": "y-axis degrees",
-                                      "ioValue": 22.4
+                                      "ioValue": 22
                                     },
                                     {
                                       "name": "z-axis degrees",
@@ -77904,7 +78470,7 @@
                                     },
                                     {
                                       "name": "xDist",
-                                      "ioValue": 58.5
+                                      "ioValue": 59.5
                                     },
                                     {
                                       "name": "yDist",
@@ -77912,7 +78478,7 @@
                                     },
                                     {
                                       "name": "zDist",
-                                      "ioValue": 198
+                                      "ioValue": 226
                                     }
                                   ]
                                 },
@@ -78091,7 +78657,7 @@
                                 },
                                 {
                                   "name": "xDist",
-                                  "ioValue": -197.5
+                                  "ioValue": -220
                                 },
                                 {
                                   "name": "yDist",
@@ -78099,8 +78665,8 @@
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 2658,
-                                  "currentEquation": "Flue_Z + 1593"
+                                  "ioValue": 2411,
+                                  "currentEquation": "Flue_Z + 1100"
                                 }
                               ]
                             }
@@ -78137,7 +78703,7 @@
                           "ioValues": [
                             {
                               "name": "makeDisjoint",
-                              "ioValue": false
+                              "ioValue": true
                             },
                             {
                               "name": "Shape 1",
@@ -78164,7 +78730,7 @@
                       ],
                       "allConnectors": [
                         {
-                          "ap2Name": "Shape 1",
+                          "ap2Name": "Shape4",
                           "ap1ID": "id-128323",
                           "ap2ID": "id-128506"
                         },
@@ -78174,12 +78740,12 @@
                           "ap2ID": "id-128506"
                         },
                         {
-                          "ap2Name": "Shape3",
+                          "ap2Name": "Shape 1",
                           "ap1ID": "id-128391",
                           "ap2ID": "id-128506"
                         },
                         {
-                          "ap2Name": "Shape4",
+                          "ap2Name": "Shape3",
                           "ap1ID": "id-128428",
                           "ap2ID": "id-128506"
                         },
@@ -78335,7 +78901,7 @@
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 1065,
+                                  "ioValue": 1311,
                                   "currentEquation": "Flue_Z"
                                 }
                               ]
@@ -78533,8 +79099,8 @@
                         },
                         {
                           "name": "Item Name",
-                          "ioValue": "HUUM thru-wall chimney kit (H3102), stainless, 115 mm flue: bare and insulated pipes and elbows, adapter, wall bracket, two wall plates and rain cap (its 1 m bare pipe is left over)",
-                          "currentEquation": "HUUM thru-wall chimney kit (H3102), stainless, 115 mm flue: bare and insulated pipes and elbows, adapter, wall bracket, two wall plates and rain cap (its 1 m bare pipe is left over)"
+                          "ioValue": "HUUM thru-wall chimney kit (H3102), stainless, 115 mm flue, cut as in Sauna-Trailer: 1 m bare pipe to 500 mm, 0.5 m insulated pipe to 230 mm. Also both elbows, adapter, 1 m insulated pipe, two wall plates, wall bracket and rain cap (its 0.25 m bare pipe is left over)",
+                          "currentEquation": "HUUM thru-wall chimney kit (H3102), stainless, 115 mm flue, cut as in Sauna-Trailer: 1 m bare pipe to 500 mm, 0.5 m insulated pipe to 230 mm. Also both elbows, adapter, 1 m insulated pipe, two wall plates, wall bracket and rain cap (its 0.25 m bare pipe is left over)"
                         },
                         {
                           "name": "Number Needed",
@@ -78551,7 +79117,7 @@
                         }
                       ],
                       "BOMitem": {
-                        "BOMitemName": "HUUM thru-wall chimney kit (H3102), stainless, 115 mm flue: bare and insulated pipes and elbows, adapter, wall bracket, two wall plates and rain cap (its 1 m bare pipe is left over)",
+                        "BOMitemName": "HUUM thru-wall chimney kit (H3102), stainless, 115 mm flue, cut as in Sauna-Trailer: 1 m bare pipe to 500 mm, 0.5 m insulated pipe to 230 mm. Also both elbows, adapter, 1 m insulated pipe, two wall plates, wall bracket and rain cap (its 0.25 m bare pipe is left over)",
                         "numberNeeded": 1,
                         "costUSD": 1396,
                         "source": "https://mysaunaworld.com/products/huum-thru-wall-chimney-kit"
@@ -78595,308 +79161,9 @@
                 {
                   "atomType": "Molecule",
                   "x": 0.7,
-                  "y": 0.7056,
-                  "uniqueID": "id-128681",
-                  "name": "Extra Insulated Pipe 0.25 m",
-                  "topLevel": false,
-                  "allAtoms": [
-                    {
-                      "atomType": "Output",
-                      "x": 0.98,
-                      "y": 0.5,
-                      "uniqueID": "id-128683",
-                      "ioValues": [
-                        {
-                          "name": "number or geometry",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        }
-                      ]
-                    },
-                    {
-                      "atomType": "GitHubMolecule",
-                      "x": 0.05,
-                      "y": 0.5,
-                      "uniqueID": "id-128692",
-                      "name": "Concentric_Circles",
-                      "ioValues": [
-                        {
-                          "name": "OD",
-                          "ioValue": 220
-                        },
-                        {
-                          "name": "ID",
-                          "ioValue": 115
-                        }
-                      ],
-                      "topLevel": false,
-                      "allAtoms": [
-                        {
-                          "atomType": "Output",
-                          "x": 0.98,
-                          "y": 0.5,
-                          "uniqueID": "id-128686",
-                          "ioValues": [
-                            {
-                              "name": "number or geometry",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            }
-                          ]
-                        },
-                        {
-                          "atomType": "Input",
-                          "x": 0.0187,
-                          "y": 0.1136,
-                          "uniqueID": "id-128687",
-                          "name": "OD",
-                          "type": "number",
-                          "options": []
-                        },
-                        {
-                          "atomType": "Input",
-                          "x": 0.0187,
-                          "y": 0.1818,
-                          "uniqueID": "id-128688",
-                          "name": "ID",
-                          "type": "number",
-                          "options": []
-                        },
-                        {
-                          "atomType": "Circle",
-                          "x": 0.4606,
-                          "y": 0.4257,
-                          "uniqueID": "id-128689",
-                          "ioValues": [
-                            {
-                              "name": "diameter",
-                              "ioValue": 220
-                            }
-                          ]
-                        },
-                        {
-                          "atomType": "Circle",
-                          "x": 0.4453,
-                          "y": 0.7264,
-                          "uniqueID": "id-128690",
-                          "ioValues": [
-                            {
-                              "name": "diameter",
-                              "ioValue": 115
-                            }
-                          ]
-                        },
-                        {
-                          "atomType": "Difference",
-                          "x": 0.6616,
-                          "y": 0.5507,
-                          "uniqueID": "id-128691",
-                          "ioValues": [
-                            {
-                              "name": "retain",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "remove",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            }
-                          ]
-                        }
-                      ],
-                      "allConnectors": [
-                        {
-                          "ap2Name": "diameter",
-                          "ap1ID": "id-128687",
-                          "ap2ID": "id-128689"
-                        },
-                        {
-                          "ap2Name": "diameter",
-                          "ap1ID": "id-128688",
-                          "ap2ID": "id-128690"
-                        },
-                        {
-                          "ap2Name": "retain",
-                          "ap1ID": "id-128689",
-                          "ap2ID": "id-128691"
-                        },
-                        {
-                          "ap2Name": "remove",
-                          "ap1ID": "id-128690",
-                          "ap2ID": "id-128691"
-                        },
-                        {
-                          "ap2Name": "number or geometry",
-                          "ap1ID": "id-128691",
-                          "ap2ID": "id-128686"
-                        }
-                      ],
-                      "parentRepo": {
-                        "owner": "BarbourSmith",
-                        "repoName": "Concentric_Circles",
-                        "privateRepo": false,
-                        "dateModified": "2026-09-11T21:25:46Z"
-                      },
-                      "lastReloadedFromGithubAt": 1798354606885,
-                      "unitsKey": "Unitless",
-                      "fileTypeVersion": 1,
-                      "scaleToProjectUnits": true
-                    },
-                    {
-                      "atomType": "Extrude",
-                      "x": 0.205,
-                      "y": 0.5,
-                      "uniqueID": "id-128708",
-                      "ioValues": [
-                        {
-                          "name": "geometry",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "height",
-                          "ioValue": 209
-                        }
-                      ]
-                    },
-                    {
-                      "atomType": "Rotate",
-                      "x": 0.36,
-                      "y": 0.5,
-                      "uniqueID": "id-128712",
-                      "ioValues": [
-                        {
-                          "name": "geometry",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "x-axis degrees",
-                          "ioValue": 0
-                        },
-                        {
-                          "name": "y-axis degrees",
-                          "ioValue": -90
-                        },
-                        {
-                          "name": "z-axis degrees",
-                          "ioValue": 0
-                        }
-                      ]
-                    },
-                    {
-                      "atomType": "Move",
-                      "x": 0.515,
-                      "y": 0.5,
-                      "uniqueID": "id-128718",
-                      "ioValues": [
-                        {
-                          "name": "geometry",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "xDist",
-                          "ioValue": 168.5
-                        },
-                        {
-                          "name": "yDist",
-                          "ioValue": 0
-                        },
-                        {
-                          "name": "zDist",
-                          "ioValue": 1065,
-                          "currentEquation": "Flue_Z"
-                        }
-                      ]
-                    },
-                    {
-                      "atomType": "Color",
-                      "x": 0.67,
-                      "y": 0.5,
-                      "uniqueID": "id-128724",
-                      "ioValues": [
-                        {
-                          "name": "geometry",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        }
-                      ],
-                      "selectedColor": "Custom",
-                      "customColor": "#c9cdd1",
-                      "material": "metal"
-                    },
-                    {
-                      "atomType": "Add-BOM-Tag",
-                      "x": 0.825,
-                      "y": 0.5,
-                      "uniqueID": "id-128727",
-                      "name": "Add BOM Tag",
-                      "ioValues": [
-                        {
-                          "name": "geometry",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "Item Name",
-                          "ioValue": "HUUM double-wall insulated pipe, 0.25 m (HK004-01), for the run through the bow wall",
-                          "currentEquation": "HUUM double-wall insulated pipe, 0.25 m (HK004-01), for the run through the bow wall"
-                        },
-                        {
-                          "name": "Number Needed",
-                          "ioValue": 1
-                        },
-                        {
-                          "name": "Cost (USD)",
-                          "ioValue": 119
-                        },
-                        {
-                          "name": "Source Link",
-                          "ioValue": "https://www.saunaplace.com/product/huum-double-wall-straight-pipe-0-25m/",
-                          "currentEquation": "https://www.saunaplace.com/product/huum-double-wall-straight-pipe-0-25m/"
-                        }
-                      ],
-                      "BOMitem": {
-                        "BOMitemName": "HUUM double-wall insulated pipe, 0.25 m (HK004-01), for the run through the bow wall",
-                        "numberNeeded": 1,
-                        "costUSD": 119,
-                        "source": "https://www.saunaplace.com/product/huum-double-wall-straight-pipe-0-25m/"
-                      }
-                    }
-                  ],
-                  "allConnectors": [
-                    {
-                      "ap2Name": "geometry",
-                      "ap1ID": "id-128692",
-                      "ap2ID": "id-128708"
-                    },
-                    {
-                      "ap2Name": "geometry",
-                      "ap1ID": "id-128708",
-                      "ap2ID": "id-128712"
-                    },
-                    {
-                      "ap2Name": "geometry",
-                      "ap1ID": "id-128712",
-                      "ap2ID": "id-128718"
-                    },
-                    {
-                      "ap2Name": "geometry",
-                      "ap1ID": "id-128718",
-                      "ap2ID": "id-128724"
-                    },
-                    {
-                      "ap2Name": "geometry",
-                      "ap1ID": "id-128724",
-                      "ap2ID": "id-128727"
-                    },
-                    {
-                      "ap2Name": "number or geometry",
-                      "ap1ID": "id-128727",
-                      "ap2ID": "id-128683"
-                    }
-                  ],
-                  "fileTypeVersion": 1
-                },
-                {
-                  "atomType": "Molecule",
-                  "x": 0.7,
                   "y": 0.8889,
                   "uniqueID": "id-128734",
-                  "name": "Wall Brackets",
+                  "name": "Wall Bracket",
                   "topLevel": false,
                   "allAtoms": [
                     {
@@ -78914,9 +79181,9 @@
                     {
                       "atomType": "Molecule",
                       "x": 0.05,
-                      "y": 0.4896,
+                      "y": 0.5,
                       "uniqueID": "id-128738",
-                      "name": "Wall Bracket",
+                      "name": "Bracket",
                       "topLevel": false,
                       "allAtoms": [
                         {
@@ -78944,7 +79211,7 @@
                             },
                             {
                               "name": "ID",
-                              "ioValue": 220
+                              "ioValue": 225
                             }
                           ],
                           "topLevel": false,
@@ -78999,7 +79266,7 @@
                               "ioValues": [
                                 {
                                   "name": "diameter",
-                                  "ioValue": 220
+                                  "ioValue": 225
                                 }
                               ]
                             },
@@ -79070,7 +79337,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": -197.5
+                              "ioValue": -220
                             },
                             {
                               "name": "yDist",
@@ -79150,7 +79417,7 @@
                               "ioValues": [
                                 {
                                   "name": "x length",
-                                  "ioValue": 190
+                                  "ioValue": 212.5
                                 },
                                 {
                                   "name": "y length",
@@ -79171,7 +79438,7 @@
                                 },
                                 {
                                   "name": "xDist",
-                                  "ioValue": -105
+                                  "ioValue": -116.25
                                 },
                                 {
                                   "name": "yDist",
@@ -79195,7 +79462,7 @@
                                 },
                                 {
                                   "name": "xDist",
-                                  "ioValue": -105
+                                  "ioValue": -116.25
                                 },
                                 {
                                   "name": "yDist",
@@ -79340,32 +79607,8 @@
                     },
                     {
                       "atomType": "Move",
-                      "x": 0.236,
-                      "y": 0.3896,
-                      "uniqueID": "id-128818",
-                      "ioValues": [
-                        {
-                          "name": "geometry",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "xDist",
-                          "ioValue": 0
-                        },
-                        {
-                          "name": "yDist",
-                          "ioValue": 0
-                        },
-                        {
-                          "name": "zDist",
-                          "ioValue": 1420
-                        }
-                      ]
-                    },
-                    {
-                      "atomType": "Move",
-                      "x": 0.236,
-                      "y": 0.5896,
+                      "x": 0.36,
+                      "y": 0.5,
                       "uniqueID": "id-128824",
                       "ioValues": [
                         {
@@ -79387,69 +79630,8 @@
                       ]
                     },
                     {
-                      "atomType": "Add-BOM-Tag",
-                      "x": 0.422,
-                      "y": 0.534,
-                      "uniqueID": "id-128830",
-                      "name": "Add BOM Tag",
-                      "ioValues": [
-                        {
-                          "name": "geometry",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "Item Name",
-                          "ioValue": "HUUM adjustable chimney wall bracket, 50-150 mm (HK011), for the upper support; the lower one comes in the kit",
-                          "currentEquation": "HUUM adjustable chimney wall bracket, 50-150 mm (HK011), for the upper support; the lower one comes in the kit"
-                        },
-                        {
-                          "name": "Number Needed",
-                          "ioValue": 1
-                        },
-                        {
-                          "name": "Cost (USD)",
-                          "ioValue": 165
-                        },
-                        {
-                          "name": "Source Link",
-                          "ioValue": "https://wcsaunas.com/products/huum-hk011-adjustable-wall-bracket-50-150mm",
-                          "currentEquation": "https://wcsaunas.com/products/huum-hk011-adjustable-wall-bracket-50-150mm"
-                        }
-                      ],
-                      "BOMitem": {
-                        "BOMitemName": "HUUM adjustable chimney wall bracket, 50-150 mm (HK011), for the upper support; the lower one comes in the kit",
-                        "numberNeeded": 1,
-                        "costUSD": 165,
-                        "source": "https://wcsaunas.com/products/huum-hk011-adjustable-wall-bracket-50-150mm"
-                      }
-                    },
-                    {
-                      "atomType": "Assembly",
-                      "x": 0.608,
-                      "y": 0.5,
-                      "uniqueID": "id-128837",
-                      "ioValues": [
-                        {
-                          "name": "makeDisjoint",
-                          "ioValue": false
-                        },
-                        {
-                          "name": "Shape 1",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "Shape2",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "Shape3",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        }
-                      ]
-                    },
-                    {
                       "atomType": "Color",
-                      "x": 0.794,
+                      "x": 0.67,
                       "y": 0.5,
                       "uniqueID": "id-128843",
                       "ioValues": [
@@ -79467,31 +79649,11 @@
                     {
                       "ap2Name": "geometry",
                       "ap1ID": "id-128738",
-                      "ap2ID": "id-128818"
-                    },
-                    {
-                      "ap2Name": "geometry",
-                      "ap1ID": "id-128738",
                       "ap2ID": "id-128824"
-                    },
-                    {
-                      "ap2Name": "Shape 1",
-                      "ap1ID": "id-128818",
-                      "ap2ID": "id-128837"
                     },
                     {
                       "ap2Name": "geometry",
                       "ap1ID": "id-128824",
-                      "ap2ID": "id-128830"
-                    },
-                    {
-                      "ap2Name": "Shape2",
-                      "ap1ID": "id-128830",
-                      "ap2ID": "id-128837"
-                    },
-                    {
-                      "ap2Name": "geometry",
-                      "ap1ID": "id-128837",
                       "ap2ID": "id-128843"
                     },
                     {
@@ -79504,8 +79666,8 @@
                 },
                 {
                   "atomType": "Molecule",
-                  "x": 0.6111,
-                  "y": 0.2778,
+                  "x": 0.7,
+                  "y": 0.5222,
                   "uniqueID": "id-128846",
                   "name": "Wall Packing",
                   "topLevel": false,
@@ -79626,7 +79788,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 1065,
+                          "ioValue": 1311,
                           "currentEquation": "Flue_Z"
                         }
                       ]
@@ -79730,7 +79892,7 @@
                 {
                   "atomType": "Molecule",
                   "x": 0.7,
-                  "y": 0.4,
+                  "y": 0.2167,
                   "uniqueID": "id-128887",
                   "name": "Outside Seal",
                   "topLevel": false,
@@ -79954,7 +80116,7 @@
                             },
                             {
                               "name": "zDist",
-                              "ioValue": 1065,
+                              "ioValue": 1311,
                               "currentEquation": "Flue_Z"
                             }
                           ]
@@ -80230,7 +80392,7 @@
                             },
                             {
                               "name": "zDist",
-                              "ioValue": 1342,
+                              "ioValue": 1588,
                               "currentEquation": "Flue_Z + 277"
                             }
                           ]
@@ -80366,7 +80528,7 @@
                 {
                   "atomType": "Molecule",
                   "x": 0.7,
-                  "y": 0.5222,
+                  "y": 0.7056,
                   "uniqueID": "id-129001",
                   "name": "Wall Heat Shield",
                   "topLevel": false,
@@ -80447,8 +80609,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 50,
-                              "currentEquation": "Flue_Z - 1015"
+                              "ioValue": 50
                             },
                             {
                               "name": "zDist",
@@ -80532,7 +80693,8 @@
                             },
                             {
                               "name": "zDist",
-                              "ioValue": 1015
+                              "ioValue": 1261,
+                              "currentEquation": "Flue_Z - 50"
                             }
                           ]
                         },
@@ -80549,8 +80711,8 @@
                             },
                             {
                               "name": "Item Name",
-                              "ioValue": "304 stainless sheet, 20 ga, 36 x 48 in: cut to 914 x 1030 mm for the bow wall heat shield; the chimney's sealing ring comes from the offcut",
-                              "currentEquation": "304 stainless sheet, 20 ga, 36 x 48 in: cut to 914 x 1030 mm for the bow wall heat shield; the chimney's sealing ring comes from the offcut"
+                              "ioValue": "304 stainless sheet, 20 ga, 36 x 48 in: cut to 914 x 1030 mm for the bow wall heat shield; the chimney's sealing ring comes from the offcut, in two halves",
+                              "currentEquation": "304 stainless sheet, 20 ga, 36 x 48 in: cut to 914 x 1030 mm for the bow wall heat shield; the chimney's sealing ring comes from the offcut, in two halves"
                             },
                             {
                               "name": "Number Needed",
@@ -80567,7 +80729,7 @@
                             }
                           ],
                           "BOMitem": {
-                            "BOMitemName": "304 stainless sheet, 20 ga, 36 x 48 in: cut to 914 x 1030 mm for the bow wall heat shield; the chimney's sealing ring comes from the offcut",
+                            "BOMitemName": "304 stainless sheet, 20 ga, 36 x 48 in: cut to 914 x 1030 mm for the bow wall heat shield; the chimney's sealing ring comes from the offcut, in two halves",
                             "numberNeeded": 1,
                             "costUSD": 296.99,
                             "source": "https://www.zoro.com/zoro-select-stainless-sheet-ssh3040384-36x48/i/G615771026/"
@@ -81227,7 +81389,8 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 540
+                          "ioValue": 786,
+                          "currentEquation": "Flue_Z - 525"
                         }
                       ]
                     },
@@ -81251,7 +81414,8 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 540
+                          "ioValue": 786,
+                          "currentEquation": "Flue_Z - 525"
                         }
                       ]
                     },
@@ -81388,10 +81552,6 @@
                     {
                       "name": "Shape6",
                       "ioValue": "__GEOMETRY_INPUT__"
-                    },
-                    {
-                      "name": "Shape7",
-                      "ioValue": "__GEOMETRY_INPUT__"
                     }
                   ]
                 }
@@ -81400,11 +81560,6 @@
                 {
                   "ap2Name": "Shape 1",
                   "ap1ID": "id-128187",
-                  "ap2ID": "id-40293"
-                },
-                {
-                  "ap2Name": "Shape2",
-                  "ap1ID": "id-128681",
                   "ap2ID": "id-40293"
                 },
                 {
@@ -83078,7 +83233,7 @@
                         },
                         {
                           "name": "yDist",
-                          "ioValue": 1065,
+                          "ioValue": 1311,
                           "currentEquation": "Flue_Z"
                         },
                         {
@@ -83368,7 +83523,7 @@
                     {
                       "atomType": "Molecule",
                       "x": 0.53,
-                      "y": 0.5,
+                      "y": 0.6833,
                       "uniqueID": "id-129199",
                       "name": "Studs",
                       "topLevel": false,
@@ -83586,7 +83741,7 @@
                     {
                       "atomType": "Molecule",
                       "x": 0.53,
-                      "y": 0.6833,
+                      "y": 0.3167,
                       "uniqueID": "id-129239",
                       "name": "Window Headers and Sills",
                       "topLevel": false,
@@ -83804,7 +83959,7 @@
                     {
                       "atomType": "Molecule",
                       "x": 0.53,
-                      "y": 0.3167,
+                      "y": 0.5,
                       "uniqueID": "id-129279",
                       "name": "Flue Framing",
                       "topLevel": false,
@@ -83854,7 +84009,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 1297,
+                              "ioValue": 1543,
                               "currentEquation": "Flue_Z + 232"
                             },
                             {
@@ -83879,7 +84034,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 833,
+                              "ioValue": 1079,
                               "currentEquation": "Flue_Z - 232"
                             },
                             {
@@ -83920,7 +84075,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 1065,
+                              "ioValue": 1311,
                               "currentEquation": "Flue_Z"
                             },
                             {
@@ -83945,7 +84100,7 @@
                             },
                             {
                               "name": "yDist",
-                              "ioValue": 1065,
+                              "ioValue": 1311,
                               "currentEquation": "Flue_Z"
                             },
                             {
@@ -84037,82 +84192,6 @@
                       "fileTypeVersion": 1
                     },
                     {
-                      "atomType": "Molecule",
-                      "x": 0.53,
-                      "y": 0.8667,
-                      "uniqueID": "id-129323",
-                      "name": "Bracket Blocking",
-                      "topLevel": false,
-                      "allAtoms": [
-                        {
-                          "atomType": "Output",
-                          "x": 0.98,
-                          "y": 0.5,
-                          "uniqueID": "id-129325",
-                          "ioValues": [
-                            {
-                              "name": "number or geometry",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            }
-                          ]
-                        },
-                        {
-                          "atomType": "Rectangle",
-                          "x": 0.05,
-                          "y": 0.5,
-                          "uniqueID": "id-129327",
-                          "ioValues": [
-                            {
-                              "name": "x length",
-                              "ioValue": 792,
-                              "currentEquation": "2 * (Bow_Window_Y - 304)"
-                            },
-                            {
-                              "name": "y length",
-                              "ioValue": 64
-                            }
-                          ]
-                        },
-                        {
-                          "atomType": "Move",
-                          "x": 0.515,
-                          "y": 0.5,
-                          "uniqueID": "id-129331",
-                          "ioValues": [
-                            {
-                              "name": "geometry",
-                              "ioValue": "__GEOMETRY_INPUT__"
-                            },
-                            {
-                              "name": "xDist",
-                              "ioValue": 0
-                            },
-                            {
-                              "name": "yDist",
-                              "ioValue": 1447.5
-                            },
-                            {
-                              "name": "zDist",
-                              "ioValue": 0
-                            }
-                          ]
-                        }
-                      ],
-                      "allConnectors": [
-                        {
-                          "ap2Name": "geometry",
-                          "ap1ID": "id-129327",
-                          "ap2ID": "id-129331"
-                        },
-                        {
-                          "ap2Name": "number or geometry",
-                          "ap1ID": "id-129331",
-                          "ap2ID": "id-129325"
-                        }
-                      ],
-                      "fileTypeVersion": 1
-                    },
-                    {
                       "atomType": "Output",
                       "x": 0.98,
                       "y": 0.5,
@@ -84149,10 +84228,6 @@
                         {
                           "name": "Shape4",
                           "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "Shape5",
-                          "ioValue": "__GEOMETRY_INPUT__"
                         }
                       ]
                     }
@@ -84171,11 +84246,6 @@
                     {
                       "ap2Name": "Shape3",
                       "ap1ID": "id-129279",
-                      "ap2ID": "id-39303"
-                    },
-                    {
-                      "ap2Name": "Shape4",
-                      "ap1ID": "id-129323",
                       "ap2ID": "id-39303"
                     },
                     {
@@ -115452,6 +115522,11 @@
         {
           "ap2Name": "Shape 1",
           "ap1ID": "id-37461",
+          "ap2ID": "id-129704"
+        },
+        {
+          "ap2Name": "Shape 1",
+          "ap1ID": "id-37461",
           "ap2ID": "id-38187"
         },
         {
@@ -115480,9 +115555,19 @@
           "ap2ID": "id-38096"
         },
         {
+          "ap2Name": "Shape 1",
+          "ap1ID": "id-37942",
+          "ap2ID": "id-129712"
+        },
+        {
           "ap2Name": "Shape3",
           "ap1ID": "id-37942",
           "ap2ID": "id-38187"
+        },
+        {
+          "ap2Name": "Shape2",
+          "ap1ID": "id-38096",
+          "ap2ID": "id-129712"
         },
         {
           "ap2Name": "Shape4",
@@ -115493,6 +115578,16 @@
           "ap2Name": "number or geometry",
           "ap1ID": "id-38187",
           "ap2ID": "id-37459"
+        },
+        {
+          "ap2Name": "Shape2",
+          "ap1ID": "id-38195",
+          "ap2ID": "id-129704"
+        },
+        {
+          "ap2Name": "Shape3",
+          "ap1ID": "id-38195",
+          "ap2ID": "id-129712"
         },
         {
           "ap2Name": "Shape8",
@@ -115508,6 +115603,16 @@
           "ap2Name": "Shape6",
           "ap1ID": "id-39819",
           "ap2ID": "id-38187"
+        },
+        {
+          "ap2Name": "Shape3",
+          "ap1ID": "id-39957",
+          "ap2ID": "id-129704"
+        },
+        {
+          "ap2Name": "Shape4",
+          "ap1ID": "id-39957",
+          "ap2ID": "id-129712"
         },
         {
           "ap2Name": "Shape7",
@@ -115538,6 +115643,16 @@
           "ap2Name": "Shape13",
           "ap1ID": "id-42427",
           "ap2ID": "id-38187"
+        },
+        {
+          "ap2Name": "Shape4",
+          "ap1ID": "id-43455",
+          "ap2ID": "id-129704"
+        },
+        {
+          "ap2Name": "Shape5",
+          "ap1ID": "id-43455",
+          "ap2ID": "id-129712"
         },
         {
           "ap2Name": "Shape14",
