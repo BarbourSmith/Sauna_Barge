@@ -69464,6 +69464,14 @@
               "global": true
             },
             {
+              "atomType": "Constant",
+              "x": 0.05,
+              "y": 0.85,
+              "uniqueID": "id-129767",
+              "name": "Air_Gap",
+              "value": 12.7
+            },
+            {
               "atomType": "Output",
               "x": 0.98,
               "y": 0.5,
@@ -69493,15 +69501,18 @@
               "ioValues": [
                 {
                   "name": "X_Length",
-                  "ioValue": 2148
+                  "ioValue": 2173.4,
+                  "currentEquation": "2148 + 2*Air_Gap"
                 },
                 {
                   "name": "Y_Length",
-                  "ioValue": 4180
+                  "ioValue": 4205.4,
+                  "currentEquation": "4180 + 2*Air_Gap"
                 },
                 {
                   "name": "Radius",
-                  "ioValue": 454.8
+                  "ioValue": 467.5,
+                  "currentEquation": "454.8 + Air_Gap"
                 }
               ],
               "topLevel": false,
@@ -69550,15 +69561,15 @@
                   "ioValues": [
                     {
                       "name": "width",
-                      "ioValue": 2148
+                      "ioValue": 2173.4
                     },
                     {
                       "name": "height",
-                      "ioValue": 4180
+                      "ioValue": 4205.4
                     },
                     {
                       "name": "cornerRadius",
-                      "ioValue": 454.8
+                      "ioValue": 467.5
                     }
                   ],
                   "interpreterVersion": 1,
@@ -69608,15 +69619,18 @@
               "ioValues": [
                 {
                   "name": "X_Length",
-                  "ioValue": 2046.4
+                  "ioValue": 2071.8,
+                  "currentEquation": "2046.4 + 2*Air_Gap"
                 },
                 {
                   "name": "Y_Length",
-                  "ioValue": 4078.4
+                  "ioValue": 4103.8,
+                  "currentEquation": "4078.4 + 2*Air_Gap"
                 },
                 {
                   "name": "Radius",
-                  "ioValue": 404
+                  "ioValue": 416.7,
+                  "currentEquation": "404 + Air_Gap"
                 }
               ],
               "topLevel": false,
@@ -69665,15 +69679,15 @@
                   "ioValues": [
                     {
                       "name": "width",
-                      "ioValue": 2046.4
+                      "ioValue": 2071.8
                     },
                     {
                       "name": "height",
-                      "ioValue": 4078.4
+                      "ioValue": 4103.8
                     },
                     {
                       "name": "cornerRadius",
-                      "ioValue": 404
+                      "ioValue": 416.7
                     }
                   ],
                   "interpreterVersion": 1,
