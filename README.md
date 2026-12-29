@@ -60,6 +60,25 @@ Wooden railings for both sides of the aft deck, cut from 18 mm exterior or marin
 
 ### Barge Sauna
 
+### Wall Insulation
+
+## Foam in the walls and roof
+
+Foil-faced polyiso boards, such as Johns Manville AP Foil-Faced: foil on both sides, rated to 250 °F. Don't swap in XPS here. The foam behind the cedar gets nearly as hot as the room, and XPS is only rated to 165 °F. (The floor stays cooler, so it keeps its XPS.)
+
+### Boards
+
+- **Sides and roof:** eight 2 in sheets, 4 x 8 ft, ripped into 562 mm strips, two per sheet. In each of the six bays, one full 8 ft strip per side runs up the wall, around the rounded corner and 89 mm onto the roof. A 1061 mm piece fills the middle; one strip makes two of them.
+- **End walls and the wall between the rooms:** four 1 in sheets. Their frame is 36 mm deep, so a 1-1/2 in (38 mm) board does not fit. Set the 1 in board against the outside boards (in the wall between the rooms, against the dressing room side). That leaves a 10 mm air gap behind the cedar on the warm side. With the shiny foil facing the gap, this insulates about as well as filling the frame.
+
+### Fitting
+
+- **Rounded corners:** the boards don't bend. Cut nine V grooves of 10 degrees, 79 mm apart, into the inside face, down to the foil on the outside, and fold the board on that foil.
+- Put the shiny side toward the room.
+- Tape every joint, groove and cut edge on the room side with aluminum foil tape rated to at least 250 °F. The taped foil is the vapor barrier.
+- Keep the boards out of the framed opening around the chimney, which is packed with stone wool.
+- Polyiso burns, so cover all of it with the cedar.
+
 ### Sauna Stove
 
 ### Chimney

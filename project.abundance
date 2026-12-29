@@ -69412,6 +69412,58 @@
           "topLevel": false,
           "allAtoms": [
             {
+              "atomType": "Add-BOM-Tag",
+              "x": 0.94,
+              "y": 0.35,
+              "uniqueID": "id-129723",
+              "name": "Add BOM Tag",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Item Name",
+                  "ioValue": "2 in foil-faced polyiso rigid foam board (e.g. Johns Manville AP Foil-Faced, R-13, rated to 250 F), 4 x 8 ft",
+                  "currentEquation": "2 in foil-faced polyiso rigid foam board (e.g. Johns Manville AP Foil-Faced, R-13, rated to 250 F), 4 x 8 ft"
+                },
+                {
+                  "name": "Number Needed",
+                  "ioValue": 8
+                },
+                {
+                  "name": "Cost (USD)",
+                  "ioValue": 447.84
+                },
+                {
+                  "name": "Source Link",
+                  "ioValue": "https://www.lowes.com/pd/Johns-Manville-Common-2-in-x-4-ft-x-8-ft-Actual-2-in-x-4-ft-x-8-ft-AP-Foil-1-R-13-Faced-Polyisocyanurate-Foam-Board-Insulation/3851107",
+                  "currentEquation": "https://www.lowes.com/pd/Johns-Manville-Common-2-in-x-4-ft-x-8-ft-Actual-2-in-x-4-ft-x-8-ft-AP-Foil-1-R-13-Faced-Polyisocyanurate-Foam-Board-Insulation/3851107"
+                }
+              ],
+              "BOMitem": {
+                "BOMitemName": "2 in foil-faced polyiso rigid foam board (e.g. Johns Manville AP Foil-Faced, R-13, rated to 250 F), 4 x 8 ft",
+                "numberNeeded": 8,
+                "costUSD": 447.84,
+                "source": "https://www.lowes.com/pd/Johns-Manville-Common-2-in-x-4-ft-x-8-ft-Actual-2-in-x-4-ft-x-8-ft-AP-Foil-1-R-13-Faced-Polyisocyanurate-Foam-Board-Insulation/3851107"
+              }
+            },
+            {
+              "atomType": "Readme",
+              "x": 0.9,
+              "y": 0.85,
+              "uniqueID": "id-129730",
+              "name": "README",
+              "ioValues": [
+                {
+                  "name": "value",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "readMeText": "## Foam in the walls and roof\n\nFoil-faced polyiso boards, such as Johns Manville AP Foil-Faced: foil on both sides, rated to 250 °F. Don't swap in XPS here. The foam behind the cedar gets nearly as hot as the room, and XPS is only rated to 165 °F. (The floor stays cooler, so it keeps its XPS.)\n\n### Boards\n\n- **Sides and roof:** eight 2 in sheets, 4 x 8 ft, ripped into 562 mm strips, two per sheet. In each of the six bays, one full 8 ft strip per side runs up the wall, around the rounded corner and 89 mm onto the roof. A 1061 mm piece fills the middle; one strip makes two of them.\n- **End walls and the wall between the rooms:** four 1 in sheets. Their frame is 36 mm deep, so a 1-1/2 in (38 mm) board does not fit. Set the 1 in board against the outside boards (in the wall between the rooms, against the dressing room side). That leaves a 10 mm air gap behind the cedar on the warm side. With the shiny foil facing the gap, this insulates about as well as filling the frame.\n\n### Fitting\n\n- **Rounded corners:** the boards don't bend. Cut nine V grooves of 10 degrees, 79 mm apart, into the inside face, down to the foil on the outside, and fold the board on that foil.\n- Put the shiny side toward the room.\n- Tape every joint, groove and cut edge on the room side with aluminum foil tape rated to at least 250 °F. The taped foil is the vapor barrier.\n- Keep the boards out of the framed opening around the chimney, which is packed with stone wool.\n- Polyiso burns, so cover all of it with the cedar.",
+              "global": true
+            },
+            {
               "atomType": "Output",
               "x": 0.98,
               "y": 0.5,
@@ -70168,10 +70220,17 @@
                   "ioValue": "__GEOMETRY_INPUT__"
                 }
               ],
-              "selectedColor": "White"
+              "selectedColor": "Custom",
+              "customColor": "#d5dade",
+              "material": "metal"
             }
           ],
           "allConnectors": [
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-129723",
+              "ap2ID": "id-37944"
+            },
             {
               "ap2Name": "remove",
               "ap1ID": "id-37946",
@@ -70233,9 +70292,9 @@
               "ap2ID": "id-38093"
             },
             {
-              "ap2Name": "number or geometry",
+              "ap2Name": "geometry",
               "ap1ID": "id-38093",
-              "ap2ID": "id-37944"
+              "ap2ID": "id-129723"
             }
           ],
           "fileTypeVersion": 1
@@ -84388,6 +84447,43 @@
                   "topLevel": false,
                   "allAtoms": [
                     {
+                      "atomType": "Add-BOM-Tag",
+                      "x": 0.78,
+                      "y": 0.65,
+                      "uniqueID": "id-129732",
+                      "name": "Add BOM Tag",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Item Name",
+                          "ioValue": "1 in foil-faced polyiso rigid foam board (e.g. Johns Manville AP Foil-Faced, R-6, rated to 250 F), 4 x 8 ft",
+                          "currentEquation": "1 in foil-faced polyiso rigid foam board (e.g. Johns Manville AP Foil-Faced, R-6, rated to 250 F), 4 x 8 ft"
+                        },
+                        {
+                          "name": "Number Needed",
+                          "ioValue": 1
+                        },
+                        {
+                          "name": "Cost (USD)",
+                          "ioValue": 33.98
+                        },
+                        {
+                          "name": "Source Link",
+                          "ioValue": "https://www.lowes.com/pd/Johns-Manville-R-6-1-in-x-4-ft-x-8-ft-AP-Foil-Faced-Polyisocyanurate-Foam-Board-Insulation/5013061199",
+                          "currentEquation": "https://www.lowes.com/pd/Johns-Manville-R-6-1-in-x-4-ft-x-8-ft-AP-Foil-Faced-Polyisocyanurate-Foam-Board-Insulation/5013061199"
+                        }
+                      ],
+                      "BOMitem": {
+                        "BOMitemName": "1 in foil-faced polyiso rigid foam board (e.g. Johns Manville AP Foil-Faced, R-6, rated to 250 F), 4 x 8 ft",
+                        "numberNeeded": 1,
+                        "costUSD": 33.98,
+                        "source": "https://www.lowes.com/pd/Johns-Manville-R-6-1-in-x-4-ft-x-8-ft-AP-Foil-Faced-Polyisocyanurate-Foam-Board-Insulation/5013061199"
+                      }
+                    },
+                    {
                       "atomType": "Output",
                       "x": 0.98,
                       "y": 0.5,
@@ -84523,7 +84619,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 36
+                          "ioValue": 25.4
                         }
                       ]
                     },
@@ -84538,7 +84634,9 @@
                           "ioValue": "__GEOMETRY_INPUT__"
                         }
                       ],
-                      "selectedColor": "White"
+                      "selectedColor": "Custom",
+                      "customColor": "#d5dade",
+                      "material": "metal"
                     },
                     {
                       "atomType": "Assembly",
@@ -84566,6 +84664,11 @@
                     }
                   ],
                   "allConnectors": [
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-129732",
+                      "ap2ID": "id-39377"
+                    },
                     {
                       "ap2Name": "geometry2",
                       "ap1ID": "id-39340",
@@ -84622,9 +84725,9 @@
                       "ap2ID": "id-39374"
                     },
                     {
-                      "ap2Name": "Shape2",
+                      "ap2Name": "geometry",
                       "ap1ID": "id-39374",
-                      "ap2ID": "id-39377"
+                      "ap2ID": "id-129732"
                     },
                     {
                       "ap2Name": "number or geometry",
@@ -85665,6 +85768,67 @@
                   "topLevel": false,
                   "allAtoms": [
                     {
+                      "atomType": "Move",
+                      "x": 0.62,
+                      "y": 0.8,
+                      "uniqueID": "id-129739",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 10.600000000000001
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Add-BOM-Tag",
+                      "x": 0.78,
+                      "y": 0.65,
+                      "uniqueID": "id-129745",
+                      "name": "Add BOM Tag",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Item Name",
+                          "ioValue": "1 in foil-faced polyiso rigid foam board (e.g. Johns Manville AP Foil-Faced, R-6, rated to 250 F), 4 x 8 ft",
+                          "currentEquation": "1 in foil-faced polyiso rigid foam board (e.g. Johns Manville AP Foil-Faced, R-6, rated to 250 F), 4 x 8 ft"
+                        },
+                        {
+                          "name": "Number Needed",
+                          "ioValue": 1
+                        },
+                        {
+                          "name": "Cost (USD)",
+                          "ioValue": 33.98
+                        },
+                        {
+                          "name": "Source Link",
+                          "ioValue": "https://www.lowes.com/pd/Johns-Manville-R-6-1-in-x-4-ft-x-8-ft-AP-Foil-Faced-Polyisocyanurate-Foam-Board-Insulation/5013061199",
+                          "currentEquation": "https://www.lowes.com/pd/Johns-Manville-R-6-1-in-x-4-ft-x-8-ft-AP-Foil-Faced-Polyisocyanurate-Foam-Board-Insulation/5013061199"
+                        }
+                      ],
+                      "BOMitem": {
+                        "BOMitemName": "1 in foil-faced polyiso rigid foam board (e.g. Johns Manville AP Foil-Faced, R-6, rated to 250 F), 4 x 8 ft",
+                        "numberNeeded": 1,
+                        "costUSD": 33.98,
+                        "source": "https://www.lowes.com/pd/Johns-Manville-R-6-1-in-x-4-ft-x-8-ft-AP-Foil-Faced-Polyisocyanurate-Foam-Board-Insulation/5013061199"
+                      }
+                    },
+                    {
                       "atomType": "Output",
                       "x": 0.98,
                       "y": 0.5,
@@ -85800,7 +85964,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 36
+                          "ioValue": 25.4
                         }
                       ]
                     },
@@ -85815,7 +85979,9 @@
                           "ioValue": "__GEOMETRY_INPUT__"
                         }
                       ],
-                      "selectedColor": "White"
+                      "selectedColor": "Custom",
+                      "customColor": "#d5dade",
+                      "material": "metal"
                     },
                     {
                       "atomType": "Assembly",
@@ -85843,6 +86009,16 @@
                     }
                   ],
                   "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-129739",
+                      "ap2ID": "id-39582"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-129745",
+                      "ap2ID": "id-39585"
+                    },
                     {
                       "ap2Name": "geometry2",
                       "ap1ID": "id-39548",
@@ -85896,12 +86072,12 @@
                     {
                       "ap2Name": "geometry",
                       "ap1ID": "id-39578",
-                      "ap2ID": "id-39582"
+                      "ap2ID": "id-129739"
                     },
                     {
-                      "ap2Name": "Shape2",
+                      "ap2Name": "geometry",
                       "ap1ID": "id-39582",
-                      "ap2ID": "id-39585"
+                      "ap2ID": "id-129745"
                     },
                     {
                       "ap2Name": "number or geometry",
@@ -86787,6 +86963,67 @@
                   "topLevel": false,
                   "allAtoms": [
                     {
+                      "atomType": "Move",
+                      "x": 0.62,
+                      "y": 0.8,
+                      "uniqueID": "id-129752",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 10.600000000000001
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Add-BOM-Tag",
+                      "x": 0.78,
+                      "y": 0.65,
+                      "uniqueID": "id-129758",
+                      "name": "Add BOM Tag",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Item Name",
+                          "ioValue": "1 in foil-faced polyiso rigid foam board (e.g. Johns Manville AP Foil-Faced, R-6, rated to 250 F), 4 x 8 ft",
+                          "currentEquation": "1 in foil-faced polyiso rigid foam board (e.g. Johns Manville AP Foil-Faced, R-6, rated to 250 F), 4 x 8 ft"
+                        },
+                        {
+                          "name": "Number Needed",
+                          "ioValue": 2
+                        },
+                        {
+                          "name": "Cost (USD)",
+                          "ioValue": 67.96
+                        },
+                        {
+                          "name": "Source Link",
+                          "ioValue": "https://www.lowes.com/pd/Johns-Manville-R-6-1-in-x-4-ft-x-8-ft-AP-Foil-Faced-Polyisocyanurate-Foam-Board-Insulation/5013061199",
+                          "currentEquation": "https://www.lowes.com/pd/Johns-Manville-R-6-1-in-x-4-ft-x-8-ft-AP-Foil-Faced-Polyisocyanurate-Foam-Board-Insulation/5013061199"
+                        }
+                      ],
+                      "BOMitem": {
+                        "BOMitemName": "1 in foil-faced polyiso rigid foam board (e.g. Johns Manville AP Foil-Faced, R-6, rated to 250 F), 4 x 8 ft",
+                        "numberNeeded": 2,
+                        "costUSD": 67.96,
+                        "source": "https://www.lowes.com/pd/Johns-Manville-R-6-1-in-x-4-ft-x-8-ft-AP-Foil-Faced-Polyisocyanurate-Foam-Board-Insulation/5013061199"
+                      }
+                    },
+                    {
                       "atomType": "Output",
                       "x": 0.98,
                       "y": 0.5,
@@ -86922,7 +87159,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 36
+                          "ioValue": 25.4
                         }
                       ]
                     },
@@ -86937,7 +87174,9 @@
                           "ioValue": "__GEOMETRY_INPUT__"
                         }
                       ],
-                      "selectedColor": "White"
+                      "selectedColor": "Custom",
+                      "customColor": "#d5dade",
+                      "material": "metal"
                     },
                     {
                       "atomType": "Assembly",
@@ -86965,6 +87204,16 @@
                     }
                   ],
                   "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-129752",
+                      "ap2ID": "id-39778"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-129758",
+                      "ap2ID": "id-39781"
+                    },
                     {
                       "ap2Name": "geometry2",
                       "ap1ID": "id-39744",
@@ -87018,12 +87267,12 @@
                     {
                       "ap2Name": "geometry",
                       "ap1ID": "id-39774",
-                      "ap2ID": "id-39778"
+                      "ap2ID": "id-129752"
                     },
                     {
-                      "ap2Name": "Shape2",
+                      "ap2Name": "geometry",
                       "ap1ID": "id-39778",
-                      "ap2ID": "id-39781"
+                      "ap2ID": "id-129758"
                     },
                     {
                       "ap2Name": "number or geometry",

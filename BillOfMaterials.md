@@ -76,12 +76,14 @@
 |5/16 x 1-1/4 in fender washer, 18-8 stainless|24|$6.48|https://www.boltdepot.com/Product-Details.aspx?product=7677|
 |Sea-Dog 205142-1 butt hinge, 316 stainless, 2 x 2 in|6|$115.32|https://www.fisheriessupply.com/sea-dog-line-butt-hinge-205140-2/205142-1|
 |Rockwool Safe'n'Sound stone wool batts, 3 in thick (one pack; the 330 x 400 mm opening around the flue needs only a short piece)|1|$80.00|https://www.homedepot.com/p/202531875|
+|2 in foil-faced polyiso rigid foam board (e.g. Johns Manville AP Foil-Faced, R-13, rated to 250 F), 4 x 8 ft|8|$447.84|https://www.lowes.com/pd/Johns-Manville-Common-2-in-x-4-ft-x-8-ft-Actual-2-in-x-4-ft-x-8-ft-AP-Foil-1-R-13-Faced-Polyisocyanurate-Foam-Board-Insulation/3851107|
+|1 in foil-faced polyiso rigid foam board (e.g. Johns Manville AP Foil-Faced, R-6, rated to 250 F), 4 x 8 ft|4|$135.92|https://www.lowes.com/pd/Johns-Manville-R-6-1-in-x-4-ft-x-8-ft-AP-Foil-Faced-Polyisocyanurate-Foam-Board-Insulation/5013061199|
 |M10 x 45 mm hex bolt (full thread), 18-8 stainless|12|$12.60|https://www.nutty.com/m10-x-1-5-x-45-hex-head-cap-screw-a2-stainless-steel-din-933-full-thread/|
 |3/16 in proof coil chain, 316 stainless, by the foot|6|$38.94|https://www.uscargocontrol.com/products/stainless-steel-proof-coil-chain-by-the-foot-3-16-t316|
 |Thetford Porta Potti 365 portable toilet|1|$168.13|https://www.walmart.com/ip/860241659|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |304 stainless sheet, 20 ga, 36 x 48 in: cut to 914 x 1030 mm for the bow wall heat shield; the chimney's sealing ring comes from the offcut, in two halves|1|$296.99|https://www.zoro.com/zoro-select-stainless-sheet-ssh3040384-36x48/i/G615771026/|
-|Total: |568|$6422.10| |
+|Total: |580|$7005.86| |
 
 _Amazon links in this list are affiliate links to fund development_
